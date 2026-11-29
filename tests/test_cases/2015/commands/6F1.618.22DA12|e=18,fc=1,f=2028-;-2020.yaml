@@ -4,5 +4,5 @@ test_cases:
     4SERIES_ATF_TEMP: 5
   response: 618F10562DA120035
 - expected_values:
-    4SERIES_ATF_TEMP: 81
-  response: 618F10562DA120081
+    4SERIES_ATF_TEMP: 83
+  response: 618F10562DA120083
