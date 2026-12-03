@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     4SERIES_VSS_INSTR: 0
   response: 60DF10562D2400000
+- expected_values:
+    4SERIES_VSS_INSTR: 4
+  response: 60DF10562D2400004
+- expected_values:
+    4SERIES_VSS_INSTR: 17
+  response: 60DF10562D2400011
+- expected_values:
+    4SERIES_VSS_INSTR: 63
+  response: 60DF10562D240003F
