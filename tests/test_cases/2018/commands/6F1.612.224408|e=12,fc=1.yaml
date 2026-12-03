@@ -1,8 +1,11 @@
 command_id: 6F1.612.224408|e=12,fc=1
 test_cases:
 - expected_values:
-    4SERIES_EOT_DME: 83.95
-  response: 612F1056244080DF3
+    4SERIES_EOT_DME: 23.15
+  response: 612F1056244080B93
+- expected_values:
+    4SERIES_EOT_DME: 33.65
+  response: 612F1056244080BFC
 - expected_values:
     4SERIES_EOT_DME: 86.55
   response: 612F1056244080E0D

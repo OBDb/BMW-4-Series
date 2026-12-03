@@ -7,5 +7,5 @@ test_cases:
     4SERIES_LOAD_TGT: 41.95312
   response: 612F10562480C06FE
 - expected_values:
-    4SERIES_LOAD_TGT: 86.25
-  response: 612F10562480C0E60
+    4SERIES_LOAD_TGT: 100.3125
+  response: 612F10562480C10B8
