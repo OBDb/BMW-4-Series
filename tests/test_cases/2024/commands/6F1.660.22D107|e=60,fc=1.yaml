@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     4SERIES_VSS: 0
   response: 660F10562D1070000
+- expected_values:
+    4SERIES_VSS: 5
+  response: 660F10562D1070032
+- expected_values:
+    4SERIES_VSS: 8.4
+  response: 660F10562D1070054
+- expected_values:
+    4SERIES_VSS: 64.2
+  response: 660F10562D1070282
