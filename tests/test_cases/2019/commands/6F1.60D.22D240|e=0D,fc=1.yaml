@@ -4,5 +4,5 @@ test_cases:
     4SERIES_VSS_INSTR: 0
   response: 60DF10562D2400000
 - expected_values:
-    4SERIES_VSS_INSTR: 117
-  response: 60DF10562D2400075
+    4SERIES_VSS_INSTR: 129
+  response: 60DF10562D2400081

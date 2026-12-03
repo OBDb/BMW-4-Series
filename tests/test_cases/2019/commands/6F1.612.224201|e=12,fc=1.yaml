@@ -10,5 +10,5 @@ test_cases:
     4SERIES_BARO: 83
   response: 612F1056242015300
 - expected_values:
-    4SERIES_BARO: 85.00391
-  response: 612F1056242015501
+    4SERIES_BARO: 101.70703
+  response: 612F10562420165B5

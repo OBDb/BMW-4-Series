@@ -1,8 +1,8 @@
 command_id: 6F1.612.224205|e=12,fc=1
 test_cases:
 - expected_values:
-    4SERIES_BOOST_P: 101.58594
-  response: 612F10562420532CB
+    4SERIES_BOOST_P: 98.24219
+  response: 612F105624205311F
 - expected_values:
     4SERIES_BOOST_P: 101.99219
   response: 612F10562420532FF
@@ -10,5 +10,5 @@ test_cases:
     4SERIES_BOOST_P: 102
   response: 612F1056242053300
 - expected_values:
-    4SERIES_BOOST_P: 124.46875
-  response: 612F1056242053E3C
+    4SERIES_BOOST_P: 135.77344
+  response: 612F10562420543E3

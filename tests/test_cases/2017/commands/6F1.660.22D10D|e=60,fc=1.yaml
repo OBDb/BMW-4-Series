@@ -1,6 +1,12 @@
 command_id: 6F1.660.22D10D|e=60,fc=1
 test_cases:
 - expected_values:
+    4SERIES_ODO1: 88434
+    4SERIES_ODO2: 88434
+  response: |-
+    660F1100B62D10D0001
+    660F121597200015972
+- expected_values:
     4SERIES_ODO1: 95851
     4SERIES_ODO2: 95851
   response: |-

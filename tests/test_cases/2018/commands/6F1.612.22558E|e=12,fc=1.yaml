@@ -15,3 +15,13 @@ test_cases:
   response: |-
     612F1100762558E0001
     612F1219030FFFFFFFF
+- expected_values:
+    4SERIES_ODO_DME: 151611
+  response: |-
+    612F1100762558E0002
+    612F121503BFFFFFFFF
+- expected_values:
+    4SERIES_ODO_DME: 152117
+  response: |-
+    612F1100762558E0002
+    612F1215235FFFFFFFF

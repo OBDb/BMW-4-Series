@@ -15,3 +15,13 @@ test_cases:
   response: |-
     612F1100762558F0000
     612F121115CFFFFFFFF
+- expected_values:
+    4SERIES_ENG_HOURS: 3711
+  response: |-
+    612F1100762558F0000
+    612F1211CFEFFFFFFFF
+- expected_values:
+    4SERIES_ENG_HOURS: 3720
+  response: |-
+    612F1100762558F0000
+    612F1211D10FFFFFFFF

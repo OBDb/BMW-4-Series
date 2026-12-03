@@ -10,5 +10,5 @@ test_cases:
     4SERIES_FRP: 158.78
   response: 612F1056256D71F03
 - expected_values:
-    4SERIES_FRP: 195.92
-  response: 612F1056256D72644
+    4SERIES_FRP: 201.74
+  response: 612F1056256D72767

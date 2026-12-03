@@ -7,5 +7,12 @@ test_cases:
     4SERIES_EOT: 49
   response: 618F10562DA250061
 - expected_values:
-    4SERIES_EOT: 111
-  response: 618F10562DA25009F
+    4SERIES_EOT: 112
+  response: 618F10562DA2500A0
+- expected_values:
+    4SERIES_EOT: 96
+  response: |-
+    618F1100F62DA37008D
+    618F121A62A00003DEA
+    618F122000CDF6CFFFF
+    618F10562DA250090

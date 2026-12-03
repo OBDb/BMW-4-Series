@@ -7,8 +7,8 @@ test_cases:
     4SERIES_IBS_VOLTAGE: 13.568
   response: 612F1056258533500
 - expected_values:
-    4SERIES_IBS_VOLTAGE: 14.069
-  response: 612F10562585336F5
+    4SERIES_IBS_VOLTAGE: 13.821
+  response: 612F10562585335FD
 - expected_values:
     4SERIES_IBS_VOLTAGE: 14.889
   response: 612F1056258533A29
