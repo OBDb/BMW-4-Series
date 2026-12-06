@@ -25,3 +25,8 @@ test_cases:
   response: |-
     612F1100762558F0000
     612F1211D10FFFFFFFF
+- expected_values:
+    4SERIES_ENG_HOURS: 3732
+  response: |-
+    612F1100762558F0000
+    612F1211D28FFFFFFFF
