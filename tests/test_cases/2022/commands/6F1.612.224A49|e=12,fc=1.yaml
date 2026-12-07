@@ -7,5 +7,8 @@ test_cases:
     4SERIES_IGN_TIMING_1: 25.4
   response: 612F105624A4900FE
 - expected_values:
+    4SERIES_IGN_TIMING_1: 26.5
+  response: 612F105624A490109
+- expected_values:
     4SERIES_IGN_TIMING_1: -23.2
   response: 612F105624A49FF18

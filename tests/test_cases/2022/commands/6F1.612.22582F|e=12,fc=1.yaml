@@ -4,8 +4,5 @@ test_cases:
     4SERIES_CAT_T: 59.55
   response: 612F10562582F0CFF
 - expected_values:
-    4SERIES_CAT_T: 213.55
-  response: 612F10562582F1303
-- expected_values:
-    4SERIES_CAT_T: 475.85
-  response: 612F10562582F1D42
+    4SERIES_CAT_T: 597.25
+  response: 612F10562582F2200

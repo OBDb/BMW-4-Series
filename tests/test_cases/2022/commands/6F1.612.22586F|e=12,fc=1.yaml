@@ -10,5 +10,5 @@ test_cases:
     4SERIES_EOP: 2.314
   response: 612F10562586F090A
 - expected_values:
-    4SERIES_EOP: 2.668
-  response: 612F10562586F0A6C
+    4SERIES_EOP: 3.022
+  response: 612F10562586F0BCE
