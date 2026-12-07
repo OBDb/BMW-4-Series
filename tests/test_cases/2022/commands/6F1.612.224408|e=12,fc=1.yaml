@@ -4,8 +4,8 @@ test_cases:
     4SERIES_EOT_DME: 21.95
   response: 612F1056244080B87
 - expected_values:
-    4SERIES_EOT_DME: 79.45
-  response: 612F1056244080DC6
-- expected_values:
     4SERIES_EOT_DME: 84.65
   response: 612F1056244080DFA
+- expected_values:
+    4SERIES_EOT_DME: 101.95
+  response: 612F1056244080EA7

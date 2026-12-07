@@ -19,5 +19,8 @@ test_cases:
     4SERIES_VSS2: 42.92
   response: 612F105624AB110C4
 - expected_values:
+    4SERIES_VSS2: 44.64
+  response: 612F105624AB11170
+- expected_values:
     4SERIES_VSS2: 45.39
   response: 612F105624AB111BB

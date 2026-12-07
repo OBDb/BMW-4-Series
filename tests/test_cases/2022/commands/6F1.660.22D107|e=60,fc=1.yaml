@@ -22,5 +22,8 @@ test_cases:
     4SERIES_VSS: 41.8
   response: 660F10562D10701A2
 - expected_values:
+    4SERIES_VSS: 45.7
+  response: 660F10562D10701C9
+- expected_values:
     4SERIES_VSS: 46.2
   response: 660F10562D10701CE

@@ -1,8 +1,8 @@
 command_id: 6F1.612.2259FA|e=12,fc=1
 test_cases:
 - expected_values:
-    4SERIES_IGN_ANGLE: 9
-  response: 612F1046259FA0C
+    4SERIES_IGN_ANGLE: 6.75
+  response: 612F1046259FA09
 - expected_values:
     4SERIES_IGN_ANGLE: -14.25
   response: 612F1046259FAED
