@@ -19,6 +19,7 @@ supported_commands_by_ecu:
   - 6F1.612.22558E|e=12,fc=1:4SERIES_ODO_DME
   - 6F1.612.22558F|e=12,fc=1:4SERIES_ENG_HOURS
   - 6F1.612.2256D7|e=12,fc=1:4SERIES_FRP
+  - 6F1.612.225805|e=12,fc=1:4SERIES_ECT_DME
   - 6F1.612.22580F|e=12,fc=1:4SERIES_IAT_DME
   - 6F1.612.225813|e=12,fc=1:4SERIES_LOAD
   - 6F1.612.22582C|e=12,fc=1:4SERIES_LAMBDA_2
@@ -122,6 +123,7 @@ supported_commands_by_ecu:
   - 0142:VPWR
 unsupported_commands_by_ecu:
   "6F1":
+  - 6F1.612.225853|e=12,fc=1:4SERIES_IBS_VOLTAGE
   - 6F1.618.22DA12
   - 6F1.618.22DA37
   "7E0":
