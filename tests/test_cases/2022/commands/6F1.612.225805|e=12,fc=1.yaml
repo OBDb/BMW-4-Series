@@ -1,0 +1,5 @@
+command_id: 6F1.612.225805|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_ECT_DME: 54.65
+  response: 612F1056258050CCE
