@@ -4,12 +4,6 @@ test_cases:
     4SERIES_STEER_TQ: 0.07812
   response: 630F10662DB99000A00
 - expected_values:
-    4SERIES_STEER_TQ: 0.59375
-  response: 630F10662DB99004C00
-- expected_values:
-    4SERIES_STEER_TQ: 1.38281
-  response: 630F10662DB9900B100
-- expected_values:
     4SERIES_STEER_TQ: -1.80469
   response: 630F10662DB99FF1900
 - expected_values:

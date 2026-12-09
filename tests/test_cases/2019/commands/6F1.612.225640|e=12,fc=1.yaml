@@ -7,8 +7,8 @@ test_cases:
     4SERIES_LAMBDA_PROBE: 0.99634
   response: 612F1056256400FF1
 - expected_values:
-    4SERIES_LAMBDA_PROBE: 1.00269
-  response: 612F105625640100B
+    4SERIES_LAMBDA_PROBE: 1
+  response: 612F1056256401000
 - expected_values:
     4SERIES_LAMBDA_PROBE: 2
   response: 612F10562564076BA
