@@ -1,0 +1,26 @@
+command_id: 6F1.612.225816|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 0.8999
+  response: 612F1056258160E66
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 0.90039
+  response: 612F1056258160E68
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 0.99512
+  response: 612F1056258160FEC
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 0.99731
+  response: 612F1056258160FF5
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 0.99805
+  response: 612F1056258160FF8
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 1
+  response: 612F1056258161000
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 1.00073
+  response: 612F1056258161003
+- expected_values:
+    4SERIES_LAMBDA_SETPOINT: 1.03052
+  response: 612F105625816107D

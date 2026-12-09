@@ -1,0 +1,32 @@
+command_id: 6F1.612.22586A|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_BATTERY_V: 13.2
+  response: 612F10562586A0294
+- expected_values:
+    4SERIES_BATTERY_V: 13.3
+  response: 612F10562586A0299
+- expected_values:
+    4SERIES_BATTERY_V: 13.66
+  response: 612F10562586A02AB
+- expected_values:
+    4SERIES_BATTERY_V: 13.74
+  response: 612F10562586A02AF
+- expected_values:
+    4SERIES_BATTERY_V: 13.82
+  response: 612F10562586A02B3
+- expected_values:
+    4SERIES_BATTERY_V: 13.86
+  response: 612F10562586A02B5
+- expected_values:
+    4SERIES_BATTERY_V: 13.9
+  response: 612F10562586A02B7
+- expected_values:
+    4SERIES_BATTERY_V: 13.94
+  response: 612F10562586A02B9
+- expected_values:
+    4SERIES_BATTERY_V: 13.96
+  response: 612F10562586A02BA
+- expected_values:
+    4SERIES_BATTERY_V: 14.16
+  response: 612F10562586A02C4
