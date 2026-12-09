@@ -1,0 +1,20 @@
+command_id: 6F1.612.224B25|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_MISFIRE_CNT_4B25: 0
+  response: 612F105624B250000
+- expected_values:
+    4SERIES_MISFIRE_CNT_4B25: 1
+  response: 612F105624B250001
+- expected_values:
+    4SERIES_MISFIRE_CNT_4B25: 2
+  response: 612F105624B250002
+- expected_values:
+    4SERIES_MISFIRE_CNT_4B25: 3
+  response: 612F105624B250003
+- expected_values:
+    4SERIES_MISFIRE_CNT_4B25: 4
+  response: 612F105624B250004
+- expected_values:
+    4SERIES_MISFIRE_CNT_4B25: 6
+  response: 612F105624B250006

@@ -1,0 +1,11 @@
+command_id: 6F1.678.22D96B|e=78,fc=1
+test_cases:
+- expected_values:
+    4SERIES_IHX_AAT: 21
+  response: 678F10562D96B007A
+- expected_values:
+    4SERIES_IHX_AAT: 21.5
+  response: 678F10562D96B007B
+- expected_values:
+    4SERIES_IHX_AAT: 22
+  response: 678F10562D96B007C
