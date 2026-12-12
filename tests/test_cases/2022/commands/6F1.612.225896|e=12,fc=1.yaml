@@ -1,0 +1,17 @@
+command_id: 6F1.612.225896|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_EGT_BEHIND_CAT: 393.05
+  response: 612F1056258961A06
+- expected_values:
+    4SERIES_EGT_BEHIND_CAT: 496.15
+  response: 612F1056258961E0D
+- expected_values:
+    4SERIES_EGT_BEHIND_CAT: 516.35
+  response: 612F1056258961ED7
+- expected_values:
+    4SERIES_EGT_BEHIND_CAT: 560.45
+  response: 612F1056258962090
+- expected_values:
+    4SERIES_EGT_BEHIND_CAT: 573.55
+  response: 612F1056258962113

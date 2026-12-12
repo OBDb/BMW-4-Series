@@ -1,0 +1,17 @@
+command_id: 6F1.612.224807|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_RPM: 664
+  response: 612F1056248070530
+- expected_values:
+    4SERIES_RPM: 2205
+  response: 612F105624807113A
+- expected_values:
+    4SERIES_RPM: 2498
+  response: 612F1056248071384
+- expected_values:
+    4SERIES_RPM: 3086.5
+  response: 612F105624807181D
+- expected_values:
+    4SERIES_RPM: 3122.5
+  response: 612F1056248071865
