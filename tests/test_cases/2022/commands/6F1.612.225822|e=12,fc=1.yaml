@@ -1,0 +1,17 @@
+command_id: 6F1.612.225822|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_OIL_TEMP_V2: 100
+  response: 612F104625822A0
+- expected_values:
+    4SERIES_OIL_TEMP_V2: 101
+  response: 612F104625822A1
+- expected_values:
+    4SERIES_OIL_TEMP_V2: 103
+  response: 612F104625822A3
+- expected_values:
+    4SERIES_OIL_TEMP_V2: 104
+  response: 612F104625822A4
+- expected_values:
+    4SERIES_OIL_TEMP_V2: 105
+  response: 612F104625822A5
