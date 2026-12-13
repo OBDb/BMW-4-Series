@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_ECT_DME: 54.65
   response: 612F1056258050CCE
+- expected_values:
+    4SERIES_ECT_DME: 82.45
+  response: 612F1056258050DE4
