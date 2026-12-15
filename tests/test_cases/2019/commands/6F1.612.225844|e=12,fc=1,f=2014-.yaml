@@ -1,0 +1,14 @@
+command_id: 6F1.612.225844|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_GEN_1_CHIP_T: 14
+  response: 612F105625844008C
+- expected_values:
+    4SERIES_GEN_1_CHIP_T: 26
+  response: 612F1056258440104
+- expected_values:
+    4SERIES_GEN_1_CHIP_T: 102
+  response: 612F10562584403FC
+- expected_values:
+    4SERIES_GEN_1_CHIP_T: 103.5
+  response: 612F105625844040B

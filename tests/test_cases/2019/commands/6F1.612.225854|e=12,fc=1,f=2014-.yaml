@@ -1,0 +1,8 @@
+command_id: 6F1.612.225854|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_BAT_T_BATSENS: -6
+  response: 612F10462585438
+- expected_values:
+    4SERIES_BAT_T_BATSENS: 22.5
+  response: 612F1046258545E

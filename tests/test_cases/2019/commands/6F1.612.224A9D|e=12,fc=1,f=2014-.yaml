@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A9D|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_MULTIPLICATIVE: 0
+  response: 612F105624A9D0000
+- expected_values:
+    4SERIES_MULTIPLICATIVE: 0.9375
+  response: 612F105624A9D77FF
+- expected_values:
+    4SERIES_MULTIPLICATIVE: 1.04813
+  response: 612F105624A9D8628

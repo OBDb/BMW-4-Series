@@ -1,0 +1,11 @@
+command_id: 6F1.612.224501|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_INTEGRATED_OFFSET: 0
+  response: 612F1056245010000
+- expected_values:
+    4SERIES_INTEGRATED_OFFSET: -0.067
+  response: 612F105624501FFBD
+- expected_values:
+    4SERIES_INTEGRATED_OFFSET: -0.001
+  response: 612F105624501FFFF

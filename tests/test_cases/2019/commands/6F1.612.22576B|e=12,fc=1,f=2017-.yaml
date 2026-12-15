@@ -1,0 +1,11 @@
+command_id: 6F1.612.22576B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_RAW_POS_LO_MECH_STOP: 0.20117
+  response: 612F10562576B00CE
+- expected_values:
+    4SERIES_RAW_POS_LO_MECH_STOP: 0.24805
+  response: 612F10562576B00FE
+- expected_values:
+    4SERIES_RAW_POS_LO_MECH_STOP: 0.75
+  response: 612F10562576B0300

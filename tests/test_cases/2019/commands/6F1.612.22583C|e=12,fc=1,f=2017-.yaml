@@ -1,0 +1,8 @@
+command_id: 6F1.612.22583C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 11.4924
+  response: 612F10462583C7A
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 15.072
+  response: 612F10462583CA0

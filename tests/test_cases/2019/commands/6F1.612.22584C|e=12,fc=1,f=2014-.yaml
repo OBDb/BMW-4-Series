@@ -1,0 +1,11 @@
+command_id: 6F1.612.22584C|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_V_THROTTLE_VLV_2: 0
+  response: 612F10562584C0000
+- expected_values:
+    4SERIES_V_THROTTLE_VLV_2: 4.06128
+  response: 612F10562584C0CFF
+- expected_values:
+    4SERIES_V_THROTTLE_VLV_2: 4.375
+  response: 612F10562584C0E00
