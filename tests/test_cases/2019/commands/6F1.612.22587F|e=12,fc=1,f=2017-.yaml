@@ -1,0 +1,14 @@
+command_id: 6F1.612.22587F|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_DUTY_ELEC_FAN_12: 7.03125
+  response: 612F10562587F0240
+- expected_values:
+    4SERIES_DUTY_ELEC_FAN_12: 8.98438
+  response: 612F10562587F02E0
+- expected_values:
+    4SERIES_DUTY_ELEC_FAN_12: 12.5
+  response: 612F10562587F0400
+- expected_values:
+    4SERIES_DUTY_ELEC_FAN_12: 96.875
+  response: 612F10562587F1F00

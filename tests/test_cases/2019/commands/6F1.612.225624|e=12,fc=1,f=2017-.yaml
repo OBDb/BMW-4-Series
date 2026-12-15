@@ -1,0 +1,8 @@
+command_id: 6F1.612.225624|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_CURRENT_OUTPUT_IGN: 0
+  response: 612F10462562400
+- expected_values:
+    4SERIES_CURRENT_OUTPUT_IGN: -0.75
+  response: 612F104625624FF

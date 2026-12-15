@@ -1,0 +1,11 @@
+command_id: 6F1.612.225738|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_LOW_PASS_FILTERED_P: 0
+  response: 612F1056257380000
+- expected_values:
+    4SERIES_LOW_PASS_FILTERED_P: 0.98828
+  response: 612F10562573800FD
+- expected_values:
+    4SERIES_LOW_PASS_FILTERED_P: 1.12109
+  response: 612F105625738011F

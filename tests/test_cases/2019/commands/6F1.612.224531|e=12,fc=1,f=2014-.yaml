@@ -1,0 +1,17 @@
+command_id: 6F1.612.224531|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_INJ_MODE_1: 0
+  response: 612F10462453100
+- expected_values:
+    4SERIES_INJ_MODE_1: 1
+  response: 612F10462453101
+- expected_values:
+    4SERIES_INJ_MODE_1: 6
+  response: 612F10462453106
+- expected_values:
+    4SERIES_INJ_MODE_1: 9
+  response: 612F10462453109
+- expected_values:
+    4SERIES_INJ_MODE_1: 255
+  response: 612F104624531FF

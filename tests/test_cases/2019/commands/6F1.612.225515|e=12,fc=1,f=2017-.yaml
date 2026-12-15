@@ -1,0 +1,14 @@
+command_id: 6F1.612.225515|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_ENG_T_FIRST_START: 4.86
+  response: 612F1056255150ADC
+- expected_values:
+    4SERIES_ENG_T_FIRST_START: 85.96
+  response: 612F1056255150E07
+- expected_values:
+    4SERIES_ENG_T_FIRST_START: 109.86
+  response: 612F1056255150EF6
+- expected_values:
+    4SERIES_ENG_T_FIRST_START: 111.66
+  response: 612F1056255150F08
