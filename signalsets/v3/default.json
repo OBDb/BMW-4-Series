@@ -1122,7 +1122,7 @@
   "signals": [
     {"id": "4SERIES_TGT_ECCENTRIC_ANG", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Target eccentric angle VVT"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "556F"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "556F"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADDITIONAL_ENERGY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Additional energy storage state of charge"}
   ]},
@@ -1202,7 +1202,7 @@
   "signals": [
     {"id": "4SERIES_STAT_WAKE_UP_15", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status of wake-up terminal 15"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "55A8"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "55A8"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_STAT_TERMINAL_15_3", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status terminal 15-3"}
   ]},
@@ -1242,7 +1242,7 @@
   "signals": [
     {"id": "4SERIES_T_SENS_AFTER_GPF_1", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Temperature sensor after the gasoline particulate filter, bank 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "55CF"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "55CF"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_RAW_V_T_SENS_AFTER_1", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "millivolts" }, "name": "Raw voltage of the temperature sensor after the gasoline particulate filter, bank 1"}
   ]},
@@ -2582,7 +2582,7 @@
   "signals": [
     {"id": "4SERIES_THROTTLE_AIR_MASS_TGT", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilogramsPerHour" }, "name": "Throttle air mass flow from measured lambda and mean target fuel mass"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59E8"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59E8"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_RAIL_P_SENS_V_MEAN", "path": "Engine", "fmt": { "len": 16, "max": 19.99, "mul": 5, "div": 16384, "unit": "volts" }, "name": "Rail pressure sensor voltage, mean"}
   ]},
