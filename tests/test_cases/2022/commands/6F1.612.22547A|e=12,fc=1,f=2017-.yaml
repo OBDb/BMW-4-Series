@@ -1,0 +1,11 @@
+command_id: 6F1.612.22547A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_48V_BAT_ST_CHG: 43.5
+  response: 612F10462547A57
+- expected_values:
+    4SERIES_48V_BAT_ST_CHG: 45.5
+  response: 612F10462547A5B
+- expected_values:
+    4SERIES_48V_BAT_ST_CHG: 47.5
+  response: 612F10462547A5F

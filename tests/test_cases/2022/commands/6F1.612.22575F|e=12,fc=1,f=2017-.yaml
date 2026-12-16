@@ -1,5 +1,17 @@
 command_id: 6F1.612.22575F|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_REL_ST_CHG: 0.2093
+  response: 612F10562575F082D
+- expected_values:
     4SERIES_REL_ST_CHG: 0.2097
   response: 612F10562575F0831
+- expected_values:
+    4SERIES_REL_ST_CHG: 0.2136
+  response: 612F10562575F0858
+- expected_values:
+    4SERIES_REL_ST_CHG: 0.2414
+  response: 612F10562575F096E
+- expected_values:
+    4SERIES_REL_ST_CHG: 0.2548
+  response: 612F10562575F09F4

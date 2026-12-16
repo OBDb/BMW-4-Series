@@ -1,5 +1,17 @@
 command_id: 6F1.612.225956|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: -3.11719
+  response: 612F105625956FCE2
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: -2.99609
+  response: 612F105625956FD01
+- expected_values:
     4SERIES_P_DIFF_EJECTOR_PMP: -2.42969
   response: 612F105625956FD92
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: -0.97656
+  response: 612F105625956FF06
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: -0.85547
+  response: 612F105625956FF25

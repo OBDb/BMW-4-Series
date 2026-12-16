@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     4SERIES_MODEL_CALC_MAX_IAT: 48.36
   response: 612F10562551A0C8F
+- expected_values:
+    4SERIES_MODEL_CALC_MAX_IAT: 49.46
+  response: 612F10562551A0C9A
+- expected_values:
+    4SERIES_MODEL_CALC_MAX_IAT: 50.96
+  response: 612F10562551A0CA9
+- expected_values:
+    4SERIES_MODEL_CALC_MAX_IAT: 51.86
+  response: 612F10562551A0CB2

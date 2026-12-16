@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_P_SUCTION_JET_PMP: 98.53516
   response: 612F1056257D16289
+- expected_values:
+    4SERIES_P_SUCTION_JET_PMP: 99.32422
+  response: 612F1056257D16353
+- expected_values:
+    4SERIES_P_SUCTION_JET_PMP: 99.375
+  response: 612F1056257D16360
+- expected_values:
+    4SERIES_P_SUCTION_JET_PMP: 99.42188
+  response: 612F1056257D1636C
+- expected_values:
+    4SERIES_P_SUCTION_JET_PMP: 99.4375
+  response: 612F1056257D16370

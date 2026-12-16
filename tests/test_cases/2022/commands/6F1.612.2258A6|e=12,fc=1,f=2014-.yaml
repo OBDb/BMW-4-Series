@@ -4,5 +4,17 @@ test_cases:
     4SERIES_REL_ECCENTRIC_ANG: -238.1
   response: 612F1056258A6F6B3
 - expected_values:
+    4SERIES_REL_ECCENTRIC_ANG: -236.2
+  response: 612F1056258A6F6C6
+- expected_values:
+    4SERIES_REL_ECCENTRIC_ANG: -218.2
+  response: 612F1056258A6F77A
+- expected_values:
     4SERIES_REL_ECCENTRIC_ANG: -189
   response: 612F1056258A6F89E
+- expected_values:
+    4SERIES_REL_ECCENTRIC_ANG: -161.3
+  response: 612F1056258A6F9B3
+- expected_values:
+    4SERIES_REL_ECCENTRIC_ANG: -124.3
+  response: 612F1056258A6FB25

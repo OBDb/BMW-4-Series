@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     4SERIES_MIN_FROZEN_SUP_V: 14.5
   response: 612F10462590991
+- expected_values:
+    4SERIES_MIN_FROZEN_SUP_V: 14.6
+  response: 612F10462590992
+- expected_values:
+    4SERIES_MIN_FROZEN_SUP_V: 14.7
+  response: 612F10462590993

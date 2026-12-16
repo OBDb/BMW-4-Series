@@ -1,0 +1,11 @@
+command_id: 6F1.612.2256C1|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_TGT_RAIL_P_CTRL_56C1: 134.98
+  response: 612F1056256C11A5D
+- expected_values:
+    4SERIES_TGT_RAIL_P_CTRL_56C1: 213.66
+  response: 612F1056256C129BB
+- expected_values:
+    4SERIES_TGT_RAIL_P_CTRL_56C1: 289.84
+  response: 612F1056256C1389C

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225484|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_CHG: -16609
+  response: 612F105625484BF1F
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_CHG: -16434
+  response: 612F105625484BFCE
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_CHG: -16431
+  response: 612F105625484BFD1
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_CHG: -16115
+  response: 612F105625484C10D

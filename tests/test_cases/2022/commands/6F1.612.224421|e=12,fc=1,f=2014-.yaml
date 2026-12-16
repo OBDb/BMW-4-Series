@@ -1,5 +1,17 @@
 command_id: 6F1.612.224421|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_OIL_P_REGULATOR_P: 0
+  response: 612F1056244210000
+- expected_values:
+    4SERIES_OIL_P_REGULATOR_P: 0.00168
+  response: 612F1056244210037
+- expected_values:
     4SERIES_OIL_P_REGULATOR_P: 0.00226
   response: 612F105624421004A
+- expected_values:
+    4SERIES_OIL_P_REGULATOR_P: 0.05841
+  response: 612F105624421077A
+- expected_values:
+    4SERIES_OIL_P_REGULATOR_P: -0.0119
+  response: 612F105624421FE7A

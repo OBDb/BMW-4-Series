@@ -1,0 +1,14 @@
+command_id: 6F1.612.22594B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 28.83
+  response: 612F10562594B0B43
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 30.27
+  response: 612F10562594B0BD3
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 30.73
+  response: 612F10562594B0C01
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 33.14
+  response: 612F10562594B0CF2

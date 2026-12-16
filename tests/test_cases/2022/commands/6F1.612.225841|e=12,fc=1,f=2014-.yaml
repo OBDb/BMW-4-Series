@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     4SERIES_T_CTRL_UNIT_V: 0
   response: 612F10562584100E2
+- expected_values:
+    4SERIES_T_CTRL_UNIT_V: 0
+  response: 612F10562584100E5
+- expected_values:
+    4SERIES_T_CTRL_UNIT_V: 0
+  response: 612F10562584100EC
+- expected_values:
+    4SERIES_T_CTRL_UNIT_V: 0
+  response: 612F10562584100F2
+- expected_values:
+    4SERIES_T_CTRL_UNIT_V: 0
+  response: 612F10562584100F9

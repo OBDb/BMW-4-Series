@@ -1,5 +1,17 @@
 command_id: 6F1.612.2257E1|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_REL_FUEL_MASS: 12.14062
+  response: 612F1056257E10103
+- expected_values:
+    4SERIES_REL_FUEL_MASS: 13.64062
+  response: 612F1056257E10123
+- expected_values:
     4SERIES_REL_FUEL_MASS: 16.92188
   response: 612F1056257E10169
+- expected_values:
+    4SERIES_REL_FUEL_MASS: 41.20312
+  response: 612F1056257E1036F
+- expected_values:
+    4SERIES_REL_FUEL_MASS: 53.53125
+  response: 612F1056257E10476

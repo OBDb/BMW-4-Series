@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_FUEL_T: 25.5
   response: 612F104624AD562
+- expected_values:
+    4SERIES_FUEL_T: 27.75
+  response: 612F104624AD565
+- expected_values:
+    4SERIES_FUEL_T: 32.25
+  response: 612F104624AD56B
+- expected_values:
+    4SERIES_FUEL_T: 35.25
+  response: 612F104624AD56F
+- expected_values:
+    4SERIES_FUEL_T: 36.75
+  response: 612F104624AD571

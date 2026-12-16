@@ -4,5 +4,17 @@ test_cases:
     4SERIES_V_THROTTLE_VLV_1: 0.6665
   response: 612F10562584E0222
 - expected_values:
+    4SERIES_V_THROTTLE_VLV_1: 0.6958
+  response: 612F10562584E023A
+- expected_values:
     4SERIES_V_THROTTLE_VLV_1: 0.73975
   response: 612F10562584E025E
+- expected_values:
+    4SERIES_V_THROTTLE_VLV_1: 1.07544
+  response: 612F10562584E0371
+- expected_values:
+    4SERIES_V_THROTTLE_VLV_1: 1.2793
+  response: 612F10562584E0418
+- expected_values:
+    4SERIES_V_THROTTLE_VLV_1: 1.30859
+  response: 612F10562584E0430

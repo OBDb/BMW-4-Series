@@ -1,0 +1,14 @@
+command_id: 6F1.612.224425|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_OIL_SUMP_T: 35
+  response: 612F105624425015E
+- expected_values:
+    4SERIES_OIL_SUMP_T: 41
+  response: 612F105624425019A
+- expected_values:
+    4SERIES_OIL_SUMP_T: 46
+  response: 612F10562442501CC
+- expected_values:
+    4SERIES_OIL_SUMP_T: 48
+  response: 612F10562442501E0

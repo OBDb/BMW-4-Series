@@ -1,5 +1,17 @@
 command_id: 6F1.612.2258E6|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.153
+  response: 612F1056258E60869
+- expected_values:
     4SERIES_FILTERED_SPARK_2: 2.178
   response: 612F1056258E60882
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.265
+  response: 612F1056258E608D9
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.87
+  response: 612F1056258E60B36
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 3.073
+  response: 612F1056258E60C01

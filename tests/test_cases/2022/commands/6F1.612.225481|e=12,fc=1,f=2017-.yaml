@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_48V_ON_BOARD_NETWORK_DCHG: 2100
   response: 612F1056254810834
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_DCHG: 3001
+  response: 612F1056254810BB9
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_DCHG: 3040
+  response: 612F1056254810BE0
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_DCHG: 3393
+  response: 612F1056254810D41
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_DCHG: 3433
+  response: 612F1056254810D69

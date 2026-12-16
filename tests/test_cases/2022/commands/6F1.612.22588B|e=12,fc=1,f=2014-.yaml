@@ -1,5 +1,17 @@
 command_id: 6F1.612.22588B|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_TIME_AFTER_START: 0
+  response: 612F10562588B0000
+- expected_values:
+    4SERIES_TIME_AFTER_START: 5.44
+  response: 612F10562588B0220
+- expected_values:
     4SERIES_TIME_AFTER_START: 478.81
   response: 612F10562588BBB09
+- expected_values:
+    4SERIES_TIME_AFTER_START: 549.39
+  response: 612F10562588BD69B
+- expected_values:
+    4SERIES_TIME_AFTER_START: 655
+  response: 612F10562588BFFFF

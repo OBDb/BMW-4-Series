@@ -1,5 +1,17 @@
 command_id: 6F1.612.22550B|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_CURRENT_FUEL: 0.3501
+  response: 612F10562550B1B5A
+- expected_values:
+    4SERIES_CURRENT_FUEL: 0.35775
+  response: 612F10562550B1BF3
+- expected_values:
+    4SERIES_CURRENT_FUEL: 0.36545
+  response: 612F10562550B1C8D
+- expected_values:
+    4SERIES_CURRENT_FUEL: 0.3808
+  response: 612F10562550B1DC0
+- expected_values:
     4SERIES_CURRENT_FUEL: 0.3885
   response: 612F10562550B1E5A

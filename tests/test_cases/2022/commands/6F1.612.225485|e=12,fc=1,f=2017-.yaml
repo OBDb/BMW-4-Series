@@ -1,0 +1,14 @@
+command_id: 6F1.612.225485|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_POWER: -18046
+  response: 612F105625485B982
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_POWER: -17854
+  response: 612F105625485BA42
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_POWER: -17853
+  response: 612F105625485BA43
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_POWER: -17766
+  response: 612F105625485BA9A

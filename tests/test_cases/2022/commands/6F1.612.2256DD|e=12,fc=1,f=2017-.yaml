@@ -1,5 +1,17 @@
 command_id: 6F1.612.2256DD|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_DIFF_P_SENS_MODEL: 1.375
+  response: 612F1056256DD0160
+- expected_values:
+    4SERIES_DIFF_P_SENS_MODEL: 1.69141
+  response: 612F1056256DD01B1
+- expected_values:
+    4SERIES_DIFF_P_SENS_MODEL: -0.48828
+  response: 612F1056256DDFF83
+- expected_values:
     4SERIES_DIFF_P_SENS_MODEL: -0.12891
   response: 612F1056256DDFFDF
+- expected_values:
+    4SERIES_DIFF_P_SENS_MODEL: -0.07812
+  response: 612F1056256DDFFEC
