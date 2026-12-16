@@ -1,0 +1,12 @@
+command_id: 6F1.612.225894|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_KNOCK_V_CYL_5: 0.04808
+  response: |-
+    612F110076258940000
+    612F121F635FFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_5: 0.07148
+  response: |-
+    612F110076258940001
+    612F1216E00FFFFFFFF

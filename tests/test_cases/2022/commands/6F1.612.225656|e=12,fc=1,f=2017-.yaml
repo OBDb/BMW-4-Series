@@ -1,0 +1,5 @@
+command_id: 6F1.612.225656|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.34926
+  response: 612F1056256560125

@@ -1,0 +1,5 @@
+command_id: 6F1.612.225618|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_FILTERED_FUEL_FLOW: 1.83
+  response: 612F10562561800B7
