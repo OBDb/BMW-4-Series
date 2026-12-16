@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_CNT_ESTIMATED_BURN: 364
   response: 612F1056255A4016C
+- expected_values:
+    4SERIES_CNT_ESTIMATED_BURN: 366
+  response: 612F1056255A4016E

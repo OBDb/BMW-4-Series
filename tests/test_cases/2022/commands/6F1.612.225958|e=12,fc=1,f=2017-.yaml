@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_COMPONENT_T_RAW: 69.26
   response: 612F1056259580D60
+- expected_values:
+    4SERIES_COMPONENT_T_RAW: 72.46
+  response: 612F1056259580D80
+- expected_values:
+    4SERIES_COMPONENT_T_RAW: 78.86
+  response: 612F1056259580DC0
+- expected_values:
+    4SERIES_COMPONENT_T_RAW: 82.76
+  response: 612F1056259580DE7
+- expected_values:
+    4SERIES_COMPONENT_T_RAW: 84.56
+  response: 612F1056259580DF9

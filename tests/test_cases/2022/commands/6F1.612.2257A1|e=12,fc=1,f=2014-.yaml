@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_TGT_AIR_MASS_FLOW: 16.3
   response: 612F1056257A100A3
+- expected_values:
+    4SERIES_TGT_AIR_MASS_FLOW: 17.2
+  response: 612F1056257A100AC
+- expected_values:
+    4SERIES_TGT_AIR_MASS_FLOW: 17.5
+  response: 612F1056257A100AF
+- expected_values:
+    4SERIES_TGT_AIR_MASS_FLOW: 18.2
+  response: 612F1056257A100B6
+- expected_values:
+    4SERIES_TGT_AIR_MASS_FLOW: 91
+  response: 612F1056257A1038E

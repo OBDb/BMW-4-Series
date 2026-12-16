@@ -5,3 +5,23 @@ test_cases:
   response: |-
     612F110076258950000
     612F1218105FFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.04252
+  response: |-
+    612F110076258950000
+    612F121D9BDFFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.05736
+  response: |-
+    612F110076258950001
+    612F12125B2FFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.06672
+  response: |-
+    612F110076258950001
+    612F121559DFFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.06933
+  response: |-
+    612F110076258950001
+    612F12162FAFFFFFFFF

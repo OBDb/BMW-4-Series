@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     4SERIES_AAT_3_DEGREES_19: 6.34766
   response: 612F105624AFB1040
+- expected_values:
+    4SERIES_AAT_3_DEGREES_19: 6.46973
+  response: 612F105624AFB1090
+- expected_values:
+    4SERIES_AAT_3_DEGREES_19: 6.47125
+  response: 612F105624AFB1091
+- expected_values:
+    4SERIES_AAT_3_DEGREES_19: 6.47278
+  response: 612F105624AFB1092

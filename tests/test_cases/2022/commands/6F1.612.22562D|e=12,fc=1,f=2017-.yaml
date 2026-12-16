@@ -1,5 +1,14 @@
 command_id: 6F1.612.22562D|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_BASIC_ELECTRICAL: 32
+  response: 612F10562562D0020
+- expected_values:
     4SERIES_BASIC_ELECTRICAL: 34
   response: 612F10562562D0022
+- expected_values:
+    4SERIES_BASIC_ELECTRICAL: 38
+  response: 612F10562562D0026
+- expected_values:
+    4SERIES_BASIC_ELECTRICAL: 43
+  response: 612F10562562D002B

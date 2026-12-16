@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     4SERIES_T_DIFF_RESPECTIVE: -40.29
   response: 612F105625616F043
+- expected_values:
+    4SERIES_T_DIFF_RESPECTIVE: -38.77
+  response: 612F105625616F0DB
+- expected_values:
+    4SERIES_T_DIFF_RESPECTIVE: -33.71
+  response: 612F105625616F2D5
+- expected_values:
+    4SERIES_T_DIFF_RESPECTIVE: -31.5
+  response: 612F105625616F3B2
+- expected_values:
+    4SERIES_T_DIFF_RESPECTIVE: -29.45
+  response: 612F105625616F47F

@@ -18,7 +18,7 @@
   "signals": [
     {"id": "4SERIES_BOOST_P", "path": "Engine", "fmt": { "len": 16, "max": 511.99, "div": 128, "unit": "kilopascal" }, "name": "Boost pressure", "suggestedMetric": "absoluteBoostPressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4206"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4206"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_MASS_FLOW_THROUGH_1", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilogramsPerHour" }, "name": "Mass flow through throttle valve, bank 1"}
   ]},
@@ -94,15 +94,15 @@
   "signals": [
     {"id": "4SERIES_OIL_P_REGULATOR_I", "path": "Engine", "fmt": { "len": 16, "max": 1, "min": -1, "div": 32767, "sign": true, "unit": "scalar" }, "name": "Oil pressure regulator I component"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4423"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4423"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_OIL_P_REGULATOR_D", "path": "Engine", "fmt": { "len": 16, "max": 1, "min": -1, "div": 32767, "sign": true, "unit": "scalar" }, "name": "Oil pressure regulator D component"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4425"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4425"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_OIL_SUMP_T", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "celsius" }, "name": "Oil sump temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4426"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4426"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ACT_OP_MODE_OIL_P", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Actual operating mode, oil pressure control"}
   ]},
@@ -154,7 +154,7 @@
   "signals": [
     {"id": "4SERIES_VARIABLE_VLV_TIM_STOP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing stop learning status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4520"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4520"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_EFFECTIVE_ENG_POWER", "path": "Engine", "fmt": { "len": 16, "max": 999, "mul": 125, "div": 8192, "unit": "scalar" }, "name": "Effective engine power"}
   ]},
@@ -162,7 +162,7 @@
   "signals": [
     {"id": "4SERIES_FUEL_MASS_FLOW", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "kilogramsPerHour" }, "name": "Fuel mass flow"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4522"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4522"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_HOMOGENEOUS_FUEL_TGT_0", "path": "Engine", "fmt": { "len": 16, "max": 1388, "mul": 217, "div": 10240, "unit": "milligramsPerStroke" }, "name": "Homogeneous fuel mass target 0"}
   ]},
@@ -186,7 +186,7 @@
   "signals": [
     {"id": "4SERIES_HOMOGENEOUS_FUEL_TGT_5", "path": "Engine", "fmt": { "len": 16, "max": 1388, "mul": 217, "div": 10240, "unit": "milligramsPerStroke" }, "name": "Homogeneous fuel mass target 5"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "452A"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "452A"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TGT_EXH_SPREAD", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Target exhaust spread, variable camshaft control"}
   ]},
@@ -202,7 +202,7 @@
   "signals": [
     {"id": "4SERIES_ACT_INT_SPREAD", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Actual intake spread"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4530"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4530"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_INJ_MODE_0", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Injection mode 0"}
   ]},
@@ -222,7 +222,7 @@
   "signals": [
     {"id": "4SERIES_INJ_MODE_4", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Injection mode 4"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4535"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4535"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_INJ_MODE_5", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Injection mode 5"}
   ]},
@@ -294,7 +294,7 @@
   "signals": [
     {"id": "4SERIES_SENS_V_ELEC", "path": "Engine", "fmt": { "len": 16, "max": 79.99, "mul": 5, "div": 4096, "unit": "volts" }, "name": "Sensor voltage, electric wastegate position sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4654"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4654"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_RAW_ELEC_WASTEGATE", "path": "Engine", "fmt": { "len": 16, "max": 31.99, "min": -32, "div": 1024, "sign": true, "unit": "millimeters" }, "name": "Raw value, electric wastegate position sensor"}
   ]},
@@ -370,19 +370,19 @@
   "signals": [
     {"id": "4SERIES_LOAD_TGT", "path": "Engine", "fmt": { "len": 16, "max": 1535, "mul": 3, "div": 128, "unit": "percent" }, "name": "Engine load, target"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ROAD_LONGITUDINAL", "path": "Engine", "fmt": { "len": 16, "max": 3212, "min": -64, "div": 20, "add": -64, "unit": "degrees" }, "name": "Road longitudinal slope, estimated"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4810"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4810"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ROAD_CROSS_SLOPE", "path": "Engine", "fmt": { "len": 16, "max": 3212, "min": -64, "div": 20, "add": -64, "unit": "degrees" }, "name": "Road cross slope, estimated"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4811"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4811"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_VEH_LONGITUDINAL", "path": "Engine", "fmt": { "len": 8, "max": 27.55, "min": -27.77, "mul": 217, "div": 1000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Vehicle longitudinal acceleration"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4812"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4812"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_VEH_LATERAL_ACCEL", "path": "Engine", "fmt": { "len": 16, "max": 51.19, "min": -51.2, "div": 640, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Vehicle lateral acceleration"}
   ]},
@@ -410,7 +410,7 @@
   "signals": [
     {"id": "4SERIES_ELEC_FUEL_PMP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Electric fuel pump"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A1D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A1D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_BRAKE_VACUUM_V", "path": "Control", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Brake vacuum voltage"}
   ]},
@@ -446,7 +446,7 @@
   "signals": [
     {"id": "4SERIES_UNEVEN_RUNNING_CYL_5", "path": "Engine", "fmt": { "len": 16, "max": 206, "min": -207, "mul": 207, "div": 32768, "sign": true, "unit": "scalar" }, "name": "Uneven running cylinder 5"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A34"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A34"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_UNEVEN_RUNNING_CYL_5_12", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Uneven running, cylinder 5"}
   ]},
@@ -610,7 +610,7 @@
   "signals": [
     {"id": "4SERIES_AIR_DAMPER_ACT_POS_DEGREES", "path": "Engine", "fmt": { "len": 8, "max": 128, "mul": 128, "div": 255, "unit": "scalar" }, "name": "Air damper actual position, degrees"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AD2"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AD2"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AIR_FLAP_HI_AIR_FLAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air flap - upper air flap status"}
   ]},
@@ -622,7 +622,7 @@
   "signals": [
     {"id": "4SERIES_FUEL_T", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AEB"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AEB"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ENG_T_BELOW_98", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Engine temperature below 98 degrees"}
   ]},
@@ -666,11 +666,11 @@
   "signals": [
     {"id": "4SERIES_TRANS_OIL_T_LESS_80", "path": "Transmission", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Transmission oil temperature less than 80 degrees"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AF6"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AF6"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TRANS_OIL_T_80_109", "path": "Transmission", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Transmission oil temperature between 80 degrees and 109 degrees"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AF7"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AF7"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TRANS_OIL_T_110_124", "path": "Transmission", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Transmission oil temperature between 110 degrees and 124 degrees"}
   ]},
@@ -694,7 +694,7 @@
   "signals": [
     {"id": "4SERIES_AAT_20_DEGREES_29", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Ambient temperature between 20 degrees and 29 degrees"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AFD"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AFD"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AAT_30_DEGREES_39", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Ambient temperature between 30 degrees and 39 degrees"}
   ]},
@@ -766,11 +766,11 @@
   "signals": [
     {"id": "4SERIES_CYL_SPECIFIC_ANGULAR_3", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 3"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B53"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B53"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_CYL_SPECIFIC_ANGULAR_4", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 4"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B54"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B54"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_CYL_SPECIFIC_ANGULAR_5", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 5"}
   ]},
@@ -802,7 +802,7 @@
   "signals": [
     {"id": "4SERIES_CYL_SPECIFIC_ANGULAR_12", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 12"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "541D"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "541D"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_EXTERNAL_CHG", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "External charge detected during sleep phase"}
   ]},
@@ -818,7 +818,7 @@
   "signals": [
     {"id": "4SERIES_REFERENCE_POINT_V", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Reference point for the voltage requirement, 12V basis"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5433"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5433"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_OXYGEN_STORAGE_CAP_1_1", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "scalar" }, "name": "Oxygen storage capacity of catalyst 1, bank 1"}
   ]},
@@ -830,15 +830,15 @@
   "signals": [
     {"id": "4SERIES_LAMBDA_OFFSET_SENS_1_2", "path": "Engine", "fmt": { "len": 16, "max": 1, "min": -1, "div": 32767, "sign": true, "unit": "scalar" }, "name": "Lambda offset, sensor 1, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5442"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5442"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_INJ_CURRENT_MAX_FUEL", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 256, "unit": "scalar" }, "name": "Injection current, maximum fuel mass flow of injectors"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5443"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5443"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_INFORMATION_ABOUT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Information about motoring out"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5444"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5444"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_SOOT_MASS_GPF_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Soot mass in the gasoline particulate filter, bank 1"}
   ]},
@@ -846,7 +846,7 @@
   "signals": [
     {"id": "4SERIES_SOOT_MASS_GPF_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Soot mass in the gasoline particulate filter, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5446"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5446"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADAPTED_ASH_MASS_GPF_1", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted ash mass in the gasoline particulate filter, bank 1"}
   ]},
@@ -854,11 +854,11 @@
   "signals": [
     {"id": "4SERIES_ADAPTED_ASH_MASS_GPF_2", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted ash mass in the gasoline particulate filter, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5448"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5448"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADAPTED_TOT_LOADING_1", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted total loading of the gasoline particulate filter, bank 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5449"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5449"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADAPTED_TOT_LOADING_2", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted total loading of the gasoline particulate filter, bank 2"}
   ]},
@@ -886,7 +886,7 @@
   "signals": [
     {"id": "4SERIES_48V_ON_BOARD_NETWORK_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "48V on-board network status relay"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "547A"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "547A"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_48V_BAT_ST_CHG", "path": "Engine", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "percent" }, "name": "48V battery state of charge"}
   ]},
@@ -898,11 +898,11 @@
   "signals": [
     {"id": "4SERIES_48V_BAT_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 819, "min": -819, "div": 40, "add": -819.15, "unit": "amps" }, "name": "48V battery current"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "547E"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "547E"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_48V_ELECTRICAL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "48V electrical system discharge protection"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "547F"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "547F"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_48V_ON_BOARD_NETWORK_GEN", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "amps" }, "name": "48V on-board network generator current"}
   ]},
@@ -918,15 +918,15 @@
   "signals": [
     {"id": "4SERIES_48V_ON_BOARD_NETWORK_DCHG_POWER", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "watts" }, "name": "48V on-board network discharge power, medium drive"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5483"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5483"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_48V_ON_BOARD_NETWORK_DCHG_POWER_SHORT_DRIVE", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "watts" }, "name": "48V on-board network discharge power, short drive"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5484"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5484"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_48V_ON_BOARD_NETWORK_CHG", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "watts" }, "name": "48V on-board network charging power, medium"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5485"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5485"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_48V_ON_BOARD_NETWORK_POWER", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "watts" }, "name": "48V on-board network power, short drive"}
   ]},
@@ -1014,7 +1014,7 @@
   "signals": [
     {"id": "4SERIES_ALCOHOL_PERCENTAGE", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Alcohol percentage in the fuel"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "550E"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "550E"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_INJ_CNT_CURRENT", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Injection counter current reading since the very beginning"}
   ]},
@@ -1034,11 +1034,11 @@
   "signals": [
     {"id": "4SERIES_AAT_UNFILTERED", "path": "Engine", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient temperature, unfiltered"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5514"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5514"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AAT_PHYSICAL_RAW", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Ambient temperature, physical raw value"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5515"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5515"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ENG_T_FIRST_START", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Engine temperature at the first start of the driving cycle, linear"}
   ]},
@@ -1078,7 +1078,7 @@
   "signals": [
     {"id": "4SERIES_ACCEL_SECONDARY_AXIS", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Acceleration of the secondary axis"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5534"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5534"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_STAT_EMERGENCY", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Status emergency running of the entire engine"}
   ]},
@@ -1094,7 +1094,7 @@
   "signals": [
     {"id": "4SERIES_ACCEL_PRIMARY_AXIS", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Acceleration of the primary axis"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "553B"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "553B"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TGT_WHL_TQ_ACCEL", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "newtonMeters" }, "name": "Target wheel torque from accelerator pedal request"}
   ]},
@@ -1102,7 +1102,7 @@
   "signals": [
     {"id": "4SERIES_TQ_LIM_STAT", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Torque limitation status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5541"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5541"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ACT_GEAR_MONITORING", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Actual gear in the monitoring function from gear sensor"}
   ]},
@@ -1110,7 +1110,7 @@
   "signals": [
     {"id": "4SERIES_ADDITIONAL_ENERGY_V", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Additional energy storage voltage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "554B"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "554B"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_IRREGULAR_COMBUSTION", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Irregular combustion event counter"}
   ]},
@@ -1206,7 +1206,7 @@
   "signals": [
     {"id": "4SERIES_STAT_TERMINAL_15_3", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status terminal 15-3"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "55A9"}, "freq": 5, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "55A9"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_STAT_SUP_V_LOAD_IGN", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status of supply voltage load ignition"}
   ]},
@@ -1246,7 +1246,7 @@
   "signals": [
     {"id": "4SERIES_RAW_V_T_SENS_AFTER_1", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "millivolts" }, "name": "Raw voltage of the temperature sensor after the gasoline particulate filter, bank 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "55D1"}, "freq": 5, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "55D1"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_T_SENS_AFTER_GPF_2", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Temperature sensor after the gasoline particulate filter, bank 2"}
   ]},
@@ -1254,7 +1254,7 @@
   "signals": [
     {"id": "4SERIES_RAW_V_T_SENS_AFTER_2", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "millivolts" }, "name": "Raw voltage of the temperature sensor after the gasoline particulate filter, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5607"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5607"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ACT_SPD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Actual speed"}
   ]},
@@ -1262,7 +1262,7 @@
   "signals": [
     {"id": "4SERIES_SUP_V", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "volts" }, "name": "Supply voltage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5609"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5609"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_POWER_CONS", "path": "Engine", "fmt": { "len": 8, "max": 51, "div": 5, "unit": "amps" }, "name": "Power consumption"}
   ]},
@@ -1278,7 +1278,7 @@
   "signals": [
     {"id": "4SERIES_T_DIFF_RESPECTIVE", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Temperature difference of the respective cooling demand"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5617"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5617"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_T_DIFF_RESPECTIVE_OFF", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Temperature difference of the respective cooling demand when switching off"}
   ]},
@@ -1426,7 +1426,7 @@
   "signals": [
     {"id": "4SERIES_P_SENS_DIAGNOSIS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Pressure sensor diagnosis status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56C1"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56C1"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TGT_RAIL_P_CTRL_56C1", "path": "Engine", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "bars" }, "name": "Target rail pressure control, 56C1"}
   ]},
@@ -1434,7 +1434,7 @@
   "signals": [
     {"id": "4SERIES_FILTERED_RAIL_P_ACT_CAN_P", "path": "Engine", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "bars" }, "name": "Filtered rail pressure actual value from CAN, absolute pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56D5"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56D5"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_V_BEHIND_INJ_IGN", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "volts" }, "name": "Voltage behind the injection/ignition relay"}
   ]},
@@ -1446,7 +1446,7 @@
   "signals": [
     {"id": "4SERIES_P_CRANKCASE_DIFF_P", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "kilopascal" }, "name": "Pressure value of the crankcase differential pressure sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "56DB"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56DB"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_CRANKCASE_DIFF_P_V", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "millivolts" }, "name": "Crankcase differential pressure sensor voltage"}
   ]},
@@ -1466,7 +1466,7 @@
   "signals": [
     {"id": "4SERIES_POLE_V_ENERGY", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Pole voltage of the energy storage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "56EE"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56EE"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_CURRENT_ENERGY", "path": "Engine", "fmt": { "len": 16, "max": 1638, "min": -1638, "div": 20, "sign": true, "unit": "amps" }, "name": "Current of the energy storage"}
   ]},
@@ -1482,11 +1482,11 @@
   "signals": [
     {"id": "4SERIES_ST_CHG_QUALITY", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "percent" }, "name": "State of charge quality value of the energy storage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "56F2"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56F2"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_CELL_V_CELL_1", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Cell voltage, cell 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "56F3"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56F3"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_CELL_V_CELL_2", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Cell voltage, cell 2"}
   ]},
@@ -1498,7 +1498,7 @@
   "signals": [
     {"id": "4SERIES_CELL_V_CELL_4", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Cell voltage, cell 4"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "56F6"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56F6"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_CELL_V_CELL_5", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Cell voltage, cell 5"}
   ]},
@@ -1526,7 +1526,7 @@
   "signals": [
     {"id": "4SERIES_STAT_TRANS", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status of transmission interventions via CAN"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5738"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5738"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_LOW_PASS_FILTERED_P", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 256, "unit": "kilopascal" }, "name": "Low-pass filtered intake manifold pressure"}
   ]},
@@ -1558,7 +1558,7 @@
   "signals": [
     {"id": "4SERIES_RAW_POS_HI_MECH_STOP", "path": "Engine", "fmt": { "len": 16, "max": 31.99, "min": -32, "div": 1024, "sign": true, "unit": "millimeters" }, "name": "Raw position of upper mechanical stop, electric wastegate, flap open"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "576B"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "576B"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_RAW_POS_LO_MECH_STOP", "path": "Engine", "fmt": { "len": 16, "max": 31.99, "min": -32, "div": 1024, "sign": true, "unit": "millimeters" }, "name": "Raw position of lower mechanical stop, electric wastegate, closed"}
   ]},
@@ -1594,7 +1594,7 @@
   "signals": [
     {"id": "4SERIES_MACHINE_OUTPUT", "path": "Engine", "fmt": { "len": 16, "max": 4095, "min": -4096, "div": 8, "sign": true, "unit": "amps" }, "name": "Machine output current"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "579B"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "579B"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_T_PF_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Temperature in the particulate filter, bank 1"}
   ]},
@@ -1610,7 +1610,7 @@
   "signals": [
     {"id": "4SERIES_TGT_AIR_MASS_FLOW", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "kilogramsPerHour" }, "name": "Target air mass flow"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57A3"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57A3"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TOT_REFLEX_STARTS", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Total reflex starts at the last starter exchange"}
   ]},
@@ -1622,7 +1622,7 @@
   "signals": [
     {"id": "4SERIES_RAW_P_GPF_P_SENS", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "kilopascal" }, "name": "Raw pressure value, gasoline particulate filter pressure sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57AD"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57AD"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AIR_MASS_FLOW_AIR", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilogramsPerHour" }, "name": "Air mass flow air mass meter, corrected and filtered, for flow controller difference"}
   ]},
@@ -1638,7 +1638,7 @@
   "signals": [
     {"id": "4SERIES_GEN_SPD", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "Generator speed"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57C1"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57C1"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_BOOST_P_SENS_AVG", "path": "Engine", "fmt": { "len": 16, "max": 819, "div": 80, "unit": "kilopascal" }, "name": "Boost pressure from the sensor, average"}
   ]},
@@ -1678,7 +1678,7 @@
   "signals": [
     {"id": "4SERIES_TIME_SINCE_LAST", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Time since the last refueling"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57E3"}, "freq": 30, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57E3"}, "freq": 30, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TIME_SINCE_LAST_REFUELING", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "minutes" }, "name": "Time since the last refueling"}
   ]},
@@ -1690,7 +1690,7 @@
   "signals": [
     {"id": "4SERIES_AVG_MEAS_AIR_MASS", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Average of measured air mass meter values for mass flow diagnosis at idle, LL"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57FB"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57FB"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_INT_CAM_ADJUSTER_1", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "min": -100, "mul": 25, "div": 8192, "sign": true, "unit": "percent" }, "name": "Intake camshaft adjuster duty cycle, bank 1"}
   ]},
@@ -1718,7 +1718,7 @@
   "signals": [
     {"id": "4SERIES_TOT_LAMBDA_ADPT_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Total lambda adaptation, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "580A"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "580A"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_SENS_T", "path": "Engine", "fmt": { "len": 16, "max": 6148, "mul": 3, "div": 32, "add": 5, "unit": "celsius" }, "name": "Sensor temperature"}
   ]},
@@ -1758,11 +1758,11 @@
   "signals": [
     {"id": "4SERIES_LAMBDA_SETPOINT", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 16, "div": 65536, "unit": "scalar" }, "name": "Lambda target"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5817"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5817"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AAT_12_2", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Ambient temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5818"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5818"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AIR_MASS_FLOW_12", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 4, "unit": "kilogramsPerHour" }, "name": "Air mass flow"}
   ]},
@@ -1790,7 +1790,7 @@
   "signals": [
     {"id": "4SERIES_STAT_TERMINAL_15", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status of terminal 15"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5821"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5821"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_CTRL_UNIT_T", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Control unit temperature"}
   ]},
@@ -1878,7 +1878,7 @@
   "signals": [
     {"id": "4SERIES_BAT_V_RECORDED_ANALOG", "path": "Transmission", "fmt": { "len": 8, "max": 24.02, "mul": 471, "div": 5000, "unit": "volts" }, "name": "Battery voltage recorded by the analog-to-digital converter"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583D"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583D"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_OP_HOURS_CNT_12", "path": "Engine", "fmt": { "len": 16, "max": 393210, "mul": 6, "unit": "minutes" }, "name": "Operating hours counter"}
   ]},
@@ -1926,7 +1926,7 @@
   "signals": [
     {"id": "4SERIES_V_THROTTLE_VLV_2", "path": "Engine", "fmt": { "len": 16, "max": 79.99, "mul": 5, "div": 4096, "unit": "volts" }, "name": "Voltage throttle valve potentiometer 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "584D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "584D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_MASS_FLOW_TANK", "path": "Engine", "fmt": { "len": 16, "max": 25.59, "div": 2560, "unit": "kilogramsPerHour" }, "name": "Mass flow of tank ventilation into the intake manifold"}
   ]},
@@ -2010,7 +2010,7 @@
   "signals": [
     {"id": "4SERIES_UNFILTERED_HIGH_P_P", "path": "Engine", "fmt": { "len": 16, "max": 327, "div": 200, "unit": "bars" }, "name": "Unfiltered high pressure raw value, relative pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5877"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5877"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_VARIABLE_VLV_TIM_MOTOR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "degrees" }, "name": "Variable valve timing motor rotor position"}
   ]},
@@ -2022,7 +2022,7 @@
   "signals": [
     {"id": "4SERIES_PERIOD_ZERO_SENS_SIG", "path": "Engine", "fmt": { "len": 16, "max": 6.55, "div": 10000, "unit": "milliseconds" }, "name": "Period of the zero sensor signal"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "587D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "587D"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_STAT_ZEROING_SENS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status zeroing sensor"}
   ]},
@@ -2082,7 +2082,7 @@
   "signals": [
     {"id": "4SERIES_CLU_MOTOR_TQ_ACT", "path": "Transmission", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "newtonMeters" }, "name": "Clutch motor torque actual value"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5892"}, "freq": 0.25, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5892"}, "freq": 0.25, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AMBIENT_MINUS_BRAKE_P", "path": "Control", "fmt": { "len": 16, "max": 127, "min": -128, "div": 256, "sign": true, "unit": "kilopascal" }, "name": "Ambient minus brake booster pressure difference, sensor raw value"}
   ]},
@@ -2122,7 +2122,7 @@
   "signals": [
     {"id": "4SERIES_NUM_DETECTED_VVT_POS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control errors"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589E"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589E"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TGT_ECCENTRIC_ANG_VVT", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "degrees" }, "name": "Target eccentric angle VVT"}
   ]},
@@ -2166,7 +2166,7 @@
   "signals": [
     {"id": "4SERIES_ADJ_RANGE_ECCENTRIC", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "degrees" }, "name": "Adjustment range of the eccentric angle"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58AC"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58AC"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TERMINAL_V_ELEC", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Terminal voltage of the electric machine"}
   ]},
@@ -2178,7 +2178,7 @@
   "signals": [
     {"id": "4SERIES_PERIOD_DUR_AIR_MASS", "path": "Engine", "fmt": { "len": 16, "max": 6.55, "div": 10000, "unit": "milliseconds" }, "name": "Period duration for air mass meter mass flow"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58B7"}, "freq": 0.25, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58B7"}, "freq": 0.25, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_CURRENT_BRAKE_P", "path": "Control", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "kilopascal" }, "name": "Current brake pressure"}
   ]},
@@ -2190,7 +2190,7 @@
   "signals": [
     {"id": "4SERIES_VARIABLE_VLV_TIM_MOTOR_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 199, "min": -200, "mul": 25, "div": 4096, "sign": true, "unit": "amps" }, "name": "Variable valve timing motor current"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58BD"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58BD"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_STAT_ERROR_OVERLOAD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status error overload VVT1"}
   ]},
@@ -2254,7 +2254,7 @@
   "signals": [
     {"id": "4SERIES_ACT_OP_MODE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Actual operating mode"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58E5"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58E5"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_FILTERED_SPARK_1", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Filtered spark burning time cylinder 1"}
   ]},
@@ -2306,7 +2306,7 @@
   "signals": [
     {"id": "4SERIES_V_FUEL_LOW_P_SENS_1", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Voltage fuel low pressure sensor in 1 ms grid"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58F6"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58F6"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TGT_V_VVT_POS", "path": "Engine", "fmt": { "len": 16, "max": 25.59, "min": -25.6, "div": 1280, "sign": true, "unit": "volts" }, "name": "Target voltage of the VVT position controller"}
   ]},
@@ -2326,7 +2326,7 @@
   "signals": [
     {"id": "4SERIES_FILTERED_SPARK_5", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Filtered spark burning time cylinder 5"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5903"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5903"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_FILTERED_SPARK_6", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Filtered spark burning time cylinder 6"}
   ]},
@@ -2342,7 +2342,7 @@
   "signals": [
     {"id": "4SERIES_STAT_FAULT_MEMORY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Status of fault memory entry without critical dual-mass flywheel fault"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5910"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5910"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_SET_SPD_ELEC_WATER", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "rpm" }, "name": "Set speed of electric water pump"}
   ]},
@@ -2358,7 +2358,7 @@
   "signals": [
     {"id": "4SERIES_V_CONV_STAT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Voltage converter status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5918"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5918"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_UTILIZATION_V_CONV", "path": "Transmission", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "percent" }, "name": "Utilization of the voltage converter"}
   ]},
@@ -2386,11 +2386,11 @@
   "signals": [
     {"id": "4SERIES_ETHANOL_CONTENT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Ethanol content, raw value from the sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5939"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5939"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_ETHANOL_CONTENT_INJ", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Ethanol content at the injection valve"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "593A"}, "freq": 1, "filter": { "from": 2014 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "593A"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_TOT_MASS_GASOLINE", "path": "Engine", "fmt": { "len": 16, "max": 1398, "mul": 699, "div": 32767, "unit": "scalar" }, "name": "Total mass of gasoline and alcohol in the oil"}
   ]},
@@ -2398,7 +2398,7 @@
   "signals": [
     {"id": "4SERIES_GEAR_SENS_ERROR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear sensor error message"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5940"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5940"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ACT_GEAR_GEAR_SENS", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Actual gear from the gear sensor"}
   ]},
@@ -2414,7 +2414,7 @@
   "signals": [
     {"id": "4SERIES_NUM_VVT_EMERGENCY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of VVT emergency runs until replacement"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5946"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5946"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_NUM_VVT_EMERGENCY_RUNS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of VVT emergency runs"}
   ]},
@@ -2422,15 +2422,15 @@
   "signals": [
     {"id": "4SERIES_FUEL_MIXTURE_CORR", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Fuel mixture correction factor for injection time"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5949"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5949"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_FUEL_TANK_LEVEL_LEFT", "path": "Engine", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "liters" }, "name": "Fuel tank level, left half"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "594A"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "594A"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_FUEL_TANK_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "liters" }, "name": "Fuel tank level, right half"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "594B"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "594B"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_FUEL_PMP_CTRL_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "percent" }, "name": "Fuel pump control duty cycle"}
   ]},
@@ -2442,11 +2442,11 @@
   "signals": [
     {"id": "4SERIES_ACT_POWER_CONS", "path": "Engine", "fmt": { "len": 8, "max": 200, "min": -55, "add": -55, "unit": "amps" }, "name": "Actual power consumption"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5951"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5951"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_ACT_OP_V", "path": "Engine", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "volts" }, "name": "Actual operating voltage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5952"}, "freq": 5, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5952"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_ACT_T", "path": "Engine", "fmt": { "len": 8, "max": 200, "min": -55, "add": -55, "unit": "celsius" }, "name": "Actual temperature"}
   ]},
@@ -2462,7 +2462,7 @@
   "signals": [
     {"id": "4SERIES_COMPONENT_T_RAW", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "unit": "celsius" }, "name": "Component temperature, raw value"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5960"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5960"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ACT_STROKE_ADJ", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "millimeters" }, "name": "Actual value of the stroke adjustment"}
   ]},
@@ -2482,7 +2482,7 @@
   "signals": [
     {"id": "4SERIES_CTRL_STAND_CONSUMERS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Control of stand consumers"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5986"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5986"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_ENERGY_STAT_TERMINAL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Energy status for terminal control"}
   ]},
@@ -2526,7 +2526,7 @@
   "signals": [
     {"id": "4SERIES_BASIC_ELECTRICAL_SYSTEM_ENERGY_STORAGE_ST_CHG_QUALITY", "path": "Engine", "fmt": { "len": 8, "max": 129, "min": -126, "add": -126, "unit": "percent" }, "name": "Basic electrical system energy storage state of charge quality value"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "59AE"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59AE"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_INTERNAL_RES_ENERGY", "path": "Engine", "fmt": { "len": 16, "max": 131, "div": 500, "unit": "milliohms" }, "name": "Internal resistance of the energy storage"}
   ]},
@@ -2546,7 +2546,7 @@
   "signals": [
     {"id": "4SERIES_TOT_DUR_TOT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Total duration of total discharges"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59BD"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59BD"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_AVG_CAM_ROT_ANG", "path": "Engine", "fmt": { "len": 32, "max": 47185919, "min": -47185920, "mul": 45, "div": 2048, "sign": true, "unit": "degrees" }, "name": "Average camshaft rotation angle"}
   ]},
@@ -2562,7 +2562,7 @@
   "signals": [
     {"id": "4SERIES_EXH_CAM_ANGULAR_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 719, "min": -720, "mul": 45, "div": 2048, "sign": true, "unit": "degrees" }, "name": "Exhaust camshaft angular offset, reference adaptation"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59C2"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59C2"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ANG_CORR_CNT_ON_VVT_T", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Angle correction counter on VVT temperature overload"}
   ]},
@@ -2586,7 +2586,7 @@
   "signals": [
     {"id": "4SERIES_RAIL_P_SENS_V_MEAN", "path": "Engine", "fmt": { "len": 16, "max": 19.99, "mul": 5, "div": 16384, "unit": "volts" }, "name": "Rail pressure sensor voltage, mean"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59EB"}, "freq": 0.25, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59EB"}, "freq": 0.25, "filter": { "from": 2014 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_VSS_FRONT_OR_REAR", "path": "Engine", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "kilometersPerHour" }, "name": "Vehicle speed at front or rear axle or at center of gravity"}
   ]},
@@ -2618,7 +2618,7 @@
   "signals": [
     {"id": "4SERIES_IGN_ANG_OUTPUT", "path": "Engine", "fmt": { "len": 8, "max": 95.25, "min": -96, "mul": 3, "div": 4, "sign": true, "unit": "degrees" }, "name": "Ignition angle output"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59FD"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59FD"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_TGT_IGN_ANG_TQ", "path": "Engine", "fmt": { "len": 8, "max": 95.25, "min": -96, "mul": 3, "div": 4, "sign": true, "unit": "degrees" }, "name": "Target ignition angle from torque intervention"}
   ]},
@@ -2634,7 +2634,7 @@
   "signals": [
     {"id": "4SERIES_CTRL_ELEC_WATER_PMP", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "Control value of electric water pump for 48V component cooling"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "6320"}, "freq": 1, "filter": { "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "6320"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "4SERIES_CTRL_DUAL_CLU_TRANS_OFF", "path": "Transmission", "fmt": { "len": 16, "max": 399, "min": -400, "mul": 25, "div": 2048, "sign": true, "unit": "percent" }, "name": "Control value of the dual-clutch transmission shut-off valve"}
   ]},

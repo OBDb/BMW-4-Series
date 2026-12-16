@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     4SERIES_48V_BAT_V: 43.36
   response: 612F10562547B0878
+- expected_values:
+    4SERIES_48V_BAT_V: 43.4
+  response: 612F10562547B087A
+- expected_values:
+    4SERIES_48V_BAT_V: 43.42
+  response: 612F10562547B087B
+- expected_values:
+    4SERIES_48V_BAT_V: 44.56
+  response: 612F10562547B08B4

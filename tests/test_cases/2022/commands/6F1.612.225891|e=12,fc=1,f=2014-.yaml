@@ -4,5 +4,14 @@ test_cases:
     4SERIES_CLU_MOTOR_TQ_ACT: 0
   response: 612F1056258910000
 - expected_values:
+    4SERIES_CLU_MOTOR_TQ_ACT: 21
+  response: 612F105625891002A
+- expected_values:
+    4SERIES_CLU_MOTOR_TQ_ACT: 35
+  response: 612F1056258910046
+- expected_values:
     4SERIES_CLU_MOTOR_TQ_ACT: -117
   response: 612F105625891FF16
+- expected_values:
+    4SERIES_CLU_MOTOR_TQ_ACT: -1.5
+  response: 612F105625891FFFD

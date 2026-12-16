@@ -4,5 +4,14 @@ test_cases:
     4SERIES_REFERENCE_TQ_MIS: 0
   response: 612F1056257A00000
 - expected_values:
+    4SERIES_REFERENCE_TQ_MIS: 5.33752
+  response: 612F1056257A00DAA
+- expected_values:
     4SERIES_REFERENCE_TQ_MIS: 6.88782
   response: 612F1056257A011A2
+- expected_values:
+    4SERIES_REFERENCE_TQ_MIS: 19.08417
+  response: 612F1056257A030DB
+- expected_values:
+    4SERIES_REFERENCE_TQ_MIS: 19.88983
+  response: 612F1056257A032EB

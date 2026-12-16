@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     4SERIES_THROTTLE_VLV_ANG_TGT_ON: 4.70588
   response: 612F10462583F0C
+- expected_values:
+    4SERIES_THROTTLE_VLV_ANG_TGT_ON: 8.23529
+  response: 612F10462583F15
+- expected_values:
+    4SERIES_THROTTLE_VLV_ANG_TGT_ON: 13.33333
+  response: 612F10462583F22
+- expected_values:
+    4SERIES_THROTTLE_VLV_ANG_TGT_ON: 14.11765
+  response: 612F10462583F24
+- expected_values:
+    4SERIES_THROTTLE_VLV_ANG_TGT_ON: 17.2549
+  response: 612F10462583F2C

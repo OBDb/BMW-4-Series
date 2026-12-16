@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_ENG_COMPUTER_SUP_V: 14840
   response: 612F10562563402E6
+- expected_values:
+    4SERIES_ENG_COMPUTER_SUP_V: 14880
+  response: 612F10562563402E8

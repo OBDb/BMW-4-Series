@@ -1,5 +1,14 @@
 command_id: 6F1.612.225480|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_V: 42.8
+  response: 612F10562548001AC
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_V: 43.2
+  response: 612F10562548001B0
+- expected_values:
     4SERIES_48V_ON_BOARD_NETWORK_V: 43.4
   response: 612F10562548001B2
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_V: 45.7
+  response: 612F10562548001C9

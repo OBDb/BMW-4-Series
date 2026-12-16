@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_MAX_ENG_T_REACHED: 45.56
   response: 612F1056255160C73
+- expected_values:
+    4SERIES_MAX_ENG_T_REACHED: 58.16
+  response: 612F1056255160CF1
+- expected_values:
+    4SERIES_MAX_ENG_T_REACHED: 68.36
+  response: 612F1056255160D57
+- expected_values:
+    4SERIES_MAX_ENG_T_REACHED: 70.56
+  response: 612F1056255160D6D
+- expected_values:
+    4SERIES_MAX_ENG_T_REACHED: 71.26
+  response: 612F1056255160D74

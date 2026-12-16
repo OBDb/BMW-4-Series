@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_FILTERED_FUEL_FLOW: 1.83
   response: 612F10562561800B7
+- expected_values:
+    4SERIES_FILTERED_FUEL_FLOW: 3
+  response: 612F105625618012C
+- expected_values:
+    4SERIES_FILTERED_FUEL_FLOW: 3.01
+  response: 612F105625618012D
+- expected_values:
+    4SERIES_FILTERED_FUEL_FLOW: 3.36
+  response: 612F1056256180150
+- expected_values:
+    4SERIES_FILTERED_FUEL_FLOW: 3.56
+  response: 612F1056256180164

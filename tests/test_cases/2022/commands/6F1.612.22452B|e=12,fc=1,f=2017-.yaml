@@ -1,5 +1,17 @@
 command_id: 6F1.612.22452B|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_TGT_INT_SPREAD: 67.1
+  response: 612F10562452B029F
+- expected_values:
+    4SERIES_TGT_INT_SPREAD: 94.6
+  response: 612F10562452B03B2
+- expected_values:
     4SERIES_TGT_INT_SPREAD: 106.3
   response: 612F10562452B0427
+- expected_values:
+    4SERIES_TGT_INT_SPREAD: 109.5
+  response: 612F10562452B0447
+- expected_values:
+    4SERIES_TGT_INT_SPREAD: 122.5
+  response: 612F10562452B04C9

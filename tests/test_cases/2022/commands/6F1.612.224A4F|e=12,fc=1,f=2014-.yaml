@@ -1,8 +1,20 @@
 command_id: 6F1.612.224A4F|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_OUTPUT_IGN_ANG_5: 1.9
+  response: 612F105624A4F0013
+- expected_values:
     4SERIES_OUTPUT_IGN_ANG_5: 10.9
   response: 612F105624A4F006D
+- expected_values:
+    4SERIES_OUTPUT_IGN_ANG_5: 12
+  response: 612F105624A4F0078
+- expected_values:
+    4SERIES_OUTPUT_IGN_ANG_5: 13.1
+  response: 612F105624A4F0083
+- expected_values:
+    4SERIES_OUTPUT_IGN_ANG_5: 13.5
+  response: 612F105624A4F0087
 - expected_values:
     4SERIES_OUTPUT_IGN_ANG_5: 15.5
   response: 612F105624A4F009B

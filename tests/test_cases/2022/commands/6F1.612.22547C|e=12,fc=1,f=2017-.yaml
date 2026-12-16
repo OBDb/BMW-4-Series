@@ -4,5 +4,17 @@ test_cases:
     4SERIES_48V_BAT_CURRENT: -1.575
   response: 612F10562547C7FBF
 - expected_values:
+    4SERIES_48V_BAT_CURRENT: 12.1
+  response: 612F10562547C81E2
+- expected_values:
+    4SERIES_48V_BAT_CURRENT: 12.225
+  response: 612F10562547C81E7
+- expected_values:
+    4SERIES_48V_BAT_CURRENT: 13.05
+  response: 612F10562547C8208
+- expected_values:
     4SERIES_48V_BAT_CURRENT: 13.125
   response: 612F10562547C820B
+- expected_values:
+    4SERIES_48V_BAT_CURRENT: 14.45
+  response: 612F10562547C8240

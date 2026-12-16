@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_T_ON_ELECTRONICS: 14
   response: 612F10562560A0040
+- expected_values:
+    4SERIES_T_ON_ELECTRONICS: 19
+  response: 612F10562560A0045
+- expected_values:
+    4SERIES_T_ON_ELECTRONICS: 21
+  response: 612F10562560A0047
+- expected_values:
+    4SERIES_T_ON_ELECTRONICS: 24
+  response: 612F10562560A004A
+- expected_values:
+    4SERIES_T_ON_ELECTRONICS: 27
+  response: 612F10562560A004D

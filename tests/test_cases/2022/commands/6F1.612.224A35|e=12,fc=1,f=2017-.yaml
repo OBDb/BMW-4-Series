@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     4SERIES_UNEVEN_RUNNING_CYL_6_12: 2.1875
   response: 612F105624A350023
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_6_12: -7
+  response: 612F105624A35FF90
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_6_12: -5.4375
+  response: 612F105624A35FFA9
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_6_12: -1.875
+  response: 612F105624A35FFE2
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_6_12: -0.6875
+  response: 612F105624A35FFF5

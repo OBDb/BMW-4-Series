@@ -1,5 +1,17 @@
 command_id: 6F1.612.224603|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_INT_VLV_LIFT_TGT: 0.375
+  response: 612F1056246030177
+- expected_values:
+    4SERIES_INT_VLV_LIFT_TGT: 0.409
+  response: 612F1056246030199
+- expected_values:
+    4SERIES_INT_VLV_LIFT_TGT: 0.413
+  response: 612F105624603019D
+- expected_values:
     4SERIES_INT_VLV_LIFT_TGT: 0.509
   response: 612F10562460301FD
+- expected_values:
+    4SERIES_INT_VLV_LIFT_TGT: 0.539
+  response: 612F105624603021B

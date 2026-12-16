@@ -1,0 +1,5 @@
+command_id: 6F1.612.226320|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_CTRL_DUAL_CLU_TRANS_OFF: 0
+  response: 612F1056263200000

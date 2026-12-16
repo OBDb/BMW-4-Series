@@ -1,5 +1,11 @@
 command_id: 6F1.612.225531|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_COORDINATED_TGT_TQ: 910
+  response: 612F105625531038E
+- expected_values:
+    4SERIES_COORDINATED_TGT_TQ: 1116
+  response: 612F105625531045C
+- expected_values:
     4SERIES_COORDINATED_TGT_TQ: -50
   response: 612F105625531FFCE

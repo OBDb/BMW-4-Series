@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     4SERIES_ACT_GEAR: 0
   response: 612F10462588100
+- expected_values:
+    4SERIES_ACT_GEAR: 1
+  response: 612F10462588101
+- expected_values:
+    4SERIES_ACT_GEAR: 2
+  response: 612F10462588102
+- expected_values:
+    4SERIES_ACT_GEAR: 4
+  response: 612F10462588104
