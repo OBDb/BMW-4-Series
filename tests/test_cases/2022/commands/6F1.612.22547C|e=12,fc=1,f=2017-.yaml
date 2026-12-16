@@ -1,0 +1,8 @@
+command_id: 6F1.612.22547C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_48V_BAT_CURRENT: -1.575
+  response: 612F10562547C7FBF
+- expected_values:
+    4SERIES_48V_BAT_CURRENT: 13.125
+  response: 612F10562547C820B

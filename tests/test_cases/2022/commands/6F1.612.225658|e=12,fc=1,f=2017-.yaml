@@ -1,0 +1,8 @@
+command_id: 6F1.612.225658|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_FILTERED_RAIL_P_ACT_P: 134.62
+  response: 612F1056256581A4B
+- expected_values:
+    4SERIES_FILTERED_RAIL_P_ACT_P: 147.22
+  response: 612F1056256581CC1

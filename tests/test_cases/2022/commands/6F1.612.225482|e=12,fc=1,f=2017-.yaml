@@ -1,0 +1,5 @@
+command_id: 6F1.612.225482|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_48V_ON_BOARD_NETWORK_DCHG_POWER: 2997
+  response: 612F1056254820BB5

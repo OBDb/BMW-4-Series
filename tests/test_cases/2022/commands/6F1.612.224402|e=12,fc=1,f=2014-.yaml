@@ -1,0 +1,8 @@
+command_id: 6F1.612.224402|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_OIL_T_AFTER_FLT: 45
+  response: 612F105624402007C
+- expected_values:
+    4SERIES_OIL_T_AFTER_FLT: 49.5
+  response: 612F1056244020082
