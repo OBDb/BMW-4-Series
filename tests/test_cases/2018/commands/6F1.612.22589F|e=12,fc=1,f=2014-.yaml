@@ -1,0 +1,8 @@
+command_id: 6F1.612.22589F|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_BAT_T: 16.5
+  response: 612F10462589F56
+- expected_values:
+    4SERIES_BAT_T: 18
+  response: 612F10462589F58

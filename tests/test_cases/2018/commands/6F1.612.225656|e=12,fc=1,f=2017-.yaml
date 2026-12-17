@@ -1,0 +1,32 @@
+command_id: 6F1.612.225656|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0
+  response: 612F1056256560000
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.24198
+  response: 612F10562565600CB
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.38859
+  response: 612F1056256560146
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.50302
+  response: 612F10562565601A6
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.54832
+  response: 612F10562565601CC
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.55309
+  response: 612F10562565601D0
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.55786
+  response: 612F10562565601D4
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 0.88685
+  response: 612F10562565602E8
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 2.64386
+  response: 612F10562565608AA
+- expected_values:
+    4SERIES_FUEL_VOLUME_FLOW: 12.06304
+  response: 612F1056256562788

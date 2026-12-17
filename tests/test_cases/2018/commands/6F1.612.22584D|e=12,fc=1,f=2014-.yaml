@@ -1,0 +1,23 @@
+command_id: 6F1.612.22584D|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_MASS_FLOW_TANK: 0
+  response: 612F10562584D0000
+- expected_values:
+    4SERIES_MASS_FLOW_TANK: 0.02969
+  response: 612F10562584D004C
+- expected_values:
+    4SERIES_MASS_FLOW_TANK: 0.2875
+  response: 612F10562584D02E0
+- expected_values:
+    4SERIES_MASS_FLOW_TANK: 0.64102
+  response: 612F10562584D0669
+- expected_values:
+    4SERIES_MASS_FLOW_TANK: 0.77344
+  response: 612F10562584D07BC
+- expected_values:
+    4SERIES_MASS_FLOW_TANK: 1.69883
+  response: 612F10562584D10FD
+- expected_values:
+    4SERIES_MASS_FLOW_TANK: 2.37773
+  response: 612F10562584D17C7

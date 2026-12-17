@@ -1,0 +1,26 @@
+command_id: 6F1.612.22452A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 83.6
+  response: 612F10562452A0344
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 94.5
+  response: 612F10562452A03B1
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 104
+  response: 612F10562452A0410
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 104.7
+  response: 612F10562452A0417
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 109.5
+  response: 612F10562452A0447
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 116
+  response: 612F10562452A0488
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 117.5
+  response: 612F10562452A0497
+- expected_values:
+    4SERIES_TGT_EXH_SPREAD: 120
+  response: 612F10562452A04B0

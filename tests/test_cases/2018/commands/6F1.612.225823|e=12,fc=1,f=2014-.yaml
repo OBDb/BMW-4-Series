@@ -1,0 +1,11 @@
+command_id: 6F1.612.225823|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_SHUTDOWN_TIME: 111
+  response: 612F105625823006F
+- expected_values:
+    4SERIES_SHUTDOWN_TIME: 173
+  response: 612F10562582300AD
+- expected_values:
+    4SERIES_SHUTDOWN_TIME: 396
+  response: 612F105625823018C

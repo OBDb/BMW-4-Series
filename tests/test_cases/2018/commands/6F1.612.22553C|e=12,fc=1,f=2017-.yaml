@@ -1,0 +1,22 @@
+command_id: 6F1.612.22553C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_TQ_LIM_STAT: 0
+  response: |-
+    612F1100762553C0000
+    612F1210000FFFFFFFF
+- expected_values:
+    4SERIES_TQ_LIM_STAT: 4
+  response: |-
+    612F1100762553C0000
+    612F1210004FFFFFFFF
+- expected_values:
+    4SERIES_TQ_LIM_STAT: 2048
+  response: |-
+    612F1100762553C0000
+    612F1210800FFFFFFFF
+- expected_values:
+    4SERIES_TQ_LIM_STAT: 262144
+  response: |-
+    612F1100762553C0004
+    612F1210000FFFFFFFF

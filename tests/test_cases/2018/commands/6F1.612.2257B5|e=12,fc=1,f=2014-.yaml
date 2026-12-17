@@ -1,0 +1,32 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_GEN_SPD: 1966
+  response: 612F1056257B507AE
+- expected_values:
+    4SERIES_GEN_SPD: 1982
+  response: 612F1056257B507BE
+- expected_values:
+    4SERIES_GEN_SPD: 2016
+  response: 612F1056257B507E0
+- expected_values:
+    4SERIES_GEN_SPD: 2049
+  response: 612F1056257B50801
+- expected_values:
+    4SERIES_GEN_SPD: 3061
+  response: 612F1056257B50BF5
+- expected_values:
+    4SERIES_GEN_SPD: 3329
+  response: 612F1056257B50D01
+- expected_values:
+    4SERIES_GEN_SPD: 3658
+  response: 612F1056257B50E4A
+- expected_values:
+    4SERIES_GEN_SPD: 3968
+  response: 612F1056257B50F80
+- expected_values:
+    4SERIES_GEN_SPD: 4842
+  response: 612F1056257B512EA
+- expected_values:
+    4SERIES_GEN_SPD: 7649
+  response: 612F1056257B51DE1

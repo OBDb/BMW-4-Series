@@ -1,0 +1,32 @@
+command_id: 6F1.612.22597F|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BAT_POWER: -17.04
+  response: 612F10562597F08EF
+- expected_values:
+    4SERIES_BAT_POWER: -9.68
+  response: 612F10562597F094B
+- expected_values:
+    4SERIES_BAT_POWER: -7.6
+  response: 612F10562597F0965
+- expected_values:
+    4SERIES_BAT_POWER: -7.28
+  response: 612F10562597F0969
+- expected_values:
+    4SERIES_BAT_POWER: -5.92
+  response: 612F10562597F097A
+- expected_values:
+    4SERIES_BAT_POWER: -4.8
+  response: 612F10562597F0988
+- expected_values:
+    4SERIES_BAT_POWER: -3.68
+  response: 612F10562597F0996
+- expected_values:
+    4SERIES_BAT_POWER: -1.04
+  response: 612F10562597F09B7
+- expected_values:
+    4SERIES_BAT_POWER: -0.96
+  response: 612F10562597F09B8
+- expected_values:
+    4SERIES_BAT_POWER: 14.08
+  response: 612F10562597F0A74

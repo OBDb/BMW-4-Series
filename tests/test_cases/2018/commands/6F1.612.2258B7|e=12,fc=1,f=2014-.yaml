@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258B7|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 0
+  response: 612F1046258B700
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 1.4
+  response: 612F1046258B70E
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 1.5
+  response: 612F1046258B70F
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 2.1
+  response: 612F1046258B715

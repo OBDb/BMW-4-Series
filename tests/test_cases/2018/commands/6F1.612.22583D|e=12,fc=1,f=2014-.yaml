@@ -1,0 +1,11 @@
+command_id: 6F1.612.22583D|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_OP_HOURS_CNT_12: 225342
+  response: 612F10562583D92B5
+- expected_values:
+    4SERIES_OP_HOURS_CNT_12: 225348
+  response: 612F10562583D92B6
+- expected_values:
+    4SERIES_OP_HOURS_CNT_12: 225360
+  response: 612F10562583D92B8

@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DC|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_INTERVAL_CNT: 0
+  response: 612F1056258DC0000
+- expected_values:
+    4SERIES_INTERVAL_CNT: 400
+  response: 612F1056258DC0190
+- expected_values:
+    4SERIES_INTERVAL_CNT: 1297
+  response: 612F1056258DC0511

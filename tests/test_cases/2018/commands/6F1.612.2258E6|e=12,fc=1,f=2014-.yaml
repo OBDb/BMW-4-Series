@@ -1,0 +1,32 @@
+command_id: 6F1.612.2258E6|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 0.739
+  response: 612F1056258E602E3
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 1.011
+  response: 612F1056258E603F3
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 1.893
+  response: 612F1056258E60765
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.011
+  response: 612F1056258E607DB
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.17
+  response: 612F1056258E6087A
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.209
+  response: 612F1056258E608A1
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.279
+  response: 612F1056258E608E7
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.366
+  response: 612F1056258E6093E
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.448
+  response: 612F1056258E60990
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.456
+  response: 612F1056258E60998

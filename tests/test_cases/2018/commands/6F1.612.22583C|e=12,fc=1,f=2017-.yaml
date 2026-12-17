@@ -1,0 +1,20 @@
+command_id: 6F1.612.22583C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 14.2242
+  response: 612F10462583C97
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 14.4126
+  response: 612F10462583C99
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 14.5068
+  response: 612F10462583C9A
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 14.601
+  response: 612F10462583C9B
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 14.6952
+  response: 612F10462583C9C
+- expected_values:
+    4SERIES_BAT_V_RECORDED_ANALOG: 14.7894
+  response: 612F10462583C9D

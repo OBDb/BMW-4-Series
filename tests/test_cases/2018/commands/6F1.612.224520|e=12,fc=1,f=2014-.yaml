@@ -1,0 +1,23 @@
+command_id: 6F1.612.224520|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_EFFECTIVE_ENG_POWER: 0
+  response: 612F1056245200000
+- expected_values:
+    4SERIES_EFFECTIVE_ENG_POWER: 0.74768
+  response: 612F1056245200031
+- expected_values:
+    4SERIES_EFFECTIVE_ENG_POWER: 0.79346
+  response: 612F1056245200034
+- expected_values:
+    4SERIES_EFFECTIVE_ENG_POWER: 2.47192
+  response: 612F10562452000A2
+- expected_values:
+    4SERIES_EFFECTIVE_ENG_POWER: 7.37
+  response: 612F10562452001E3
+- expected_values:
+    4SERIES_EFFECTIVE_ENG_POWER: 18.15796
+  response: 612F10562452004A6
+- expected_values:
+    4SERIES_EFFECTIVE_ENG_POWER: 55.63354
+  response: 612F1056245200E3E

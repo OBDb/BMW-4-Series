@@ -1,0 +1,32 @@
+command_id: 6F1.612.225956|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.01562
+  response: 612F1056259560004
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.05078
+  response: 612F105625956000D
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.05859
+  response: 612F105625956000F
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.08984
+  response: 612F1056259560017
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.10547
+  response: 612F105625956001B
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.11719
+  response: 612F105625956001E
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.15625
+  response: 612F1056259560028
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.21484
+  response: 612F1056259560037
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.28125
+  response: 612F1056259560048
+- expected_values:
+    4SERIES_P_DIFF_EJECTOR_PMP: 0.30078
+  response: 612F105625956004D
