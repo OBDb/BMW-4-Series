@@ -1,8 +1,8 @@
 command_id: 6F1.612.22452C|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_ACT_EXH_SPREAD: 78.5
-  response: 612F10562452C0311
+    4SERIES_ACT_EXH_SPREAD: 0
+  response: 612F10562452C0000
 - expected_values:
     4SERIES_ACT_EXH_SPREAD: 101.2
   response: 612F10562452C03F4
