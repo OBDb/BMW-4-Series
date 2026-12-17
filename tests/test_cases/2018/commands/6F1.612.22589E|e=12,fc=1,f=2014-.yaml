@@ -1,0 +1,29 @@
+command_id: 6F1.612.22589E|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 25.5
+  response: 612F10562589E00FF
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 26.8
+  response: 612F10562589E010C
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 29.7
+  response: 612F10562589E0129
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 36.6
+  response: 612F10562589E016E
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 40
+  response: 612F10562589E0190
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 50.8
+  response: 612F10562589E01FC
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 70.2
+  response: 612F10562589E02BE
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 250
+  response: 612F10562589E09C4
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 254
+  response: 612F10562589E09EC

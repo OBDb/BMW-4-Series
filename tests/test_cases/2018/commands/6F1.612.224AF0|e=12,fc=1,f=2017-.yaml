@@ -1,0 +1,11 @@
+command_id: 6F1.612.224AF0|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_T_BELOW_80_DEGREES: 10.6308
+  response: 612F105624AF01B37
+- expected_values:
+    4SERIES_T_BELOW_80_DEGREES: 10.63232
+  response: 612F105624AF01B38
+- expected_values:
+    4SERIES_T_BELOW_80_DEGREES: 10.63385
+  response: 612F105624AF01B39

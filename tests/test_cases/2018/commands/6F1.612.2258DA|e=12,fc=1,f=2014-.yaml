@@ -1,0 +1,29 @@
+command_id: 6F1.612.2258DA|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_COORDINATED_TQ: 0
+  response: 612F1056258DA0000
+- expected_values:
+    4SERIES_COORDINATED_TQ: 0.6546
+  response: 612F1056258DA01AD
+- expected_values:
+    4SERIES_COORDINATED_TQ: 6.42395
+  response: 612F1056258DA1072
+- expected_values:
+    4SERIES_COORDINATED_TQ: 7.45697
+  response: 612F1056258DA1317
+- expected_values:
+    4SERIES_COORDINATED_TQ: 10.6369
+  response: 612F1056258DA1B3B
+- expected_values:
+    4SERIES_COORDINATED_TQ: 17.97943
+  response: 612F1056258DA2E07
+- expected_values:
+    4SERIES_COORDINATED_TQ: 18.55316
+  response: 612F1056258DA2F7F
+- expected_values:
+    4SERIES_COORDINATED_TQ: 22.60284
+  response: 612F1056258DA39DD
+- expected_values:
+    4SERIES_COORDINATED_TQ: 37.09259
+  response: 612F1056258DA5EF5

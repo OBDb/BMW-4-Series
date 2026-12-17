@@ -1,0 +1,32 @@
+command_id: 6F1.612.225827|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 0
+  response: 612F1056258270000
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 20.61157
+  response: 612F1056258271A62
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 21.60645
+  response: 612F1056258271BA8
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 25.19836
+  response: 612F1056258272041
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 27.948
+  response: 612F10562582723C6
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 28.31116
+  response: 612F105625827243D
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 29.422
+  response: 612F10562582725A9
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 29.73328
+  response: 612F105625827260F
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 30.72815
+  response: 612F1056258272755
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 30.77393
+  response: 612F1056258272764

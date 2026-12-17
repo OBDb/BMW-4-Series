@@ -1,0 +1,20 @@
+command_id: 6F1.612.22582B|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 0
+  response: 612F10562582B0000
+- expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 0.32654
+  response: 612F10562582B00D6
+- expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 0.8194
+  response: 612F10562582B0219
+- expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 1.31073
+  response: 612F10562582B035B
+- expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 1.96686
+  response: 612F10562582B0509
+- expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 2.94952
+  response: 612F10562582B078D

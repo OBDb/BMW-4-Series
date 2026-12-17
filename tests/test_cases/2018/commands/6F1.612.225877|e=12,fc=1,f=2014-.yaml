@@ -1,0 +1,26 @@
+command_id: 6F1.612.225877|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 0
+  response: 612F1056258770000
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 90
+  response: 612F105625877005A
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 120
+  response: 612F1056258770078
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 150
+  response: 612F1056258770096
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 180
+  response: 612F10562587700B4
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 210
+  response: 612F10562587700D2
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 240
+  response: 612F10562587700F0
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 300
+  response: 612F105625877012C

@@ -1,0 +1,32 @@
+command_id: 6F1.612.225700|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: 0.9
+  response: 612F1056257000009
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: 17.9
+  response: 612F10562570000B3
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: 18.4
+  response: 612F10562570000B8
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: 18.9
+  response: 612F10562570000BD
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: 46.8
+  response: 612F10562570001D4
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: 122.2
+  response: 612F10562570004C6
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: -42.4
+  response: 612F105625700FE58
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: -11.8
+  response: 612F105625700FF8A
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: -7.5
+  response: 612F105625700FFB5
+- expected_values:
+    4SERIES_DES_TRANS_INPUT_TQ: -4
+  response: 612F105625700FFD8

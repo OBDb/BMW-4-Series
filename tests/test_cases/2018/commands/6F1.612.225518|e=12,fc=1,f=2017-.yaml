@@ -1,0 +1,26 @@
+command_id: 6F1.612.225518|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 23.36
+  response: 612F1056255180B95
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 23.46
+  response: 612F1056255180B96
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 25.46
+  response: 612F1056255180BAA
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 26.16
+  response: 612F1056255180BB1
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 27.66
+  response: 612F1056255180BC0
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 28.06
+  response: 612F1056255180BC4
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 29.16
+  response: 612F1056255180BCF
+- expected_values:
+    4SERIES_MIN_RAW_IAT: 29.56
+  response: 612F1056255180BD3

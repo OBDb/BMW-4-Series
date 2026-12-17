@@ -1,0 +1,23 @@
+command_id: 6F1.612.225887|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_DEGREE_UTILIZATION_1: 16.15
+  response: 612F1056258870C9E
+- expected_values:
+    4SERIES_DEGREE_UTILIZATION_1: 22.61
+  response: 612F10562588711AA
+- expected_values:
+    4SERIES_DEGREE_UTILIZATION_1: 29.07
+  response: 612F10562588716B6
+- expected_values:
+    4SERIES_DEGREE_UTILIZATION_1: 32.3
+  response: 612F105625887193C
+- expected_values:
+    4SERIES_DEGREE_UTILIZATION_1: 35.53
+  response: 612F1056258871BC2
+- expected_values:
+    4SERIES_DEGREE_UTILIZATION_1: 38.76
+  response: 612F1056258871E48
+- expected_values:
+    4SERIES_DEGREE_UTILIZATION_1: 45.22
+  response: 612F1056258872354

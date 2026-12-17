@@ -1,0 +1,29 @@
+command_id: 6F1.612.22594B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 2
+  response: 612F10562594B00C8
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 48.82
+  response: 612F10562594B1312
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 48.85
+  response: 612F10562594B1315
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 48.92
+  response: 612F10562594B131C
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 48.99
+  response: 612F10562594B1323
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 49.05
+  response: 612F10562594B1329
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 49.07
+  response: 612F10562594B132B
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 49.35
+  response: 612F10562594B1347
+- expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 49.42
+  response: 612F10562594B134E
