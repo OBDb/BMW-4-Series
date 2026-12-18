@@ -1,0 +1,14 @@
+command_id: 6F1.612.225801|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BARO_5801: 71.15234
+  response: 612F1056258014727
+- expected_values:
+    4SERIES_BARO_5801: 81.99609
+  response: 612F10562580151FF
+- expected_values:
+    4SERIES_BARO_5801: 82
+  response: 612F1056258015200
+- expected_values:
+    4SERIES_BARO_5801: 85.00391
+  response: 612F1056258015501

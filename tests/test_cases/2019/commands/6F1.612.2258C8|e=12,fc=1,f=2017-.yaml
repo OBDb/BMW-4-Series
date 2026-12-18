@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258C8|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_IDLE_TQ_I: 0
+  response: 612F1056258C80000
+- expected_values:
+    4SERIES_IDLE_TQ_I: 3.89709
+  response: 612F1056258C804FD
+- expected_values:
+    4SERIES_IDLE_TQ_I: -0.69885
+  response: 612F1056258C8FF1B

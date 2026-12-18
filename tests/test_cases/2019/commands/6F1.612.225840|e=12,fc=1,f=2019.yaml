@@ -1,0 +1,11 @@
+command_id: 6F1.612.225840|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_THROTTLE_EMERG_AIR: 0
+  response: 612F1056258400000
+- expected_values:
+    4SERIES_THROTTLE_EMERG_AIR: 0.5
+  response: 612F1056258400040
+- expected_values:
+    4SERIES_THROTTLE_EMERG_AIR: 5.94531
+  response: 612F10562584002F9

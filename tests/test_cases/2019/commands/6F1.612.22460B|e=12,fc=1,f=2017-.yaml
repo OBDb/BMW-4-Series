@@ -1,0 +1,14 @@
+command_id: 6F1.612.22460B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BAT_V_IBS: 11.322
+  response: 612F10562460B5328
+- expected_values:
+    4SERIES_BAT_V_IBS: 12.335
+  response: 612F10562460B62FC
+- expected_values:
+    4SERIES_BAT_V_IBS: 12.336
+  response: 612F10562460B6300
+- expected_values:
+    4SERIES_BAT_V_IBS: 15.115
+  response: 612F10562460B8E6C

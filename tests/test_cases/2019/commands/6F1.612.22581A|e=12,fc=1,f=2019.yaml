@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581A|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_IN_OPEN: 0
+  response: 612F10562581A0000
+- expected_values:
+    4SERIES_IN_OPEN: -52.01562
+  response: 612F10562581AF2FF
+- expected_values:
+    4SERIES_IN_OPEN: -4
+  response: 612F10562581AFF00

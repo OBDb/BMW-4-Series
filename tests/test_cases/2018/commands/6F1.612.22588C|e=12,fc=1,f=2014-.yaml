@@ -1,7 +1,7 @@
 command_id: 6F1.612.22588C|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
-    4SERIES_CERAMIC_T_WIDE_RANGE: -273
+    4SERIES_CERAMIC_T_WIDE_RANGE: null
   response: 612F10562588C0000
 - expected_values:
     4SERIES_CERAMIC_T_WIDE_RANGE: 783.92813

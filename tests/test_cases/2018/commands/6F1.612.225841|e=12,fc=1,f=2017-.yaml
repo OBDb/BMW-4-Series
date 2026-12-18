@@ -1,0 +1,11 @@
+command_id: 6F1.612.225841|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_DME_T: 16.6
+  response: 612F10562584100A6
+- expected_values:
+    4SERIES_DME_T: 25.5
+  response: 612F10562584100FF
+- expected_values:
+    4SERIES_DME_T: 29.1
+  response: 612F1056258410123

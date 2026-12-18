@@ -1,0 +1,14 @@
+command_id: 6F1.612.22580B|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_MAP_580B: 34.4375
+  response: 612F10562580B2270
+- expected_values:
+    4SERIES_MAP_580B: 68
+  response: 612F10562580B4400
+- expected_values:
+    4SERIES_MAP_580B: 71.98438
+  response: 612F10562580B47FC
+- expected_values:
+    4SERIES_MAP_580B: 215.66016
+  response: 612F10562580BD7A9

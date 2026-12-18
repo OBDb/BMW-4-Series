@@ -1,0 +1,8 @@
+command_id: 6F1.612.22451C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_EX_CAM_REF_5: 569.66309
+  response: 612F10562451C6546
+- expected_values:
+    4SERIES_EX_CAM_REF_5: 570.34424
+  response: 612F10562451C6565

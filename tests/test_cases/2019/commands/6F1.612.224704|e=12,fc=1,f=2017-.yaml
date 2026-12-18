@@ -1,0 +1,14 @@
+command_id: 6F1.612.224704|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 0.87964
+  response: 612F1056247040E13
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 0.93701
+  response: 612F1056247040EFE
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 0.9375
+  response: 612F1056247040F00
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 1
+  response: 612F1056247041000

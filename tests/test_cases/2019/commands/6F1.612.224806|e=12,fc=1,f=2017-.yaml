@@ -1,0 +1,8 @@
+command_id: 6F1.612.224806|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_TEMP_4806: 0
+  response: 612F10462480640
+- expected_values:
+    4SERIES_TEMP_4806: 79.5
+  response: 612F104624806AA

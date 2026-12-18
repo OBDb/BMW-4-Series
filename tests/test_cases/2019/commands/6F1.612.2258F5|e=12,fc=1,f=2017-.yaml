@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258F5|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_VVT_DIAG_V: 0.52852
+  response: 612F1046258F529
+- expected_values:
+    4SERIES_VVT_DIAG_V: 2.11406
+  response: 612F1046258F5A4

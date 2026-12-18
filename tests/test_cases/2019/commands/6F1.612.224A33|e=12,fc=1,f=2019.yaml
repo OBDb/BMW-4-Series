@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A33|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_ROUGH_CYL_4: 0
+  response: 612F105624A330000
+- expected_values:
+    4SERIES_ROUGH_CYL_4: -9.75
+  response: 612F105624A33FF64
+- expected_values:
+    4SERIES_ROUGH_CYL_4: -0.0625
+  response: 612F105624A33FFFF

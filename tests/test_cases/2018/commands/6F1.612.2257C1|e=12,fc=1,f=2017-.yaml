@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_PRE_THROTTLE_P: 99.53906
+  response: 612F1056257C131C5
+- expected_values:
+    4SERIES_PRE_THROTTLE_P: 102
+  response: 612F1056257C13300
+- expected_values:
+    4SERIES_PRE_THROTTLE_P: 103.9375
+  response: 612F1056257C133F8
+- expected_values:
+    4SERIES_PRE_THROTTLE_P: 203.57812
+  response: 612F1056257C165CA

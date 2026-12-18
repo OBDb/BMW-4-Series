@@ -1,0 +1,14 @@
+command_id: 6F1.612.224202|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_MAP_4202: 34.60938
+  response: 612F105624202229C
+- expected_values:
+    4SERIES_MAP_4202: 36
+  response: 612F1056242022400
+- expected_values:
+    4SERIES_MAP_4202: 71.98438
+  response: 612F10562420247FC
+- expected_values:
+    4SERIES_MAP_4202: 212.375
+  response: 612F105624202D460

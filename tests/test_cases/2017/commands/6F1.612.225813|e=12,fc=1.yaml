@@ -1,29 +1,29 @@
 command_id: 6F1.612.225813|e=12,fc=1
 test_cases:
 - expected_values:
-    4SERIES_LOAD: 5.88235
+    4SERIES_LOAD: 11.25
   response: 612F1046258130F
 - expected_values:
-    4SERIES_LOAD: 6.27451
+    4SERIES_LOAD: 12
   response: 612F10462581310
 - expected_values:
-    4SERIES_LOAD: 11.76471
+    4SERIES_LOAD: 22.5
   response: 612F1046258131E
 - expected_values:
-    4SERIES_LOAD: 12.15686
+    4SERIES_LOAD: 23.25
   response: 612F1046258131F
 - expected_values:
-    4SERIES_LOAD: 12.54902
+    4SERIES_LOAD: 24
   response: 612F10462581320
 - expected_values:
-    4SERIES_LOAD: 14.90196
+    4SERIES_LOAD: 28.5
   response: 612F10462581326
 - expected_values:
-    4SERIES_LOAD: 20.78431
+    4SERIES_LOAD: 39.75
   response: 612F10462581335
 - expected_values:
-    4SERIES_LOAD: 21.17647
+    4SERIES_LOAD: 40.5
   response: 612F10462581336
 - expected_values:
-    4SERIES_LOAD: 32.94118
+    4SERIES_LOAD: 63
   response: 612F10462581354
