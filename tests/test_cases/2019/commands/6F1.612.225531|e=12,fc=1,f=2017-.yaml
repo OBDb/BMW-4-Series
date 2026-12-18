@@ -10,23 +10,8 @@ test_cases:
     4SERIES_COORDINATED_TGT_TQ: 286
   response: 612F105625531011E
 - expected_values:
-    4SERIES_COORDINATED_TGT_TQ: 344
-  response: 612F1056255310158
-- expected_values:
-    4SERIES_COORDINATED_TGT_TQ: 827
-  response: 612F105625531033B
-- expected_values:
-    4SERIES_COORDINATED_TGT_TQ: 944
-  response: 612F10562553103B0
-- expected_values:
-    4SERIES_COORDINATED_TGT_TQ: 4039
-  response: 612F1056255310FC7
+    4SERIES_COORDINATED_TGT_TQ: 830
+  response: 612F105625531033E
 - expected_values:
     4SERIES_COORDINATED_TGT_TQ: -50
   response: 612F105625531FFCE
-- expected_values:
-    4SERIES_COORDINATED_TGT_TQ: -49
-  response: 612F105625531FFCF
-- expected_values:
-    4SERIES_COORDINATED_TGT_TQ: -34
-  response: 612F105625531FFDE

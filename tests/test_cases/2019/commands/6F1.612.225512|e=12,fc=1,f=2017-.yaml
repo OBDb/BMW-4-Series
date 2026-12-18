@@ -13,6 +13,9 @@ test_cases:
     4SERIES_AAT_12: 8
   response: 612F10462551260
 - expected_values:
+    4SERIES_AAT_12: 10.5
+  response: 612F10462551265
+- expected_values:
     4SERIES_AAT_12: 12
   response: 612F10462551268
 - expected_values:

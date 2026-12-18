@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     4SERIES_ROAD_CROSS_SLOPE: 0
   response: 612F1056248100500
+- expected_values:
+    4SERIES_ROAD_CROSS_SLOPE: 0.25
+  response: 612F1056248100505

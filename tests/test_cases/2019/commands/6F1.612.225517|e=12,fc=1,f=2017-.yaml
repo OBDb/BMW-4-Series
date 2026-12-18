@@ -4,6 +4,9 @@ test_cases:
     4SERIES_MIN_ENG_T_REACHED: 4.86
   response: 612F1056255170ADC
 - expected_values:
+    4SERIES_MIN_ENG_T_REACHED: 16.06
+  response: 612F1056255170B4C
+- expected_values:
     4SERIES_MIN_ENG_T_REACHED: 61.96
   response: 612F1056255170D17
 - expected_values:

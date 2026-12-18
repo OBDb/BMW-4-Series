@@ -4,6 +4,9 @@ test_cases:
     4SERIES_TGT_WHL_TQ_ACCEL: 0
   response: 612F10562553B0000
 - expected_values:
+    4SERIES_TGT_WHL_TQ_ACCEL: 3366
+  response: 612F10562553B0D26
+- expected_values:
     4SERIES_TGT_WHL_TQ_ACCEL: -78
   response: 612F10562553BFFB2
 - expected_values:

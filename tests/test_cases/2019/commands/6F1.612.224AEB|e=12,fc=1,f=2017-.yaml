@@ -4,8 +4,5 @@ test_cases:
     4SERIES_ENG_T_BELOW_98: 0
   response: 612F105624AEB0000
 - expected_values:
-    4SERIES_ENG_T_BELOW_98: 12.50458
-  response: 612F105624AEB2003
-- expected_values:
-    4SERIES_ENG_T_BELOW_98: 12.53357
-  response: 612F105624AEB2016
+    4SERIES_ENG_T_BELOW_98: 14.34479
+  response: 612F105624AEB24B9

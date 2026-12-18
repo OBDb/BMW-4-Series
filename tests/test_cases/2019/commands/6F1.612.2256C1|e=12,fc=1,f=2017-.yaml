@@ -4,6 +4,9 @@ test_cases:
     4SERIES_TGT_RAIL_P_CTRL_56C1: 0
   response: 612F1056256C10000
 - expected_values:
+    4SERIES_TGT_RAIL_P_CTRL_56C1: 125
+  response: 612F1056256C1186A
+- expected_values:
     4SERIES_TGT_RAIL_P_CTRL_56C1: 173.72
   response: 612F1056256C121EE
 - expected_values:

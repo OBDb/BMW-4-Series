@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     4SERIES_AAT_PHYSICAL_RAW: 8.46
   response: 612F1056255140B00
+- expected_values:
+    4SERIES_AAT_PHYSICAL_RAW: 10.46
+  response: 612F1056255140B14

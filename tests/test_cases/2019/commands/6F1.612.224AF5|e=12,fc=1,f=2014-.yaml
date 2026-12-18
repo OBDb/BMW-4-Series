@@ -4,8 +4,8 @@ test_cases:
     4SERIES_TRANS_OIL_T_LESS_80: 0
   response: 612F105624AF50000
 - expected_values:
-    4SERIES_TRANS_OIL_T_LESS_80: 58.79822
-  response: 612F105624AF59686
-- expected_values:
     4SERIES_TRANS_OIL_T_LESS_80: 58.91724
   response: 612F105624AF596D4
+- expected_values:
+    4SERIES_TRANS_OIL_T_LESS_80: 61.39069
+  response: 612F105624AF59D29

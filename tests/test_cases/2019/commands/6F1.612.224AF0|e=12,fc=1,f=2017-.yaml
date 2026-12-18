@@ -4,8 +4,8 @@ test_cases:
     4SERIES_T_BELOW_80_DEGREES: 0
   response: 612F105624AF00000
 - expected_values:
-    4SERIES_T_BELOW_80_DEGREES: 15.75623
-  response: 612F105624AF02856
-- expected_values:
     4SERIES_T_BELOW_80_DEGREES: 15.80963
   response: 612F105624AF02879
+- expected_values:
+    4SERIES_T_BELOW_80_DEGREES: 18.00537
+  response: 612F105624AF02E18
