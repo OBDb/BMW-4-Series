@@ -7,8 +7,12 @@ test_cases:
     4SERIES_HOMOGENEOUS_FUEL_TGT_3: 21.67881
   response: 612F10562452503FF
 - expected_values:
+<<<<<<< HEAD
     4SERIES_HOMOGENEOUS_FUEL_TGT_3: 50.71104
   response: 612F1056245250959
 - expected_values:
     4SERIES_HOMOGENEOUS_FUEL_TGT_3: null
+=======
+    4SERIES_HOMOGENEOUS_FUEL_TGT_3: 1388
+>>>>>>> origin/main
   response: 612F105624525FFFF

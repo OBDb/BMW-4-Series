@@ -31,7 +31,11 @@ test_cases:
     612F110076258950000
     612F121F1A8FFFFFFFF
 - expected_values:
+<<<<<<< HEAD
     4SERIES_KNOCK_V_CYL_6: null
+=======
+    4SERIES_KNOCK_V_CYL_6: 3276
+>>>>>>> origin/main
   response: |-
     612F11007625895FFFF
     612F121FFFFFFFFFFFF
