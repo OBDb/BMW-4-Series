@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     4SERIES_TGT_SPD_ELEC_FAN: 10.54688
   response: 612F1056257AE1B00
+- expected_values:
+    4SERIES_TGT_SPD_ELEC_FAN: 20.3125
+  response: 612F1056257AE3400

@@ -4,5 +4,5 @@ test_cases:
     4SERIES_BAT_CURRENT: -16.8
   response: 612F10562460608F2
 - expected_values:
-    4SERIES_BAT_CURRENT: 8.88
-  response: 612F1056246060A33
+    4SERIES_BAT_CURRENT: 8.56
+  response: 612F1056246060A2F

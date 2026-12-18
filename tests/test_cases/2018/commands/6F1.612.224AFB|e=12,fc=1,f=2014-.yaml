@@ -4,26 +4,5 @@ test_cases:
     4SERIES_AAT_3_DEGREES_19: 0.29449
   response: 612F105624AFB00C1
 - expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.52234
-  response: 612F105624AFB229E
-- expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.52386
-  response: 612F105624AFB229F
-- expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.52539
-  response: 612F105624AFB22A0
-- expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.52692
-  response: 612F105624AFB22A1
-- expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.52844
-  response: 612F105624AFB22A2
-- expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.52997
-  response: 612F105624AFB22A3
-- expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.53149
-  response: 612F105624AFB22A4
-- expected_values:
-    4SERIES_AAT_3_DEGREES_19: 13.53302
-  response: 612F105624AFB22A5
+    4SERIES_AAT_3_DEGREES_19: 13.51776
+  response: 612F105624AFB229B

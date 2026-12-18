@@ -13,6 +13,9 @@ test_cases:
     4SERIES_DUTY_ELEC_FAN_12: 10.54688
   response: 612F10562587F0360
 - expected_values:
+    4SERIES_DUTY_ELEC_FAN_12: 20.3125
+  response: 612F10562587F0680
+- expected_values:
     4SERIES_DUTY_ELEC_FAN_12: 33.20312
   response: 612F10562587F0AA0
 - expected_values:

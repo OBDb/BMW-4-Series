@@ -4,5 +4,8 @@ test_cases:
     4SERIES_INTEGRATED_OFFSET: -0.061
   response: 612F105624501FFC3
 - expected_values:
+    4SERIES_INTEGRATED_OFFSET: -0.047
+  response: 612F105624501FFD1
+- expected_values:
     4SERIES_INTEGRATED_OFFSET: -0.046
   response: 612F105624501FFD2

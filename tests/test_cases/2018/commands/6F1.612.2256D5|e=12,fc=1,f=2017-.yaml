@@ -1,8 +1,8 @@
 command_id: 6F1.612.2256D5|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 0.716
-  response: 612F1056256D502CC
+    4SERIES_V_BEHIND_INJ_IGN: 0.689
+  response: 612F1056256D502B1
 - expected_values:
     4SERIES_V_BEHIND_INJ_IGN: 14.318
   response: 612F1056256D537EE

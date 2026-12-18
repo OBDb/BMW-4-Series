@@ -1,8 +1,14 @@
 command_id: 6F1.612.225823|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_SHUTDOWN_TIME: 8
+  response: 612F1056258230008
+- expected_values:
     4SERIES_SHUTDOWN_TIME: 18
   response: 612F1056258230012
+- expected_values:
+    4SERIES_SHUTDOWN_TIME: 70
+  response: 612F1056258230046
 - expected_values:
     4SERIES_SHUTDOWN_TIME: 111
   response: 612F105625823006F
@@ -12,6 +18,9 @@ test_cases:
 - expected_values:
     4SERIES_SHUTDOWN_TIME: 396
   response: 612F105625823018C
+- expected_values:
+    4SERIES_SHUTDOWN_TIME: 5146
+  response: 612F105625823141A
 - expected_values:
     4SERIES_SHUTDOWN_TIME: 65535
   response: 612F105625823FFFF

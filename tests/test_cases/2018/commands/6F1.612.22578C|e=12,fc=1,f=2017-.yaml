@@ -4,8 +4,11 @@ test_cases:
     4SERIES_RAW_T_IAT_SENS_3: 1.76
   response: 612F10562578C0ABD
 - expected_values:
-    4SERIES_RAW_T_IAT_SENS_3: 5.26
-  response: 612F10562578C0AE0
+    4SERIES_RAW_T_IAT_SENS_3: 8.26
+  response: 612F10562578C0AFE
+- expected_values:
+    4SERIES_RAW_T_IAT_SENS_3: 9.06
+  response: 612F10562578C0B06
 - expected_values:
     4SERIES_RAW_T_IAT_SENS_3: 214.96
   response: 612F10562578C1311

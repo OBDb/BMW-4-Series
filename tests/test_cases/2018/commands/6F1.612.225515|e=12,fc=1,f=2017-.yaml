@@ -4,6 +4,9 @@ test_cases:
     4SERIES_ENG_T_FIRST_START: 10.46
   response: 612F1056255150B14
 - expected_values:
+    4SERIES_ENG_T_FIRST_START: 61.96
+  response: 612F1056255150D17
+- expected_values:
     4SERIES_ENG_T_FIRST_START: 62.26
   response: 612F1056255150D1A
 - expected_values:
