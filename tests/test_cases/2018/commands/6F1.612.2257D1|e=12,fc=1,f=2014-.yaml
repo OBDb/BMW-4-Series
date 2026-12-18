@@ -4,26 +4,8 @@ test_cases:
     4SERIES_P_SUCTION_JET_PMP: 0
   response: 612F1056257D10000
 - expected_values:
-    4SERIES_P_SUCTION_JET_PMP: 100.10156
-  response: 612F1056257D1641A
-- expected_values:
-    4SERIES_P_SUCTION_JET_PMP: 100.27734
-  response: 612F1056257D16447
+    4SERIES_P_SUCTION_JET_PMP: 99.76172
+  response: 612F1056257D163C3
 - expected_values:
     4SERIES_P_SUCTION_JET_PMP: 102.10938
   response: 612F1056257D1661C
-- expected_values:
-    4SERIES_P_SUCTION_JET_PMP: 102.25
-  response: 612F1056257D16640
-- expected_values:
-    4SERIES_P_SUCTION_JET_PMP: 102.32422
-  response: 612F1056257D16653
-- expected_values:
-    4SERIES_P_SUCTION_JET_PMP: 102.34766
-  response: 612F1056257D16659
-- expected_values:
-    4SERIES_P_SUCTION_JET_PMP: 102.35938
-  response: 612F1056257D1665C
-- expected_values:
-    4SERIES_P_SUCTION_JET_PMP: 102.375
-  response: 612F1056257D16660

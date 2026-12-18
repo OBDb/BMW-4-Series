@@ -11,6 +11,11 @@ test_cases:
     612F1100762553C0000
     612F1210004FFFFFFFF
 - expected_values:
+    4SERIES_TQ_LIM_STAT: 64
+  response: |-
+    612F1100762553C0000
+    612F1210040FFFFFFFF
+- expected_values:
     4SERIES_TQ_LIM_STAT: 2048
   response: |-
     612F1100762553C0000

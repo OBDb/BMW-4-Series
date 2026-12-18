@@ -1,32 +1,14 @@
 command_id: 6F1.612.225532|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_LINEAR_ACCEL: 0.064
-  response: 612F1056255320040
+    4SERIES_LINEAR_ACCEL: 0.018
+  response: 612F1056255320012
 - expected_values:
-    4SERIES_LINEAR_ACCEL: 0.14
-  response: 612F105625532008C
-- expected_values:
-    4SERIES_LINEAR_ACCEL: 1.652
-  response: 612F1056255320674
-- expected_values:
-    4SERIES_LINEAR_ACCEL: 2.932
-  response: 612F1056255320B74
-- expected_values:
-    4SERIES_LINEAR_ACCEL: -2.236
-  response: 612F105625532F744
-- expected_values:
-    4SERIES_LINEAR_ACCEL: -1.352
-  response: 612F105625532FAB8
+    4SERIES_LINEAR_ACCEL: -1.284
+  response: 612F105625532FAFC
 - expected_values:
     4SERIES_LINEAR_ACCEL: -0.768
   response: 612F105625532FD00
 - expected_values:
-    4SERIES_LINEAR_ACCEL: -0.24
-  response: 612F105625532FF10
-- expected_values:
-    4SERIES_LINEAR_ACCEL: -0.118
-  response: 612F105625532FF8A
-- expected_values:
-    4SERIES_LINEAR_ACCEL: -0.034
-  response: 612F105625532FFDE
+    4SERIES_LINEAR_ACCEL: -0.256
+  response: 612F105625532FF00

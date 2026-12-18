@@ -1,32 +1,14 @@
 command_id: 6F1.612.2258A6|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -218.5
-  response: 612F1056258A6F777
-- expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -215.1
-  response: 612F1056258A6F799
-- expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -213.5
-  response: 612F1056258A6F7A9
-- expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -212.7
-  response: 612F1056258A6F7B1
-- expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -211.4
-  response: 612F1056258A6F7BE
+    4SERIES_REL_ECCENTRIC_ANG: 0.1
+  response: 612F1056258A60001
 - expected_values:
     4SERIES_REL_ECCENTRIC_ANG: -153.8
   response: 612F1056258A6F9FE
 - expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -125.4
-  response: 612F1056258A6FB1A
-- expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -71.6
-  response: 612F1056258A6FD34
-- expected_values:
-    4SERIES_REL_ECCENTRIC_ANG: -37.7
-  response: 612F1056258A6FE87
+    4SERIES_REL_ECCENTRIC_ANG: -76.8
+  response: 612F1056258A6FD00
 - expected_values:
     4SERIES_REL_ECCENTRIC_ANG: -0.3
   response: 612F1056258A6FFFD

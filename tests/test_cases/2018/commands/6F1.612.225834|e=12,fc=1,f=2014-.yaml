@@ -1,14 +1,11 @@
 command_id: 6F1.612.225834|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_AMBIENT_P_SENS: 99.49609
+  response: 612F105625834637F
+- expected_values:
+    4SERIES_AMBIENT_P_SENS: 99.78516
+  response: 612F10562583463C9
+- expected_values:
     4SERIES_AMBIENT_P_SENS: 102.25391
   response: 612F1056258346641
-- expected_values:
-    4SERIES_AMBIENT_P_SENS: 102.35156
-  response: 612F105625834665A
-- expected_values:
-    4SERIES_AMBIENT_P_SENS: 102.37109
-  response: 612F105625834665F
-- expected_values:
-    4SERIES_AMBIENT_P_SENS: 102.38672
-  response: 612F1056258346663

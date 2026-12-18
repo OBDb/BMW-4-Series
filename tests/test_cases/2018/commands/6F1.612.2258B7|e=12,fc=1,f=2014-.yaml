@@ -4,6 +4,24 @@ test_cases:
     4SERIES_CURRENT_BRAKE_P: 0
   response: 612F1046258B700
 - expected_values:
+    4SERIES_CURRENT_BRAKE_P: 0.3
+  response: 612F1046258B703
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 0.5
+  response: 612F1046258B705
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 0.8
+  response: 612F1046258B708
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 1.1
+  response: 612F1046258B70B
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 1.2
+  response: 612F1046258B70C
+- expected_values:
+    4SERIES_CURRENT_BRAKE_P: 1.3
+  response: 612F1046258B70D
+- expected_values:
     4SERIES_CURRENT_BRAKE_P: 1.4
   response: 612F1046258B70E
 - expected_values:

@@ -1,6 +1,31 @@
 command_id: 6F1.612.225895|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.01018
+  response: |-
+    612F110076258950000
+    612F1213423FFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.01249
+  response: |-
+    612F110076258950000
+    612F1213FF6FFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.01869
+  response: |-
+    612F110076258950000
+    612F1215FB0FFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.02925
+  response: |-
+    612F110076258950000
+    612F12195BFFFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.03758
+  response: |-
+    612F110076258950000
+    612F121C065FFFFFFFF
+- expected_values:
     4SERIES_KNOCK_V_CYL_6: 3276
   response: |-
     612F11007625895FFFF

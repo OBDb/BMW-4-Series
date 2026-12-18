@@ -4,6 +4,9 @@ test_cases:
     4SERIES_TQ_CONS_CONV_VIA_CAN: 0
   response: 612F10562582B0000
 - expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 0.19684
+  response: 612F10562582B0081
+- expected_values:
     4SERIES_TQ_CONS_CONV_VIA_CAN: 0.32654
   response: 612F10562582B00D6
 - expected_values:
@@ -13,8 +16,14 @@ test_cases:
     4SERIES_TQ_CONS_CONV_VIA_CAN: 1.31073
   response: 612F10562582B035B
 - expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 1.87988
+  response: 612F10562582B04D0
+- expected_values:
     4SERIES_TQ_CONS_CONV_VIA_CAN: 1.96686
   response: 612F10562582B0509
+- expected_values:
+    4SERIES_TQ_CONS_CONV_VIA_CAN: 1.97906
+  response: 612F10562582B0511
 - expected_values:
     4SERIES_TQ_CONS_CONV_VIA_CAN: 2.94952
   response: 612F10562582B078D

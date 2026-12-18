@@ -4,23 +4,8 @@ test_cases:
     4SERIES_OIL_P_REGULATOR_D: 0
   response: 612F1056244230000
 - expected_values:
-    4SERIES_OIL_P_REGULATOR_D: 0.00018
-  response: 612F1056244230006
-- expected_values:
-    4SERIES_OIL_P_REGULATOR_D: 0.00043
-  response: 612F105624423000E
-- expected_values:
-    4SERIES_OIL_P_REGULATOR_D: 0.00162
-  response: 612F1056244230035
-- expected_values:
-    4SERIES_OIL_P_REGULATOR_D: -0.00101
-  response: 612F105624423FFDF
-- expected_values:
-    4SERIES_OIL_P_REGULATOR_D: -0.00052
-  response: 612F105624423FFEF
-- expected_values:
-    4SERIES_OIL_P_REGULATOR_D: -0.00034
-  response: 612F105624423FFF5
+    4SERIES_OIL_P_REGULATOR_D: -0.00641
+  response: 612F105624423FF2E
 - expected_values:
     4SERIES_OIL_P_REGULATOR_D: -0.00021
   response: 612F105624423FFF9
