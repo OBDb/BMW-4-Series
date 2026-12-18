@@ -4,6 +4,9 @@ test_cases:
     4SERIES_AAT_GREATER_THAN_39: 0
   response: 612F105624AFE0000
 - expected_values:
+    4SERIES_AAT_GREATER_THAN_39: 0.01068
+  response: 612F105624AFE0007
+- expected_values:
     4SERIES_AAT_GREATER_THAN_39: 0.01678
   response: 612F105624AFE000B
 - expected_values:

@@ -4,5 +4,8 @@ test_cases:
     4SERIES_AAT_LESS_THAN_3: 0
   response: 612F105624AFA0000
 - expected_values:
+    4SERIES_AAT_LESS_THAN_3: 0.00153
+  response: 612F105624AFA0001
+- expected_values:
     4SERIES_AAT_LESS_THAN_3: 0.00305
   response: 612F105624AFA0002

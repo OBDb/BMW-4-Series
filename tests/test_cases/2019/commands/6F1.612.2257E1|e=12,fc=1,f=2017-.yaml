@@ -4,6 +4,9 @@ test_cases:
     4SERIES_REL_FUEL_MASS: 0
   response: 612F1056257E10000
 - expected_values:
+    4SERIES_REL_FUEL_MASS: 2.0625
+  response: 612F1056257E1002C
+- expected_values:
     4SERIES_REL_FUEL_MASS: 23.90625
   response: 612F1056257E101FE
 - expected_values:

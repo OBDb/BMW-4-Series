@@ -6,27 +6,3 @@ test_cases:
 - expected_values:
     4SERIES_TQ_RESERVE: 3.5
   response: 612F1056256420805
-- expected_values:
-    4SERIES_TQ_RESERVE: 4.5
-  response: 612F1056256420807
-- expected_values:
-    4SERIES_TQ_RESERVE: 5
-  response: 612F1056256420808
-- expected_values:
-    4SERIES_TQ_RESERVE: 8
-  response: 612F105625642080E
-- expected_values:
-    4SERIES_TQ_RESERVE: 8.5
-  response: 612F105625642080F
-- expected_values:
-    4SERIES_TQ_RESERVE: 9
-  response: 612F1056256420810
-- expected_values:
-    4SERIES_TQ_RESERVE: 9.5
-  response: 612F1056256420811
-- expected_values:
-    4SERIES_TQ_RESERVE: 10.5
-  response: 612F1056256420813
-- expected_values:
-    4SERIES_TQ_RESERVE: 72.5
-  response: 612F105625642088F

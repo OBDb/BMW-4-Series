@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_SET_SPD_ELEC_WATER: 0
   response: 612F10462591000
+- expected_values:
+    4SERIES_SET_SPD_ELEC_WATER: 55
+  response: 612F10462591037
