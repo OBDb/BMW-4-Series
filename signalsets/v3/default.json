@@ -1831,7 +1831,7 @@
   "signals": [
     {"id": "4SERIES_MACHINE_OUTPUT", "path": "Engine", "fmt": { "len": 16, "max": 4095, "min": -4096, "div": 8, "sign": true, "unit": "amps" }, "name": "Machine output current"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "579B"}, "freq": 5, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "579B"}, "freq": 5, "filter": { "from": 2017 },
   "signals": [
     {"id": "4SERIES_T_PF_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 3003, "min": -3549, "div": 10, "add": -273.14, "sign": true, "nullmin": -273.14, "unit": "celsius" }, "name": "Temperature in the particulate filter, bank 1"}
   ]},
@@ -2515,7 +2515,7 @@
   "signals": [
     {"id": "4SERIES_V_KNOCK_CYL_2", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 13107, "unit": "volts" }, "name": "Voltage knock value cylinder 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5894"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5894"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_KNOCK_V_CYL_5", "path": "Engine", "fmt": { "len": 32, "max": 3276, "mul": 0.0000007629, "nullmax": 3276, "unit": "scalar" }, "name": "Knock voltage, cylinder 5"}
   ]},
@@ -2523,7 +2523,7 @@
   "signals": [
     {"id": "4SERIES_V_KNOCK_CYL_5", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 13107, "unit": "volts" }, "name": "Voltage knock value cylinder 5"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5895"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5895"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_KNOCK_V_CYL_6", "path": "Engine", "fmt": { "len": 32, "max": 3276, "mul": 0.0000007629, "nullmax": 3276, "unit": "scalar" }, "name": "Knock voltage, cylinder 6"}
   ]},
@@ -2919,7 +2919,7 @@
   "signals": [
     {"id": "4SERIES_V_CONV_STAT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Voltage converter status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5918"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5918"}, "freq": 1, "filter": { "from": 2017 },
   "signals": [
     {"id": "4SERIES_UTILIZATION_V_CONV", "path": "Electrical", "fmt": { "len": 8, "max": 127.5, "div": 2, "nullmax": 127.5, "unit": "percent" }, "name": "DC converter load"}
   ]},
@@ -2959,7 +2959,7 @@
   "signals": [
     {"id": "4SERIES_GEAR_SENS_ERROR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear sensor error message"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5940"}, "freq": 0.25, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5940"}, "freq": 0.25, "filter": { "from": 2017 },
   "signals": [
     {"id": "4SERIES_ACT_GEAR_GEAR_SENS", "path": "Transmission", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "scalar" }, "name": "Gear sensor code"}
   ]},
@@ -3039,7 +3039,7 @@
   "signals": [
     {"id": "4SERIES_BAT_POWER", "path": "Engine", "fmt": { "len": 16, "max": 5042, "min": -200, "mul": 2, "div": 25, "add": -200, "unit": "amps" }, "name": "Battery power"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5981"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5981"}, "freq": 1, "filter": { "from": 2017 },
   "signals": [
     {"id": "4SERIES_V_CONV_CURRENT", "path": "Electrical", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "amps" }, "name": "DC converter current"}
   ]},
