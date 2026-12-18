@@ -4,11 +4,11 @@ test_cases:
     4SERIES_MAX_PERMISSIBLE_VEH: 0.258
   response: 612F1056256FA0102
 - expected_values:
+    4SERIES_MAX_PERMISSIBLE_VEH: 2.549
+  response: 612F1056256FA09F5
+- expected_values:
     4SERIES_MAX_PERMISSIBLE_VEH: 2.551
   response: 612F1056256FA09F7
-- expected_values:
-    4SERIES_MAX_PERMISSIBLE_VEH: -3.202
-  response: 612F1056256FAF37E
 - expected_values:
     4SERIES_MAX_PERMISSIBLE_VEH: -1.139
   response: 612F1056256FAFB8D

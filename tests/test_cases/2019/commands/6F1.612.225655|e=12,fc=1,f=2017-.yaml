@@ -4,29 +4,8 @@ test_cases:
     4SERIES_DEFAULT_GEN_TGT_V: 10.6
   response: 612F105625655006A
 - expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 13
-  response: 612F1056256550082
-- expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 13.3
-  response: 612F1056256550085
-- expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 13.4
-  response: 612F1056256550086
-- expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 13.5
-  response: 612F1056256550087
-- expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 14.1
-  response: 612F105625655008D
-- expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 14.2
-  response: 612F105625655008E
-- expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 14.5
-  response: 612F1056256550091
-- expected_values:
-    4SERIES_DEFAULT_GEN_TGT_V: 14.6
-  response: 612F1056256550092
+    4SERIES_DEFAULT_GEN_TGT_V: 15
+  response: 612F1056256550096
 - expected_values:
     4SERIES_DEFAULT_GEN_TGT_V: 15.1
   response: 612F1056256550097

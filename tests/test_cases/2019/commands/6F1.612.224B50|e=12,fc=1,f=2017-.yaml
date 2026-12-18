@@ -4,6 +4,9 @@ test_cases:
     4SERIES_CYL_SPECIFIC_ANGULAR_1: 0
   response: 612F105624B500000
 - expected_values:
+    4SERIES_CYL_SPECIFIC_ANGULAR_1: 2.3125
+  response: 612F105624B500025
+- expected_values:
     4SERIES_CYL_SPECIFIC_ANGULAR_1: -2.3125
   response: 612F105624B50FFDB
 - expected_values:

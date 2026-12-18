@@ -4,6 +4,9 @@ test_cases:
     4SERIES_OUTPUT_CURRENT_ELEC: 0
   response: 612F10562598A0000
 - expected_values:
+    4SERIES_OUTPUT_CURRENT_ELEC: 55.75
+  response: 612F10562598A01BE
+- expected_values:
     4SERIES_OUTPUT_CURRENT_ELEC: 57
   response: 612F10562598A01C8
 - expected_values:
