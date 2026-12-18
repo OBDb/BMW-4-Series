@@ -1,0 +1,5 @@
+command_id: 6F1.612.22581F|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_OIL_MIN_ODO: 0
+  response: 612F10562581F0000

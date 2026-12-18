@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258AF|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_FP_REQ_IDX: 40
+  response: 612F1046258AF28
+- expected_values:
+    4SERIES_FP_REQ_IDX: 41
+  response: 612F1046258AF29
+- expected_values:
+    4SERIES_FP_REQ_IDX: 0
+  response: 612F1046258AF00
+- expected_values:
+    4SERIES_FP_REQ_IDX: 120
+  response: 612F1046258AF78

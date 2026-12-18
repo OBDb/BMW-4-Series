@@ -1,0 +1,11 @@
+command_id: 6F1.612.225817|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_AMBIENT_TEMP_2019: -7.54
+  response: 612F1056258170A60
+- expected_values:
+    4SERIES_AMBIENT_TEMP_2019: 7.96
+  response: 612F1056258170AFB
+- expected_values:
+    4SERIES_AMBIENT_TEMP_2019: 8.46
+  response: 612F1056258170B00

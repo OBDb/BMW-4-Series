@@ -1,0 +1,17 @@
+command_id: 6F1.612.224523|e=12,fc=1,f=2020-;2014;2015;2016;2017;2018
+test_cases:
+- expected_values:
+    4SERIES_HOMOGENEOUS_FUEL_TGT_1: 0
+  response: 612F1056245230000
+- expected_values:
+    4SERIES_HOMOGENEOUS_FUEL_TGT_1: 4.9376
+  response: 612F10562452300E9
+- expected_values:
+    4SERIES_HOMOGENEOUS_FUEL_TGT_1: 7.01436
+  response: 612F105624523014B
+- expected_values:
+    4SERIES_HOMOGENEOUS_FUEL_TGT_1: 7.56533
+  response: 612F1056245230165
+- expected_values:
+    4SERIES_HOMOGENEOUS_FUEL_TGT_1: 20.28018
+  response: 612F10562452303BD

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225841|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_DME_TEMP_2019: 1.2
+  response: 612F105625841000C
+- expected_values:
+    4SERIES_DME_TEMP_2019: 25.5
+  response: 612F10562584100FF
+- expected_values:
+    4SERIES_DME_TEMP_2019: 25.6
+  response: 612F1056258410100
+- expected_values:
+    4SERIES_DME_TEMP_2019: 76.8
+  response: 612F1056258410300

@@ -1,0 +1,5 @@
+command_id: 6F1.612.224800|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_CLUTCH_PEDAL_CODE: 0
+  response: 612F10462480000
