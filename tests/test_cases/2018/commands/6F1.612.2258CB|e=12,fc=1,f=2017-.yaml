@@ -22,6 +22,9 @@ test_cases:
     4SERIES_TOT_THERMAL_LOAD_VVT: 14
   response: 612F1056258CB000E
 - expected_values:
+    4SERIES_TOT_THERMAL_LOAD_VVT: 55
+  response: 612F1056258CB0037
+- expected_values:
     4SERIES_TOT_THERMAL_LOAD_VVT: 188
   response: 612F1056258CB00BC
 - expected_values:

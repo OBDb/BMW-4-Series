@@ -7,5 +7,8 @@ test_cases:
     4SERIES_RAW_POS_HI_MECH_STOP: 19.36914
   response: 612F10562576A4D7A
 - expected_values:
+    4SERIES_RAW_POS_HI_MECH_STOP: 20.1377
+  response: 612F10562576A508D
+- expected_values:
     4SERIES_RAW_POS_HI_MECH_STOP: 20.17676
   response: 612F10562576A50B5

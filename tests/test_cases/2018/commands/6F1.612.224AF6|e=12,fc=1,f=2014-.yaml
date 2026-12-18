@@ -1,32 +1,11 @@
 command_id: 6F1.612.224AF6|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 10.22034
-  response: 612F105624AF61A2A
-- expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 10.22186
-  response: 612F105624AF61A2B
-- expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 10.22339
-  response: 612F105624AF61A2C
-- expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 10.22491
-  response: 612F105624AF61A2D
-- expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 10.22644
-  response: 612F105624AF61A2E
-- expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 10.22797
-  response: 612F105624AF61A2F
+    4SERIES_TRANS_OIL_T_80_109: 0
+  response: 612F105624AF60000
 - expected_values:
     4SERIES_TRANS_OIL_T_80_109: 50.98267
   response: 612F105624AF68284
-- expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 50.98724
-  response: 612F105624AF68287
-- expected_values:
-    4SERIES_TRANS_OIL_T_80_109: 50.98877
-  response: 612F105624AF68288
 - expected_values:
     4SERIES_TRANS_OIL_T_80_109: 50.9903
   response: 612F105624AF68289

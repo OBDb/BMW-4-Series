@@ -7,8 +7,14 @@ test_cases:
     4SERIES_T_DIFF_RESPECTIVE_OFF: -27.38
   response: 612F105625617F54E
 - expected_values:
+    4SERIES_T_DIFF_RESPECTIVE_OFF: -8.38
+  response: 612F105625617FCBA
+- expected_values:
     4SERIES_T_DIFF_RESPECTIVE_OFF: -7.38
   response: 612F105625617FD1E
+- expected_values:
+    4SERIES_T_DIFF_RESPECTIVE_OFF: -6.29
+  response: 612F105625617FD8B
 - expected_values:
     4SERIES_T_DIFF_RESPECTIVE_OFF: -4.7
   response: 612F105625617FE2A

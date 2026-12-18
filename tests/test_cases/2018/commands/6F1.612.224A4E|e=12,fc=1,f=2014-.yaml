@@ -4,8 +4,8 @@ test_cases:
     4SERIES_OUTPUT_IGN_ANG_4: 1.8
   response: 612F105624A4E0012
 - expected_values:
+    4SERIES_OUTPUT_IGN_ANG_4: 25.5
+  response: 612F105624A4E00FF
+- expected_values:
     4SERIES_OUTPUT_IGN_ANG_4: -22.5
   response: 612F105624A4EFF1F
-- expected_values:
-    4SERIES_OUTPUT_IGN_ANG_4: -0.1
-  response: 612F105624A4EFFFF

@@ -7,6 +7,9 @@ test_cases:
     4SERIES_MACHINE_TGT_V: 10.6
   response: 612F1056258982968
 - expected_values:
+    4SERIES_MACHINE_TGT_V: 14.4
+  response: 612F1056258983840
+- expected_values:
     4SERIES_MACHINE_TGT_V: 14.8
   response: 612F10562589839D0
 - expected_values:

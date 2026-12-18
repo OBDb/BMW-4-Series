@@ -7,8 +7,17 @@ test_cases:
     4SERIES_IAT_START: 19.5
   response: 612F10462583A5A
 - expected_values:
+    4SERIES_IAT_START: 26.25
+  response: 612F10462583A63
+- expected_values:
     4SERIES_IAT_START: 27
   response: 612F10462583A64
 - expected_values:
+    4SERIES_IAT_START: 33
+  response: 612F10462583A6C
+- expected_values:
     4SERIES_IAT_START: 37.5
   response: 612F10462583A72
+- expected_values:
+    4SERIES_IAT_START: 61.5
+  response: 612F10462583A92

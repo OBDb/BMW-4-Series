@@ -26,6 +26,11 @@ test_cases:
     612F110076258950000
     612F121C065FFFFFFFF
 - expected_values:
+    4SERIES_KNOCK_V_CYL_6: 0.0472
+  response: |-
+    612F110076258950000
+    612F121F1A8FFFFFFFF
+- expected_values:
     4SERIES_KNOCK_V_CYL_6: 3276
   response: |-
     612F11007625895FFFF

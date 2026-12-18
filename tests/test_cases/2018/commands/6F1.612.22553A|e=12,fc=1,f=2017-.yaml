@@ -4,8 +4,8 @@ test_cases:
     4SERIES_ACCEL_PRIMARY_AXIS: 0
   response: 612F10562553A0000
 - expected_values:
+    4SERIES_ACCEL_PRIMARY_AXIS: 1.279
+  response: 612F10562553A04FF
+- expected_values:
     4SERIES_ACCEL_PRIMARY_AXIS: -0.219
   response: 612F10562553AFF25
-- expected_values:
-    4SERIES_ACCEL_PRIMARY_AXIS: -0.022
-  response: 612F10562553AFFEA
