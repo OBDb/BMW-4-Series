@@ -1,0 +1,8 @@
+command_id: 6F1.612.225814|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 0
+  response: 612F1056258140000
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 100
+  response: 612F1056258142000

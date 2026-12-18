@@ -1,0 +1,8 @@
+command_id: 6F1.612.2257C3|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_IN_CAM_SPREAD: 0
+  response: 612F1056257C30000
+- expected_values:
+    4SERIES_IN_CAM_SPREAD: 123.4
+  response: 612F1056257C304D2

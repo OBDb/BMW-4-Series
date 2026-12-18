@@ -1,0 +1,8 @@
+command_id: 6F1.612.225850|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_COOLANT_SENSOR_V: 610.8
+  response: 612F1056258500BEE
+- expected_values:
+    4SERIES_COOLANT_SENSOR_V: 483.8
+  response: 612F1056258500973

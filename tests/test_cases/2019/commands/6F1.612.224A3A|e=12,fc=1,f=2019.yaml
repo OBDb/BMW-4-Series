@@ -1,0 +1,12 @@
+command_id: 6F1.612.224A3A|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_KNOCK_REF_CYL_4: 0.02689362
+  response: |-
+    612F11007624A3A0000
+    612F12189B2
+- expected_values:
+    4SERIES_KNOCK_REF_CYL_4: 0.5903862
+  response: |-
+    612F11007624A3A000B
+    612F121CEC7

@@ -1,0 +1,8 @@
+command_id: 6F1.612.224503|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 0
+  response: 612F10462450300
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 15
+  response: 612F1046245030F

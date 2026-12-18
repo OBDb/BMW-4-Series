@@ -7,5 +7,5 @@ test_cases:
     4SERIES_FILTERED_SPARK_3: 1.279
   response: 612F1056258E704FF
 - expected_values:
-    4SERIES_FILTERED_SPARK_3: 65.53
+    4SERIES_FILTERED_SPARK_3: null
   response: 612F1056258E7FFFF

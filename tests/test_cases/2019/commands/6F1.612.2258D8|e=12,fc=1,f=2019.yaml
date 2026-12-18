@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258D8|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_THROTTLE_ERROR: -0.6953125
+  response: 612F1056258D8FFA7
+- expected_values:
+    4SERIES_THROTTLE_ERROR: 0.9375
+  response: 612F1056258D80078

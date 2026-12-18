@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258CC|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_VVT_DUTY: -62.60681152
+  response: 612F1056258CCAFDD
+- expected_values:
+    4SERIES_VVT_DUTY: 98.00109863
+  response: 612F1056258CC7D71

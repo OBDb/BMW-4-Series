@@ -1,0 +1,5 @@
+command_id: 6F1.612.22450E|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_CAM_ZERO_OFFSET: -2.92236328
+  response: 612F10562450EFF7B

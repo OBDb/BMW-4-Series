@@ -1,4 +1,4 @@
-command_id: 6F1.612.225813|e=12,fc=1
+command_id: 6F1.612.225813|e=12,fc=1,f=2020-;-2018
 test_cases:
 - expected_values:
     4SERIES_LOAD: 5.88235

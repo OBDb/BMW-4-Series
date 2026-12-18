@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258D5|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_IAT_SENSOR_1: 7.16
+  response: 612F1056258D50AF3
+- expected_values:
+    4SERIES_IAT_SENSOR_1: 1.56
+  response: 612F1056258D50ABB

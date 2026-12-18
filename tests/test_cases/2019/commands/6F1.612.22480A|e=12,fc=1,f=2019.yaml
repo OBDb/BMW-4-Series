@@ -1,0 +1,12 @@
+command_id: 6F1.612.22480A|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_DME_DISTANCE: 129908
+  response: |-
+    612F1100762480A0001
+    612F121FB74
+- expected_values:
+    4SERIES_DME_DISTANCE: 129931
+  response: |-
+    612F1100762480A0001
+    612F121FB8B

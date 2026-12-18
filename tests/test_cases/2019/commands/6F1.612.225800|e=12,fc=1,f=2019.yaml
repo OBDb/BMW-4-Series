@@ -1,0 +1,8 @@
+command_id: 6F1.612.225800|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_TIME_SINCE_START: 6553.5
+  response: 612F105625800FFFF
+- expected_values:
+    4SERIES_TIME_SINCE_START: 0.1
+  response: 612F1056258000001

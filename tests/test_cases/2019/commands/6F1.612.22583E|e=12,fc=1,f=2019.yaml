@@ -1,0 +1,5 @@
+command_id: 6F1.612.22583E|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_THROTTLE_EMERG_TARGET: 0.5
+  response: 612F10562583E0040

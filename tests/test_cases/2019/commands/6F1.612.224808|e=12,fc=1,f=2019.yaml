@@ -1,0 +1,8 @@
+command_id: 6F1.612.224808|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_IDLE_RPM_TARGET: 738
+  response: 612F10562480805C4
+- expected_values:
+    4SERIES_IDLE_RPM_TARGET: 1200
+  response: 612F1056248080960

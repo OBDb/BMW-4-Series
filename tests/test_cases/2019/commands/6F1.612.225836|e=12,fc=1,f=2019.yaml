@@ -1,0 +1,8 @@
+command_id: 6F1.612.225836|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_RPM_RATE: 3643.5
+  response: 612F1056258361C77
+- expected_values:
+    4SERIES_RPM_RATE: -5691.5
+  response: 612F105625836D389

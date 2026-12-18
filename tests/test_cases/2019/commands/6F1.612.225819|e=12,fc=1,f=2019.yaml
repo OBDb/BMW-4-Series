@@ -1,0 +1,8 @@
+command_id: 6F1.612.225819|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_SEGMENT_RPM: 6281
+  response: 612F1056258193112
+- expected_values:
+    4SERIES_SEGMENT_RPM: 1544
+  response: 612F1056258190C10
