@@ -1,5 +1,0 @@
-command_id: 6F1.612.224804|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_HOOD_VALID: 1
-  response: 612F10462480401

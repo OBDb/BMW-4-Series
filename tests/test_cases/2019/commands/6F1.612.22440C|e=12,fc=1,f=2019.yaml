@@ -1,5 +1,0 @@
-command_id: 6F1.612.22440C|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_OIL_COUNTRY_FACTOR_2: 0.5
-  response: 612F10462440C32

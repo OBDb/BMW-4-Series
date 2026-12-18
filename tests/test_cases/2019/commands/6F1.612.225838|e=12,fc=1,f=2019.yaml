@@ -1,8 +1,0 @@
-command_id: 6F1.612.225838|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_MISFIRE_TQ_REF: 0
-  response: 612F10462583800
-- expected_values:
-    4SERIES_MISFIRE_TQ_REF: 53.125
-  response: 612F10462583888

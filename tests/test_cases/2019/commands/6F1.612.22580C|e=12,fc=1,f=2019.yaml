@@ -1,8 +1,0 @@
-command_id: 6F1.612.22580C|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_RPM_COARSE: 6480
-  response: 612F10462580CA2
-- expected_values:
-    4SERIES_RPM_COARSE: 1520
-  response: 612F10462580C26

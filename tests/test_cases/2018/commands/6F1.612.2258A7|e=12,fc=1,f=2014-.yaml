@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     4SERIES_SHUTDOWN_TIME_REL: 6
   response: 612F1056258A70006
+- expected_values:
+    4SERIES_SHUTDOWN_TIME_REL: 11174
+  response: 612F1056258A72BA6

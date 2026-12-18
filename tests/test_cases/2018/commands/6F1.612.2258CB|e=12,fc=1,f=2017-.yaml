@@ -4,8 +4,26 @@ test_cases:
     4SERIES_TOT_THERMAL_LOAD_VVT: 0
   response: 612F1056258CB0000
 - expected_values:
+    4SERIES_TOT_THERMAL_LOAD_VVT: 1
+  response: 612F1056258CB0001
+- expected_values:
     4SERIES_TOT_THERMAL_LOAD_VVT: 2
   response: 612F1056258CB0002
 - expected_values:
+    4SERIES_TOT_THERMAL_LOAD_VVT: 3
+  response: 612F1056258CB0003
+- expected_values:
+    4SERIES_TOT_THERMAL_LOAD_VVT: 6
+  response: 612F1056258CB0006
+- expected_values:
+    4SERIES_TOT_THERMAL_LOAD_VVT: 7
+  response: 612F1056258CB0007
+- expected_values:
+    4SERIES_TOT_THERMAL_LOAD_VVT: 14
+  response: 612F1056258CB000E
+- expected_values:
     4SERIES_TOT_THERMAL_LOAD_VVT: 188
   response: 612F1056258CB00BC
+- expected_values:
+    4SERIES_TOT_THERMAL_LOAD_VVT: 195
+  response: 612F1056258CB00C3

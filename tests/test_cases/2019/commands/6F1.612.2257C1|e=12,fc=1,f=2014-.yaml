@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_BOOST_P_SENS_AVG: 112.9875
+  response: 612F1056257C1234F
+- expected_values:
+    4SERIES_BOOST_P_SENS_AVG: 134.3875
+  response: 612F1056257C129FF
+- expected_values:
+    4SERIES_BOOST_P_SENS_AVG: 134.4
+  response: 612F1056257C12A00
+- expected_values:
+    4SERIES_BOOST_P_SENS_AVG: 339.9875
+  response: 612F1056257C16A3F

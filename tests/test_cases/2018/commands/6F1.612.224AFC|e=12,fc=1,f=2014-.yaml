@@ -4,20 +4,8 @@ test_cases:
     4SERIES_AAT_20_DEGREES_29: 25.92621
   response: 612F105624AFC425F
 - expected_values:
-    4SERIES_AAT_20_DEGREES_29: 25.92773
-  response: 612F105624AFC4260
-- expected_values:
-    4SERIES_AAT_20_DEGREES_29: 25.92926
-  response: 612F105624AFC4261
-- expected_values:
-    4SERIES_AAT_20_DEGREES_29: 25.93079
-  response: 612F105624AFC4262
-- expected_values:
-    4SERIES_AAT_20_DEGREES_29: 25.93689
-  response: 612F105624AFC4266
-- expected_values:
-    4SERIES_AAT_20_DEGREES_29: 25.93842
-  response: 612F105624AFC4267
-- expected_values:
     4SERIES_AAT_20_DEGREES_29: 25.93994
   response: 612F105624AFC4268
+- expected_values:
+    4SERIES_AAT_20_DEGREES_29: 52.8244
+  response: 612F105624AFC873B

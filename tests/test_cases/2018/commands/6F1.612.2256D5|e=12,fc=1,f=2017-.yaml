@@ -1,29 +1,11 @@
 command_id: 6F1.612.2256D5|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 12.387
-  response: 612F1056256D53063
+    4SERIES_V_BEHIND_INJ_IGN: 0.716
+  response: 612F1056256D502CC
 - expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 14.345
-  response: 612F1056256D53809
-- expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 14.373
-  response: 612F1056256D53825
-- expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 14.4
-  response: 612F1056256D53840
-- expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 14.455
-  response: 612F1056256D53877
-- expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 14.483
-  response: 612F1056256D53893
-- expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 14.538
-  response: 612F1056256D538CA
+    4SERIES_V_BEHIND_INJ_IGN: 14.318
+  response: 612F1056256D537EE
 - expected_values:
     4SERIES_V_BEHIND_INJ_IGN: 14.593
   response: 612F1056256D53901
-- expected_values:
-    4SERIES_V_BEHIND_INJ_IGN: 14.621
-  response: 612F1056256D5391D

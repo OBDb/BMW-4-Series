@@ -1,5 +1,0 @@
-command_id: 6F1.612.22583B|e=12,fc=1,f=2020-;-2018
-test_cases:
-- expected_values:
-    4SERIES_FUEL_TANK2: 50
-  response: 612F10462583B32

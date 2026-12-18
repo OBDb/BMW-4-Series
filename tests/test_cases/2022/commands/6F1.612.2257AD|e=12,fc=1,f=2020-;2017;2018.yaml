@@ -1,5 +1,0 @@
-command_id: 6F1.612.2257AD|e=12,fc=1,f=2020-;2017;2018
-test_cases:
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 0
-  response: 612F1056257AD0000

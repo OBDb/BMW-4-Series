@@ -1,8 +1,0 @@
-command_id: 6F1.612.225855|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_LAMBDA_FAST: 1.19268799
-  response: 612F10562585598AA
-- expected_values:
-    4SERIES_LAMBDA_FAST: 0.9085083
-  response: 612F105625855744A

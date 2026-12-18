@@ -1,8 +1,0 @@
-command_id: 6F1.612.2258C0|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_VVT_DRIVER_TEMP: 9
-  response: 612F1056258C0004C
-- expected_values:
-    4SERIES_VVT_DRIVER_TEMP: 33.75
-  response: 612F1056258C0006D

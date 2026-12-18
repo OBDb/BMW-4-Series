@@ -1,8 +1,0 @@
-command_id: 6F1.612.2258D9|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_THROTTLE_SPRING_STEP: 0
-  response: 612F1056258D90000
-- expected_values:
-    4SERIES_THROTTLE_SPRING_STEP: 4
-  response: 612F1056258D90004

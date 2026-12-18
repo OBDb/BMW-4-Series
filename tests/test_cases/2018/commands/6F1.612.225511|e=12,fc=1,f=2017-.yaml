@@ -4,27 +4,6 @@ test_cases:
     4SERIES_AIR_MASS_FLOW: 0
   response: 612F1056255110000
 - expected_values:
-    4SERIES_AIR_MASS_FLOW: 12.2
-  response: 612F105625511007A
-- expected_values:
-    4SERIES_AIR_MASS_FLOW: 19.3
-  response: 612F10562551100C1
-- expected_values:
-    4SERIES_AIR_MASS_FLOW: 19.6
-  response: 612F10562551100C4
-- expected_values:
-    4SERIES_AIR_MASS_FLOW: 21.6
-  response: 612F10562551100D8
-- expected_values:
-    4SERIES_AIR_MASS_FLOW: 23.6
-  response: 612F10562551100EC
-- expected_values:
-    4SERIES_AIR_MASS_FLOW: 69.5
-  response: 612F10562551102B7
-- expected_values:
-    4SERIES_AIR_MASS_FLOW: 75.3
-  response: 612F10562551102F1
-- expected_values:
     4SERIES_AIR_MASS_FLOW: 101.5
   response: 612F10562551103F7
 - expected_values:

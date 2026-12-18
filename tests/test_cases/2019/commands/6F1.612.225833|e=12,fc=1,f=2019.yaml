@@ -1,5 +1,0 @@
-command_id: 6F1.612.225833|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_OIL_MEAS_STATUS: 16
-  response: 612F10462583310

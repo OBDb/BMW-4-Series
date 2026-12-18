@@ -4,23 +4,5 @@ test_cases:
     4SERIES_ELEC_WASTEGATE_POS_0_100: 0
   response: 612F10462592700
 - expected_values:
-    4SERIES_ELEC_WASTEGATE_POS_0_100: 0.39062
-  response: 612F10462592701
-- expected_values:
-    4SERIES_ELEC_WASTEGATE_POS_0_100: 0.78125
-  response: 612F10462592702
-- expected_values:
-    4SERIES_ELEC_WASTEGATE_POS_0_100: 1.17188
-  response: 612F10462592703
-- expected_values:
-    4SERIES_ELEC_WASTEGATE_POS_0_100: 2.34375
-  response: 612F10462592706
-- expected_values:
-    4SERIES_ELEC_WASTEGATE_POS_0_100: 13.67188
-  response: 612F10462592723
-- expected_values:
-    4SERIES_ELEC_WASTEGATE_POS_0_100: 49.21875
-  response: 612F1046259277E
-- expected_values:
     4SERIES_ELEC_WASTEGATE_POS_0_100: 99.6
   response: 612F104625927FF

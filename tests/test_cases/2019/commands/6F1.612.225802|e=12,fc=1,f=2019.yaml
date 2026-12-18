@@ -1,8 +1,0 @@
-command_id: 6F1.612.225802|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_LAMBDA_CTRL_FLAGS: 2
-  response: 612F10462580202
-- expected_values:
-    4SERIES_LAMBDA_CTRL_FLAGS: 4
-  response: 612F10462580204

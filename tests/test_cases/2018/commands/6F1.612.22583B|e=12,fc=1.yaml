@@ -1,0 +1,17 @@
+command_id: 6F1.612.22583B|e=12,fc=1
+test_cases:
+- expected_values:
+    4SERIES_FUEL_TANK2: 20
+  response: 612F10462583B14
+- expected_values:
+    4SERIES_FUEL_TANK2: 21
+  response: 612F10462583B15
+- expected_values:
+    4SERIES_FUEL_TANK2: 22
+  response: 612F10462583B16
+- expected_values:
+    4SERIES_FUEL_TANK2: 47
+  response: 612F10462583B2F
+- expected_values:
+    4SERIES_FUEL_TANK2: 48
+  response: 612F10462583B30

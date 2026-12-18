@@ -1,5 +1,0 @@
-command_id: 6F1.612.224409|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_OIL_LEVEL_UNFILTERED: 74.704
-  response: 612F10562440948F4

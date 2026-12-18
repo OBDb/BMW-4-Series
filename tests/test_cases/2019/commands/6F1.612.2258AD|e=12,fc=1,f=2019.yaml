@@ -1,8 +1,0 @@
-command_id: 6F1.612.2258AD|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_CAT_O2_STORAGE: 70
-  response: 612F1056258AD02BC
-- expected_values:
-    4SERIES_CAT_O2_STORAGE: 119.8
-  response: 612F1056258AD04AE

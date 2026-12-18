@@ -1,5 +1,0 @@
-command_id: 6F1.612.225A13|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_DME_ARRAY_4_4: 0
-  response: 612F104625A1300

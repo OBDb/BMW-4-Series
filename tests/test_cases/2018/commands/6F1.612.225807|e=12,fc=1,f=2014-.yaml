@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     4SERIES_FACTOR_LAMBDA_CTRL_1: 1.00644
   response: 612F10562580780D2
+- expected_values:
+    4SERIES_FACTOR_LAMBDA_CTRL_1: 1.03812
+  response: 612F10562580784E0

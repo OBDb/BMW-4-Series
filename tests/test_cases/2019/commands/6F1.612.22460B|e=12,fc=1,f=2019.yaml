@@ -1,5 +1,0 @@
-command_id: 6F1.612.22460B|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_BAT_V_IBS: 12.487
-  response: 612F10562460B655C

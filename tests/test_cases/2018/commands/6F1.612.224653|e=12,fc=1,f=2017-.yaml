@@ -4,26 +4,8 @@ test_cases:
     4SERIES_SENS_V_ELEC: 0.80078
   response: 612F1056246530290
 - expected_values:
-    4SERIES_SENS_V_ELEC: 0.84106
-  response: 612F10562465302B1
+    4SERIES_SENS_V_ELEC: 4.06128
+  response: 612F1056246530CFF
 - expected_values:
-    4SERIES_SENS_V_ELEC: 0.85693
-  response: 612F10562465302BE
-- expected_values:
-    4SERIES_SENS_V_ELEC: 3.90259
-  response: 612F1056246530C7D
-- expected_values:
-    4SERIES_SENS_V_ELEC: 3.91479
-  response: 612F1056246530C87
-- expected_values:
-    4SERIES_SENS_V_ELEC: 3.93188
-  response: 612F1056246530C95
-- expected_values:
-    4SERIES_SENS_V_ELEC: 3.93311
-  response: 612F1056246530C96
-- expected_values:
-    4SERIES_SENS_V_ELEC: 3.93799
-  response: 612F1056246530C9A
-- expected_values:
-    4SERIES_SENS_V_ELEC: 3.94287
-  response: 612F1056246530C9E
+    4SERIES_SENS_V_ELEC: 4.0625
+  response: 612F1056246530D00

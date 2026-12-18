@@ -1,5 +1,0 @@
-command_id: 6F1.612.225882|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_ENG_START_TEMP: 104.36
-  response: 612F1056258820EBF

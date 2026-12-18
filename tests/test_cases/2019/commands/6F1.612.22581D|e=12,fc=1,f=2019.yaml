@@ -1,8 +1,0 @@
-command_id: 6F1.612.22581D|e=12,fc=1,f=2019
-test_cases:
-- expected_values:
-    4SERIES_EX_CLOSE_TGT: 11.640625
-  response: 612F10562581D02E9
-- expected_values:
-    4SERIES_EX_CLOSE_TGT: 10.40625
-  response: 612F10562581D029A

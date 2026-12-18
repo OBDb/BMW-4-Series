@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_INT_CAM_ANGULAR: -0.2417
   response: 612F1056259BFFFF5
+- expected_values:
+    4SERIES_INT_CAM_ANGULAR: -0.04395
+  response: 612F1056259BFFFFE
