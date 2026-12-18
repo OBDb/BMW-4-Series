@@ -1,6 +1,24 @@
 command_id: 6F1.612.22584A|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_CURRENT_STAT_ELEC: 6
+  response: 612F10562584A0006
+- expected_values:
+    4SERIES_CURRENT_STAT_ELEC: 134
+  response: 612F10562584A0086
+- expected_values:
+    4SERIES_CURRENT_STAT_ELEC: 1158
+  response: 612F10562584A0486
+- expected_values:
+    4SERIES_CURRENT_STAT_ELEC: 2054
+  response: 612F10562584A0806
+- expected_values:
+    4SERIES_CURRENT_STAT_ELEC: 3110
+  response: 612F10562584A0C26
+- expected_values:
+    4SERIES_CURRENT_STAT_ELEC: 3206
+  response: 612F10562584A0C86
+- expected_values:
     4SERIES_CURRENT_STAT_ELEC: 4100
   response: 612F10562584A1004
 - expected_values:

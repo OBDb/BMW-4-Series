@@ -4,8 +4,14 @@ test_cases:
     4SERIES_DEFAULT_GEN_TGT_V: 10.6
   response: 612F105625655006A
 - expected_values:
+    4SERIES_DEFAULT_GEN_TGT_V: 14.8
+  response: 612F1056256550094
+- expected_values:
     4SERIES_DEFAULT_GEN_TGT_V: 14.9
   response: 612F1056256550095
 - expected_values:
     4SERIES_DEFAULT_GEN_TGT_V: 15
   response: 612F1056256550096
+- expected_values:
+    4SERIES_DEFAULT_GEN_TGT_V: 15.1
+  response: 612F1056256550097

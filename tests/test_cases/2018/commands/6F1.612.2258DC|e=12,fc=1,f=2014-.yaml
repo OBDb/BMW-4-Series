@@ -7,5 +7,8 @@ test_cases:
     4SERIES_INTERVAL_CNT: 400
   response: 612F1056258DC0190
 - expected_values:
+    4SERIES_INTERVAL_CNT: 1279
+  response: 612F1056258DC04FF
+- expected_values:
     4SERIES_INTERVAL_CNT: 1297
   response: 612F1056258DC0511

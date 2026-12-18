@@ -838,7 +838,7 @@
   "signals": [
     {"id": "4SERIES_INFORMATION_ABOUT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Information about motoring out"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5444"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5444"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_SOOT_MASS_GPF_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Soot mass in the gasoline particulate filter, bank 1"}
   ]},
@@ -846,19 +846,19 @@
   "signals": [
     {"id": "4SERIES_SOOT_MASS_GPF_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "scalar" }, "name": "Soot mass in the gasoline particulate filter, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5446"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5446"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADAPTED_ASH_MASS_GPF_1", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted ash mass in the gasoline particulate filter, bank 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5447"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5447"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADAPTED_ASH_MASS_GPF_2", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted ash mass in the gasoline particulate filter, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5448"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5448"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADAPTED_TOT_LOADING_1", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted total loading of the gasoline particulate filter, bank 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5449"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5449"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2020, 2021], "from": 2023 },
   "signals": [
     {"id": "4SERIES_ADAPTED_TOT_LOADING_2", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "scalar" }, "name": "Adapted total loading of the gasoline particulate filter, bank 2"}
   ]},

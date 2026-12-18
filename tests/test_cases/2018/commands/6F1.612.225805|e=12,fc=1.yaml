@@ -7,5 +7,5 @@ test_cases:
     4SERIES_ECT_DME: 110.55
   response: 612F1056258050EFD
 - expected_values:
-    4SERIES_ECT_DME: 111.25
-  response: 612F1056258050F04
+    4SERIES_ECT_DME: 110.95
+  response: 612F1056258050F01

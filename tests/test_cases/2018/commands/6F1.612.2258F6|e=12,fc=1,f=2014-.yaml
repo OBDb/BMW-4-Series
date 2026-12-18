@@ -4,14 +4,8 @@ test_cases:
     4SERIES_TGT_V_VVT_POS: 0
   response: 612F1056258F60000
 - expected_values:
-    4SERIES_TGT_V_VVT_POS: 0.48125
-  response: 612F1056258F60268
-- expected_values:
-    4SERIES_TGT_V_VVT_POS: 0.6
-  response: 612F1056258F60300
-- expected_values:
-    4SERIES_TGT_V_VVT_POS: 1.48438
-  response: 612F1056258F6076C
-- expected_values:
     4SERIES_TGT_V_VVT_POS: -1.61328
   response: 612F1056258F6F7EF
+- expected_values:
+    4SERIES_TGT_V_VVT_POS: -0.63516
+  response: 612F1056258F6FCD3

@@ -1,20 +1,14 @@
 command_id: 6F1.612.225844|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
-    4SERIES_GEN_1_CHIP_T: 42
-  response: 612F10562584401A4
+    4SERIES_GEN_1_CHIP_T: 22
+  response: 612F10562584400DC
 - expected_values:
-    4SERIES_GEN_1_CHIP_T: 46
-  response: 612F10562584401CC
+    4SERIES_GEN_1_CHIP_T: 26
+  response: 612F1056258440104
 - expected_values:
-    4SERIES_GEN_1_CHIP_T: 58
-  response: 612F1056258440244
+    4SERIES_GEN_1_CHIP_T: 50
+  response: 612F10562584401F4
 - expected_values:
-    4SERIES_GEN_1_CHIP_T: 62
-  response: 612F105625844026C
-- expected_values:
-    4SERIES_GEN_1_CHIP_T: 66
-  response: 612F1056258440294
-- expected_values:
-    4SERIES_GEN_1_CHIP_T: 74
-  response: 612F10562584402E4
+    4SERIES_GEN_1_CHIP_T: 54
+  response: 612F105625844021C

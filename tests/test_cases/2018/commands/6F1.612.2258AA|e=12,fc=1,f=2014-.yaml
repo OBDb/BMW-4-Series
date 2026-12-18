@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_ADJ_RANGE_ECCENTRIC: 254.6
   response: 612F1056258AA09F2
+- expected_values:
+    4SERIES_ADJ_RANGE_ECCENTRIC: 255.3
+  response: 612F1056258AA09F9

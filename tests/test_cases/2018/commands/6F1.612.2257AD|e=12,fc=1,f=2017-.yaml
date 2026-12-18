@@ -1,32 +1,11 @@
 command_id: 6F1.612.2257AD|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 0.5625
-  response: 612F1056257AD0012
+    4SERIES_AIR_MASS_FLOW_AIR: 0
+  response: 612F1056257AD0000
 - expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 2.59375
-  response: 612F1056257AD0053
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 5.4375
-  response: 612F1056257AD00AE
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 5.5
-  response: 612F1056257AD00B0
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 6.21875
-  response: 612F1056257AD00C7
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 8.6875
-  response: 612F1056257AD0116
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 14.40625
-  response: 612F1056257AD01CD
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 27.5
-  response: 612F1056257AD0370
-- expected_values:
-    4SERIES_AIR_MASS_FLOW_AIR: 89.84375
-  response: 612F1056257AD0B3B
+    4SERIES_AIR_MASS_FLOW_AIR: 39.875
+  response: 612F1056257AD04FC
 - expected_values:
     4SERIES_AIR_MASS_FLOW_AIR: 124.34375
   response: 612F1056257AD0F8B

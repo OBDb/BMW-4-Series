@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     4SERIES_BAT_POWER_BATSENS: 9.64
   response: 612F10562585228F2
+- expected_values:
+    4SERIES_BAT_POWER_BATSENS: 10.28
+  response: 612F1056258522912

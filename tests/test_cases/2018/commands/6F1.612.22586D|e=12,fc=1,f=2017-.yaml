@@ -4,6 +4,12 @@ test_cases:
     4SERIES_MAX_FROZEN_SUP_V: 12.3
   response: 612F10462586D7B
 - expected_values:
+    4SERIES_MAX_FROZEN_SUP_V: 12.4
+  response: 612F10462586D7C
+- expected_values:
+    4SERIES_MAX_FROZEN_SUP_V: 14.5
+  response: 612F10462586D91
+- expected_values:
     4SERIES_MAX_FROZEN_SUP_V: 14.6
   response: 612F10462586D92
 - expected_values:

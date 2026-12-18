@@ -1,8 +1,14 @@
 command_id: 6F1.612.22592E|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_ENG_STOP_POS: 115.51025
+  response: 612F10562592E1489
+- expected_values:
     4SERIES_ENG_STOP_POS: 175.49561
   response: 612F10562592E1F33
 - expected_values:
     4SERIES_ENG_STOP_POS: 307.50732
   response: 612F10562592E36AB
+- expected_values:
+    4SERIES_ENG_STOP_POS: 571.50879
+  response: 612F10562592E659A

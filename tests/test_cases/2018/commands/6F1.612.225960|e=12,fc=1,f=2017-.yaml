@@ -1,32 +1,14 @@
 command_id: 6F1.612.225960|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_ACT_STROKE_ADJ: 0.828
-  response: 612F105625960033C
+    4SERIES_ACT_STROKE_ADJ: 0.382
+  response: 612F105625960017E
 - expected_values:
-    4SERIES_ACT_STROKE_ADJ: 0.973
-  response: 612F10562596003CD
+    4SERIES_ACT_STROKE_ADJ: 0.515
+  response: 612F1056259600203
 - expected_values:
-    4SERIES_ACT_STROKE_ADJ: 1.019
-  response: 612F10562596003FB
+    4SERIES_ACT_STROKE_ADJ: 3.068
+  response: 612F1056259600BFC
 - expected_values:
-    4SERIES_ACT_STROKE_ADJ: 1.045
-  response: 612F1056259600415
-- expected_values:
-    4SERIES_ACT_STROKE_ADJ: 1.092
-  response: 612F1056259600444
-- expected_values:
-    4SERIES_ACT_STROKE_ADJ: 1.246
-  response: 612F10562596004DE
-- expected_values:
-    4SERIES_ACT_STROKE_ADJ: 1.625
-  response: 612F1056259600659
-- expected_values:
-    4SERIES_ACT_STROKE_ADJ: 1.741
-  response: 612F10562596006CD
-- expected_values:
-    4SERIES_ACT_STROKE_ADJ: 5.6
-  response: 612F10562596015E0
-- expected_values:
-    4SERIES_ACT_STROKE_ADJ: 7.74
-  response: 612F1056259601E3C
+    4SERIES_ACT_STROKE_ADJ: 9.78
+  response: 612F1056259602634
