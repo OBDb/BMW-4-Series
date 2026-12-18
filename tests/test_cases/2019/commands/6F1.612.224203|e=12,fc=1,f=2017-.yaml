@@ -1,0 +1,11 @@
+command_id: 6F1.612.224203|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_AIR_MASS_HFM: 0
+  response: 612F1056242030000
+- expected_values:
+    4SERIES_AIR_MASS_HFM: 25.5
+  response: 612F10562420300FF
+- expected_values:
+    4SERIES_AIR_MASS_HFM: 668.8
+  response: 612F1056242031A20

@@ -4,5 +4,5 @@ test_cases:
     4SERIES_BAT_POWER: -17.04
   response: 612F10562597F08EF
 - expected_values:
-    4SERIES_BAT_POWER: 10.16
-  response: 612F10562597F0A43
+    4SERIES_BAT_POWER: 8.72
+  response: 612F10562597F0A31

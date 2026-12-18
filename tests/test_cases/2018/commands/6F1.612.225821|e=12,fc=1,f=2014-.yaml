@@ -4,5 +4,5 @@ test_cases:
     4SERIES_CTRL_UNIT_T: 15
   response: 612F10462582154
 - expected_values:
-    4SERIES_CTRL_UNIT_T: 42.75
-  response: 612F10462582179
+    4SERIES_CTRL_UNIT_T: 47.25
+  response: 612F1046258217F

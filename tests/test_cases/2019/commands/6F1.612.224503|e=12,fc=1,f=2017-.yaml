@@ -1,0 +1,29 @@
+command_id: 6F1.612.224503|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 0
+  response: 612F10462450300
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 1
+  response: 612F10462450301
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 2
+  response: 612F10462450302
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 4
+  response: 612F10462450304
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 6
+  response: 612F10462450306
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 7
+  response: 612F10462450307
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 9
+  response: 612F10462450309
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 13
+  response: 612F1046245030D
+- expected_values:
+    4SERIES_INJ_ADAPT_MASK: 15
+  response: 612F1046245030F

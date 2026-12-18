@@ -1,0 +1,8 @@
+command_id: 6F1.612.225824|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_EM_ERROR_CODE: 0
+  response: 612F1056258240000
+- expected_values:
+    4SERIES_EM_ERROR_CODE: 8193
+  response: 612F1056258242001

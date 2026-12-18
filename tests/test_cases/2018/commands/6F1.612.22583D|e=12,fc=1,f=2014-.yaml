@@ -4,6 +4,9 @@ test_cases:
     4SERIES_OP_HOURS_CNT_12: 83154
   response: 612F10562583D3623
 - expected_values:
+    4SERIES_OP_HOURS_CNT_12: 83178
+  response: 612F10562583D3627
+- expected_values:
     4SERIES_OP_HOURS_CNT_12: 225342
   response: 612F10562583D92B5
 - expected_values:

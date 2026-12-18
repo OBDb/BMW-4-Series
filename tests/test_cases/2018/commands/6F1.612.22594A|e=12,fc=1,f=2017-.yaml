@@ -10,11 +10,23 @@ test_cases:
     4SERIES_FUEL_TANK_LEVEL: 11
   response: 612F10462594A16
 - expected_values:
+    4SERIES_FUEL_TANK_LEVEL: 11.5
+  response: 612F10462594A17
+- expected_values:
+    4SERIES_FUEL_TANK_LEVEL: 12
+  response: 612F10462594A18
+- expected_values:
+    4SERIES_FUEL_TANK_LEVEL: 12.5
+  response: 612F10462594A19
+- expected_values:
     4SERIES_FUEL_TANK_LEVEL: 14
   response: 612F10462594A1C
 - expected_values:
     4SERIES_FUEL_TANK_LEVEL: 14.5
   response: 612F10462594A1D
+- expected_values:
+    4SERIES_FUEL_TANK_LEVEL: 15
+  response: 612F10462594A1E
 - expected_values:
     4SERIES_FUEL_TANK_LEVEL: 15.5
   response: 612F10462594A1F

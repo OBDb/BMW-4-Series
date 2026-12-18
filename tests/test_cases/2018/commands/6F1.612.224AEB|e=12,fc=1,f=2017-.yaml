@@ -1,8 +1,8 @@
 command_id: 6F1.612.224AEB|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_ENG_T_BELOW_98: 8.31757
-  response: 612F105624AEB154B
+    4SERIES_ENG_T_BELOW_98: 0
+  response: 612F105624AEB0000
 - expected_values:
     4SERIES_ENG_T_BELOW_98: 31.8985
   response: 612F105624AEB51A9

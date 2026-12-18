@@ -1,0 +1,11 @@
+command_id: 6F1.612.22460C|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_DME_ADC_V: 10.96686
+  response: 612F10562460C01D3
+- expected_values:
+    4SERIES_DME_ADC_V: 12.00014
+  response: 612F10562460C01FF
+- expected_values:
+    4SERIES_DME_ADC_V: 12.0471
+  response: 612F10562460C0201

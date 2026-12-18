@@ -1,0 +1,11 @@
+command_id: 6F1.612.224609|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BAT_V_DME: 9.8
+  response: 612F10562460901EA
+- expected_values:
+    4SERIES_BAT_V_DME: 10.38
+  response: 612F1056246090207
+- expected_values:
+    4SERIES_BAT_V_DME: 14.98
+  response: 612F10562460902ED

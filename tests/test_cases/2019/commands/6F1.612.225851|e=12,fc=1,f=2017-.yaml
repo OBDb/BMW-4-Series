@@ -1,0 +1,14 @@
+command_id: 6F1.612.225851|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_IAT_SENSOR_2_V: 1093.6
+  response: 612F105625851155C
+- expected_values:
+    4SERIES_IAT_SENSOR_2_V: 3481.4
+  response: 612F10562585143FF
+- expected_values:
+    4SERIES_IAT_SENSOR_2_V: 3686.4
+  response: 612F1056258514800
+- expected_values:
+    4SERIES_IAT_SENSOR_2_V: 4663
+  response: 612F1056258515B13

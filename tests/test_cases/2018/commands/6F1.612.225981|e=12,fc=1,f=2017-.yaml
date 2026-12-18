@@ -1,5 +1,5 @@
 command_id: 6F1.612.225981|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_V_CONV_CURRENT: 255
+    4SERIES_V_CONV_CURRENT: null
   response: 612F104625981FF

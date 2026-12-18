@@ -1,0 +1,11 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_ENGINE_TEMP_MODEL: null
+  response: 612F10562587E0000
+- expected_values:
+    4SERIES_ENGINE_TEMP_MODEL: 8.26
+  response: 612F10562587E0AFE
+- expected_values:
+    4SERIES_ENGINE_TEMP_MODEL: 59.96
+  response: 612F10562587E0D03

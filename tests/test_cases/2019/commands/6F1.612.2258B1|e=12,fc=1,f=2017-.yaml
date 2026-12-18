@@ -1,0 +1,22 @@
+command_id: 6F1.612.2258B1|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_SPARK_TIME_CYL_1: 0
+  response: |-
+    612F110076258B10000
+    612F1210000FFFFFFFF
+- expected_values:
+    4SERIES_SPARK_TIME_CYL_1: 1.071
+  response: |-
+    612F110076258B10000
+    612F121042FFFFFFFFF
+- expected_values:
+    4SERIES_SPARK_TIME_CYL_1: 4.082
+  response: |-
+    612F110076258B10000
+    612F1210FF2FFFFFFFF
+- expected_values:
+    4SERIES_SPARK_TIME_CYL_1: 4.098
+  response: |-
+    612F110076258B10000
+    612F1211002FFFFFFFF

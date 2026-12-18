@@ -1,0 +1,11 @@
+command_id: 6F1.612.224506|e=12,fc=1,f=2018-2019
+test_cases:
+- expected_values:
+    4SERIES_IN_CAM_EDGE: 0
+  response: 612F1056245060000
+- expected_values:
+    4SERIES_IN_CAM_EDGE: 22.47803
+  response: 612F10562450603FF
+- expected_values:
+    4SERIES_IN_CAM_EDGE: 630
+  response: 612F1056245067000

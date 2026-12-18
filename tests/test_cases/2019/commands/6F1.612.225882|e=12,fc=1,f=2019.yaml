@@ -1,0 +1,14 @@
+command_id: 6F1.612.225882|e=12,fc=1,f=2019
+test_cases:
+- expected_values:
+    4SERIES_ENG_START_TEMP: -1.54
+  response: 612F1056258820A9C
+- expected_values:
+    4SERIES_ENG_START_TEMP: 85.16
+  response: 612F1056258820DFF
+- expected_values:
+    4SERIES_ENG_START_TEMP: 85.26
+  response: 612F1056258820E00
+- expected_values:
+    4SERIES_ENG_START_TEMP: 110.86
+  response: 612F1056258820F00

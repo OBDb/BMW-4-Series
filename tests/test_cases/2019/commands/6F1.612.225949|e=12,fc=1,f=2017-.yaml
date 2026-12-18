@@ -4,5 +4,8 @@ test_cases:
     4SERIES_FUEL_TANK_LEVEL_LEFT: 0
   response: 612F10462594900
 - expected_values:
-    4SERIES_FUEL_TANK_LEVEL_LEFT: 127
+    4SERIES_FUEL_TANK_LEVEL_LEFT: 39.5
+  response: 612F1046259494F
+- expected_values:
+    4SERIES_FUEL_TANK_LEVEL_LEFT: null
   response: 612F104625949FF

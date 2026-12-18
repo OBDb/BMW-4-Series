@@ -1,0 +1,11 @@
+command_id: 6F1.612.224602|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_IN_VALVE_LIFT_PRED: 0
+  response: 612F1056246020000
+- expected_values:
+    4SERIES_IN_VALVE_LIFT_PRED: 0.511
+  response: 612F10562460201FF
+- expected_values:
+    4SERIES_IN_VALVE_LIFT_PRED: 9.738
+  response: 612F105624602260A

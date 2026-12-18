@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258CE|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_SWITCH_WORD: 1
+  response: 612F1056258CE0001
+- expected_values:
+    4SERIES_SWITCH_WORD: 169
+  response: 612F1056258CE00A9
+- expected_values:
+    4SERIES_SWITCH_WORD: 2048
+  response: 612F1056258CE0800
+- expected_values:
+    4SERIES_SWITCH_WORD: 18473
+  response: 612F1056258CE4829

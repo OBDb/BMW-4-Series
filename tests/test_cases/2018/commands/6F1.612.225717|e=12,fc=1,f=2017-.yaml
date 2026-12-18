@@ -4,8 +4,8 @@ test_cases:
     4SERIES_ACT_TRANS_INPUT_TQ: 0
   response: 612F1056257170000
 - expected_values:
-    4SERIES_ACT_TRANS_INPUT_TQ: 228.3
-  response: 612F10562571708EB
+    4SERIES_ACT_TRANS_INPUT_TQ: 153.5
+  response: 612F10562571705FF
 - expected_values:
     4SERIES_ACT_TRANS_INPUT_TQ: -22.1
   response: 612F105625717FF23

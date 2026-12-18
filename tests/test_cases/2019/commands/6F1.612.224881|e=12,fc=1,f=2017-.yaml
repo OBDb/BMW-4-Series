@@ -1,0 +1,8 @@
+command_id: 6F1.612.224881|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_IGN_RESERVE_RUN: 25
+  response: 612F10462488120
+- expected_values:
+    4SERIES_IGN_RESERVE_RUN: 27.34375
+  response: 612F10462488123
