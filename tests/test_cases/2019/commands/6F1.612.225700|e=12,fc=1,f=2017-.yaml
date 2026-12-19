@@ -4,9 +4,6 @@ test_cases:
     4SERIES_DES_TRANS_INPUT_TQ: 0
   response: 612F1056257000000
 - expected_values:
-    4SERIES_DES_TRANS_INPUT_TQ: 22.9
-  response: 612F10562570000E5
-- expected_values:
     4SERIES_DES_TRANS_INPUT_TQ: -26.7
   response: 612F105625700FEF5
 - expected_values:

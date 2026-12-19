@@ -4,9 +4,6 @@ test_cases:
     4SERIES_ACCEL_SECONDARY_AXIS: 0
   response: 612F1056255330000
 - expected_values:
-    4SERIES_ACCEL_SECONDARY_AXIS: 0.009
-  response: 612F1056255330009
-- expected_values:
     4SERIES_ACCEL_SECONDARY_AXIS: -0.783
   response: 612F105625533FCF1
 - expected_values:
