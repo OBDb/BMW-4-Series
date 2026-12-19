@@ -10,5 +10,5 @@ test_cases:
     4SERIES_MAX_RAW_IAT: 33.96
   response: 612F1056255190BFF
 - expected_values:
-    4SERIES_MAX_RAW_IAT: 64.56
-  response: 612F1056255190D31
+    4SERIES_MAX_RAW_IAT: 64.36
+  response: 612F1056255190D2F
