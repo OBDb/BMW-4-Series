@@ -1,8 +1,8 @@
 command_id: 6F1.612.224810|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
-    4SERIES_ROAD_CROSS_SLOPE: -4.65
-  response: 612F10562481004A3
+    4SERIES_ROAD_CROSS_SLOPE: -0.85
+  response: 612F10562481004EF
 - expected_values:
     4SERIES_ROAD_CROSS_SLOPE: -0.05
   response: 612F10562481004FF

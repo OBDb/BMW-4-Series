@@ -1,8 +1,8 @@
 command_id: 6F1.612.22480D|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
-    4SERIES_ROAD_LONGITUDINAL: -0.4
-  response: 612F10562480D04F8
+    4SERIES_ROAD_LONGITUDINAL: -2.55
+  response: 612F10562480D04CD
 - expected_values:
     4SERIES_ROAD_LONGITUDINAL: -0.05
   response: 612F10562480D04FF

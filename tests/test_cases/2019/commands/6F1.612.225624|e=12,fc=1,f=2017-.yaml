@@ -4,8 +4,8 @@ test_cases:
     4SERIES_CURRENT_OUTPUT_IGN: 0
   response: 612F10462562400
 - expected_values:
-    4SERIES_CURRENT_OUTPUT_IGN: 19.5
-  response: 612F1046256241A
+    4SERIES_CURRENT_OUTPUT_IGN: 6
+  response: 612F10462562408
 - expected_values:
     4SERIES_CURRENT_OUTPUT_IGN: -0.75
   response: 612F104625624FF
