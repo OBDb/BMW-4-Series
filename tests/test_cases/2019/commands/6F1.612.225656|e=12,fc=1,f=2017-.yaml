@@ -7,8 +7,5 @@ test_cases:
     4SERIES_FUEL_VOLUME_FLOW: 0.30158
   response: 612F10562565600FD
 - expected_values:
-    4SERIES_FUEL_VOLUME_FLOW: 0.32422
-  response: 612F1056256560110
-- expected_values:
     4SERIES_FUEL_VOLUME_FLOW: 3.23866
   response: 612F1056256560A9D

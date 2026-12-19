@@ -1,8 +1,8 @@
 command_id: 6F1.612.22551A|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_MODEL_CALC_MAX_IAT: 57.86
-  response: 612F10562551A0CEE
+    4SERIES_MODEL_CALC_MAX_IAT: 57.26
+  response: 612F10562551A0CE8
 - expected_values:
     4SERIES_MODEL_CALC_MAX_IAT: 59.06
   response: 612F10562551A0CFA

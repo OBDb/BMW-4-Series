@@ -30,3 +30,8 @@ test_cases:
   response: |-
     612F1100762550F0000
     612F121D123FFFFFFFF
+- expected_values:
+    4SERIES_SHUTDOWN_TIME_32_BIT: 66668
+  response: |-
+    612F1100762550F0001
+    612F121046CFFFFFFFF
