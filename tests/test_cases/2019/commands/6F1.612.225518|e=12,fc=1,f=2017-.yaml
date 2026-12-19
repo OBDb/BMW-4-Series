@@ -10,8 +10,8 @@ test_cases:
     4SERIES_MIN_RAW_IAT: 15.86
   response: 612F1056255180B4A
 - expected_values:
-    4SERIES_MIN_RAW_IAT: 49.56
-  response: 612F1056255180C9B
+    4SERIES_MIN_RAW_IAT: 49.46
+  response: 612F1056255180C9A
 - expected_values:
     4SERIES_MIN_RAW_IAT: 58.26
   response: 612F1056255180CF2

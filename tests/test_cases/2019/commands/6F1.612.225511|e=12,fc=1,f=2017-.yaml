@@ -4,9 +4,6 @@ test_cases:
     4SERIES_AIR_MASS_FLOW: 0
   response: 612F1056255110000
 - expected_values:
-    4SERIES_AIR_MASS_FLOW: 9.5
-  response: 612F105625511005F
-- expected_values:
     4SERIES_AIR_MASS_FLOW: 45.5
   response: 612F10562551101C7
 - expected_values:

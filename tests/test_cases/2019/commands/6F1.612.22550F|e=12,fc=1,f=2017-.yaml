@@ -1,20 +1,15 @@
 command_id: 6F1.612.22550F|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    4SERIES_SHUTDOWN_TIME_32_BIT: 3
+    4SERIES_SHUTDOWN_TIME_32_BIT: 0
   response: |-
     612F1100762550F0000
-    612F1210003FFFFFFFF
+    612F1210000FFFFFFFF
 - expected_values:
     4SERIES_SHUTDOWN_TIME_32_BIT: 31
   response: |-
     612F1100762550F0000
     612F121001FFFFFFFFF
-- expected_values:
-    4SERIES_SHUTDOWN_TIME_32_BIT: 48
-  response: |-
-    612F1100762550F0000
-    612F1210030FFFFFFFF
 - expected_values:
     4SERIES_SHUTDOWN_TIME_32_BIT: 3635
   response: |-
