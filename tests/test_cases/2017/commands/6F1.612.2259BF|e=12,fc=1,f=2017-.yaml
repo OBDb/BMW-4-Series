@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259BF|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_INT_CAM_ANGULAR: 0.61523
+  response: 612F1056259BF001C

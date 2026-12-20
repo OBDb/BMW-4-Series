@@ -1,0 +1,5 @@
+command_id: 6F1.612.22F150|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_DME_DESC_IDX: 992296
+  response: 612F10662F1500F2428

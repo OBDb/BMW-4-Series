@@ -1,0 +1,5 @@
+command_id: 6F1.612.224880|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_IGN_RESERVE_IDLE: 0
+  response: 612F10462488000

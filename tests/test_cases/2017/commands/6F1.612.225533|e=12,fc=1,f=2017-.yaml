@@ -1,0 +1,11 @@
+command_id: 6F1.612.225533|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_ACCEL_SECONDARY_AXIS: 0
+  response: 612F1056255330000
+- expected_values:
+    4SERIES_ACCEL_SECONDARY_AXIS: 0.368
+  response: 612F1056255330170
+- expected_values:
+    4SERIES_ACCEL_SECONDARY_AXIS: -0.24
+  response: 612F105625533FF10

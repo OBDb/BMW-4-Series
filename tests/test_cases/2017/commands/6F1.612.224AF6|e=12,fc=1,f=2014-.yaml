@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AF6|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_TRANS_OIL_T_80_109: 0
+  response: 612F105624AF60000
+- expected_values:
+    4SERIES_TRANS_OIL_T_80_109: 46.03424
+  response: 612F105624AF675D9
+- expected_values:
+    4SERIES_TRANS_OIL_T_80_109: 46.03577
+  response: 612F105624AF675DA
+- expected_values:
+    4SERIES_TRANS_OIL_T_80_109: 46.03729
+  response: 612F105624AF675DB

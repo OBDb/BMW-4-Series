@@ -1,0 +1,11 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_COMPONENT_T_RAW: 94.16
+  response: 612F1056259580E59
+- expected_values:
+    4SERIES_COMPONENT_T_RAW: 98.36
+  response: 612F1056259580E83
+- expected_values:
+    4SERIES_COMPONENT_T_RAW: 99.76
+  response: 612F1056259580E91

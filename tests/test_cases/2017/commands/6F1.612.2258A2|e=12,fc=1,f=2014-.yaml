@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258A2|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_ACT_ECCENTRIC_ANG: 27.1
+  response: 612F1056258A2010F
+- expected_values:
+    4SERIES_ACT_ECCENTRIC_ANG: 59.5
+  response: 612F1056258A20253
+- expected_values:
+    4SERIES_ACT_ECCENTRIC_ANG: 254.2
+  response: 612F1056258A209EE

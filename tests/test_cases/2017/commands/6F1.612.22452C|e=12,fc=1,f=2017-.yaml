@@ -1,0 +1,14 @@
+command_id: 6F1.612.22452C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_ACT_EXH_SPREAD: 0
+  response: 612F10562452C0000
+- expected_values:
+    4SERIES_ACT_EXH_SPREAD: 88.1
+  response: 612F10562452C0371
+- expected_values:
+    4SERIES_ACT_EXH_SPREAD: 88.9
+  response: 612F10562452C0379
+- expected_values:
+    4SERIES_ACT_EXH_SPREAD: 120
+  response: 612F10562452C04B0

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225511|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_AIR_MASS_FLOW: 0
+  response: 612F1056255110000
+- expected_values:
+    4SERIES_AIR_MASS_FLOW: 22.2
+  response: 612F10562551100DE
+- expected_values:
+    4SERIES_AIR_MASS_FLOW: 108
+  response: 612F1056255110438

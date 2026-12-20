@@ -1,0 +1,5 @@
+command_id: 6F1.612.225940|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_ACT_GEAR_GEAR_SENS: null
+  response: 612F104625940FF

@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257A1|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_TGT_AIR_MASS_FLOW: 2.5
+  response: 612F1056257A10019
+- expected_values:
+    4SERIES_TGT_AIR_MASS_FLOW: 24.6
+  response: 612F1056257A100F6
+- expected_values:
+    4SERIES_TGT_AIR_MASS_FLOW: 60.3
+  response: 612F1056257A1025B

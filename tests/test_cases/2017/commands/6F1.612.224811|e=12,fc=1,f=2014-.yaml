@@ -1,0 +1,11 @@
+command_id: 6F1.612.224811|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_VEH_LONGITUDINAL: 2.17
+  response: 612F1046248110A
+- expected_values:
+    4SERIES_VEH_LONGITUDINAL: -2.604
+  response: 612F104624811F4
+- expected_values:
+    4SERIES_VEH_LONGITUDINAL: -1.085
+  response: 612F104624811FB

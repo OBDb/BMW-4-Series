@@ -1,0 +1,11 @@
+command_id: 6F1.640.22DAD6|e=40,fc=1
+test_cases:
+- expected_values:
+    4SERIES_TERM_30L_V: 12.3
+  response: 640F10562DAD6007B
+- expected_values:
+    4SERIES_TERM_30L_V: 14.6
+  response: 640F10562DAD60092
+- expected_values:
+    4SERIES_TERM_30L_V: 15.1
+  response: 640F10562DAD60097

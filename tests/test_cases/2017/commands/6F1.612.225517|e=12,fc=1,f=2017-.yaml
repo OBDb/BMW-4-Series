@@ -1,0 +1,5 @@
+command_id: 6F1.612.225517|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_MIN_ENG_T_REACHED: 43.26
+  response: 612F1056255170C5C

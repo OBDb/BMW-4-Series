@@ -1,0 +1,8 @@
+command_id: 6F1.612.225855|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_FAST: 0.93066
+  response: 612F1056258557720
+- expected_values:
+    4SERIES_LAMBDA_FAST: 1
+  response: 612F1056258558000

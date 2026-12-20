@@ -1,0 +1,14 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_RAIL_P_SENS_V_MEAN: 2.19055
+  response: 612F1056259E81C0A
+- expected_values:
+    4SERIES_RAIL_P_SENS_V_MEAN: 2.5592
+  response: 612F1056259E820C2
+- expected_values:
+    4SERIES_RAIL_P_SENS_V_MEAN: 3.08441
+  response: 612F1056259E8277B
+- expected_values:
+    4SERIES_RAIL_P_SENS_V_MEAN: 3.73474
+  response: 612F1056259E82FCE

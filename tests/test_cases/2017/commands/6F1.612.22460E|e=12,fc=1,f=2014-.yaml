@@ -1,0 +1,14 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_DIST_STARTING: 17.936
+  response: 612F10562460E732C
+- expected_values:
+    4SERIES_DIST_STARTING: 18.076
+  response: 612F10562460E734F
+- expected_values:
+    4SERIES_DIST_STARTING: 18.236
+  response: 612F10562460E7377
+- expected_values:
+    4SERIES_DIST_STARTING: 18.316
+  response: 612F10562460E738B
