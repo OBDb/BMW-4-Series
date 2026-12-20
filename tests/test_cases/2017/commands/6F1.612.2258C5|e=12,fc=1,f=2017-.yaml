@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258C5|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BRAKE_TQ_STATUS: 15
+  response: 612F1046258C50F

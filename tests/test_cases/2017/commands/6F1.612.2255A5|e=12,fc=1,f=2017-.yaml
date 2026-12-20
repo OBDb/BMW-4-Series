@@ -1,0 +1,11 @@
+command_id: 6F1.612.2255A5|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_ROUGHLY_ESTIMATED_T: 88.16
+  response: 612F1056255A50E1D
+- expected_values:
+    4SERIES_ROUGHLY_ESTIMATED_T: 92.96
+  response: 612F1056255A50E4D
+- expected_values:
+    4SERIES_ROUGHLY_ESTIMATED_T: 95.96
+  response: 612F1056255A50E6B

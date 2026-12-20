@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257FB|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_INT_CAM_ADJUSTER_1: 0
+  response: 612F1056257FB0000
+- expected_values:
+    4SERIES_INT_CAM_ADJUSTER_1: 38.37585
+  response: 612F1056257FB311F
+- expected_values:
+    4SERIES_INT_CAM_ADJUSTER_1: 38.67188
+  response: 612F1056257FB3180

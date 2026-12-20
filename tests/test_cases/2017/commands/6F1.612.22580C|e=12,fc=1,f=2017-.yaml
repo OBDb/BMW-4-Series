@@ -1,0 +1,11 @@
+command_id: 6F1.612.22580C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_RPM_COARSE: 0
+  response: 612F10462580C00
+- expected_values:
+    4SERIES_RPM_COARSE: 1320
+  response: 612F10462580C21
+- expected_values:
+    4SERIES_RPM_COARSE: 1640
+  response: 612F10462580C29

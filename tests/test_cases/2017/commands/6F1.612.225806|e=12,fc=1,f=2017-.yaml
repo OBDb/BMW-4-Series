@@ -1,0 +1,11 @@
+command_id: 6F1.612.225806|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_CORR: -6.39038
+  response: 612F10562580677D2
+- expected_values:
+    4SERIES_LAMBDA_CORR: -2.32544
+  response: 612F1056258067D06
+- expected_values:
+    4SERIES_LAMBDA_CORR: 0
+  response: 612F1056258068000

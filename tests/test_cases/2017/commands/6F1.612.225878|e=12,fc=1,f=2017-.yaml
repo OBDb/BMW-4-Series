@@ -1,0 +1,5 @@
+command_id: 6F1.612.225878|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: 9.1552734375e-05
+  response: 612F1056258780003

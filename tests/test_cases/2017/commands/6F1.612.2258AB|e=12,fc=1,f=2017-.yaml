@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258AB|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_THROTTLE_CTRL_SUM: 0
+  response: 612F1056258AB0000
+- expected_values:
+    4SERIES_THROTTLE_CTRL_SUM: 5.42969
+  response: 612F1056258AB02B7
+- expected_values:
+    4SERIES_THROTTLE_CTRL_SUM: 7.04688
+  response: 612F1056258AB0386
+- expected_values:
+    4SERIES_THROTTLE_CTRL_SUM: -30.75
+  response: 612F1056258ABF0A0

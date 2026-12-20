@@ -1,0 +1,5 @@
+command_id: 6F1.612.22440A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_OIL_PERM: 0
+  response: 612F10562440A0000

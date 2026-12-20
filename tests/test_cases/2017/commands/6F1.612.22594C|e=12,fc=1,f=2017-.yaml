@@ -1,0 +1,11 @@
+command_id: 6F1.612.22594C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_FUEL_TEMP_DME: 40.46
+  response: 612F10562594C0C40
+- expected_values:
+    4SERIES_FUEL_TEMP_DME: 41.26
+  response: 612F10562594C0C48
+- expected_values:
+    4SERIES_FUEL_TEMP_DME: 41.96
+  response: 612F10562594C0C4F

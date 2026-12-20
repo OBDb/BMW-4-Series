@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AED|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_ENG_T_113_120: 0
+  response: 612F105624AED0000
+- expected_values:
+    4SERIES_ENG_T_113_120: 0.00305
+  response: 612F105624AED0002

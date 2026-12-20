@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258B9|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_PEDAL_V_CHECKED: null
+  response: 612F1056258B90000
+- expected_values:
+    4SERIES_PEDAL_V_CHECKED: 1.44531
+  response: 612F1056258B90128
+- expected_values:
+    4SERIES_PEDAL_V_CHECKED: 1.80664
+  response: 612F1056258B90172

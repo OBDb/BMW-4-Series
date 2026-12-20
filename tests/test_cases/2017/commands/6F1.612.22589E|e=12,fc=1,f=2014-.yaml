@@ -1,0 +1,11 @@
+command_id: 6F1.612.22589E|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 28.1
+  response: 612F10562589E0119
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 31.1
+  response: 612F10562589E0137
+- expected_values:
+    4SERIES_TGT_ECCENTRIC_ANG_VVT: 255
+  response: 612F10562589E09F6

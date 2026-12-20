@@ -1,0 +1,17 @@
+command_id: 6F1.612.224A3B|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_NORM_KNOCK_CTRL_5: 0.01074
+  response: |-
+    612F11007624A3B0000
+    612F12136FAFFFFFFFF
+- expected_values:
+    4SERIES_NORM_KNOCK_CTRL_5: 0.01681
+  response: |-
+    612F11007624A3B0000
+    612F121560FFFFFFFFF
+- expected_values:
+    4SERIES_NORM_KNOCK_CTRL_5: 0.01999
+  response: |-
+    612F11007624A3B0000
+    612F121665DFFFFFFFF

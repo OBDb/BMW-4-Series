@@ -1,0 +1,14 @@
+command_id: 6F1.612.22597F|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_BAT_POWER: -5.52
+  response: 612F10562597F097F
+- expected_values:
+    4SERIES_BAT_POWER: -4.88
+  response: 612F10562597F0987
+- expected_values:
+    4SERIES_BAT_POWER: 8.88
+  response: 612F10562597F0A33
+- expected_values:
+    4SERIES_BAT_POWER: 14.8
+  response: 612F10562597F0A7D

@@ -1,0 +1,17 @@
+command_id: 6F1.612.225886|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_KNOCK_LEVEL_CYL_3: 0.00753
+  response: |-
+    612F110076258860000
+    612F121268EFFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_LEVEL_CYL_3: 0.00758
+  response: |-
+    612F110076258860000
+    612F12126CAFFFFFFFF
+- expected_values:
+    4SERIES_KNOCK_LEVEL_CYL_3: 0.01564
+  response: |-
+    612F110076258860000
+    612F1215011FFFFFFFF

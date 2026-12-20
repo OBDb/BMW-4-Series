@@ -1,0 +1,11 @@
+command_id: 6F1.612.225804|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_REL_CHARGE: 0
+  response: 612F10462580400
+- expected_values:
+    4SERIES_REL_CHARGE: 7.8125
+  response: 612F10462580414
+- expected_values:
+    4SERIES_REL_CHARGE: 27.34375
+  response: 612F10462580446
