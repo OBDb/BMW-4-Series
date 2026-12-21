@@ -1,0 +1,23 @@
+command_id: 6F1.612.224704|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 0.92261
+  response: 612F1056247040EC3
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 0.93921
+  response: 612F1056247040F07
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 1
+  response: 612F1056247041000
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 1.00024
+  response: 612F1056247041001
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 1.00049
+  response: 612F1056247041002
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 1.00244
+  response: 612F105624704100A
+- expected_values:
+    4SERIES_LAMBDA_LIMIT_1: 1.0603
+  response: 612F10562470410F7

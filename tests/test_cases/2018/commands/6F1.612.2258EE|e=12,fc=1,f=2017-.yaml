@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258EE|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_AMB_MODEL: 19.96
+  response: 612F1056258EE0B73

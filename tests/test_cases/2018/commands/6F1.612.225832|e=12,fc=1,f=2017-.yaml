@@ -1,0 +1,11 @@
+command_id: 6F1.612.225832|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_ENGINE_STATE: 0
+  response: 612F10462583200
+- expected_values:
+    4SERIES_ENGINE_STATE: 3
+  response: 612F10462583203
+- expected_values:
+    4SERIES_ENGINE_STATE: 5
+  response: 612F10462583205

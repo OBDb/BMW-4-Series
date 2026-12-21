@@ -1,0 +1,29 @@
+command_id: 6F1.612.224806|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_TEMP_4806: 17.25
+  response: 612F10462480657
+- expected_values:
+    4SERIES_TEMP_4806: 18.75
+  response: 612F10462480659
+- expected_values:
+    4SERIES_TEMP_4806: 19.5
+  response: 612F1046248065A
+- expected_values:
+    4SERIES_TEMP_4806: 20.25
+  response: 612F1046248065B
+- expected_values:
+    4SERIES_TEMP_4806: 21.75
+  response: 612F1046248065D
+- expected_values:
+    4SERIES_TEMP_4806: 23.25
+  response: 612F1046248065F
+- expected_values:
+    4SERIES_TEMP_4806: 24
+  response: 612F10462480660
+- expected_values:
+    4SERIES_TEMP_4806: 25.5
+  response: 612F10462480662
+- expected_values:
+    4SERIES_TEMP_4806: 27
+  response: 612F10462480664

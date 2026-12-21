@@ -1,0 +1,8 @@
+command_id: 6F1.612.224200|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_IAT_4200: 5.25
+  response: 612F10462420047
+- expected_values:
+    4SERIES_IAT_4200: 36
+  response: 612F10462420070

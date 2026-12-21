@@ -1,0 +1,17 @@
+command_id: 6F1.612.22480A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_DME_ODO: 52448
+  response: |-
+    612F1100762480A0000
+    612F121CCE0FFFFFFFF
+- expected_values:
+    4SERIES_DME_ODO: 52462
+  response: |-
+    612F1100762480A0000
+    612F121CCEEFFFFFFFF
+- expected_values:
+    4SERIES_DME_ODO: 52464
+  response: |-
+    612F1100762480A0000
+    612F121CCF0FFFFFFFF

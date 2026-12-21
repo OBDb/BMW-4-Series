@@ -1,0 +1,32 @@
+command_id: 6F1.612.225847|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_PEDAL_V_2: null
+  response: 612F1056258470000
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.3612
+  response: 612F105625847070E
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.3662
+  response: 612F1056258470727
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.4052
+  response: 612F10562584707EA
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.6152
+  response: 612F1056258470C04
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.6444
+  response: 612F1056258470C96
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.6982
+  response: 612F1056258470DA3
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.7176
+  response: 612F1056258470E04
+- expected_values:
+    4SERIES_PEDAL_V_2: 0.8154
+  response: 612F1056258470FED
+- expected_values:
+    4SERIES_PEDAL_V_2: 1.0302
+  response: 612F105625847141F

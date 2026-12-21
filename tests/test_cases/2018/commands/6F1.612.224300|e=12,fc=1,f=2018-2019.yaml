@@ -4,8 +4,8 @@ test_cases:
     4SERIES_ECT_4300: 25.25
   response: 612F1056243000BA8
 - expected_values:
-    4SERIES_ECT_4300: 108.95
-  response: 612F1056243000EED
+    4SERIES_ECT_4300: 110.15
+  response: 612F1056243000EF9
 - expected_values:
-    4SERIES_ECT_4300: 111.65
-  response: 612F1056243000F08
+    4SERIES_ECT_4300: 110.85
+  response: 612F1056243000F00
