@@ -1,0 +1,29 @@
+command_id: 6F1.612.225878|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: 3.0517578125e-05
+  response: 612F1056258780001
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: 9.1552734375e-05
+  response: 612F1056258780003
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: 0.00012
+  response: 612F1056258780004
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: 0.00015
+  response: 612F1056258780005
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: 0.00021
+  response: 612F1056258780007
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: -0.00024
+  response: 612F105625878FFF8
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: -0.00015
+  response: 612F105625878FFFB
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: -0.00012
+  response: 612F105625878FFFC
+- expected_values:
+    4SERIES_LAMBDA_INTEGRAL: -6.103515625e-05
+  response: 612F105625878FFFE

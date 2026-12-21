@@ -1,0 +1,11 @@
+command_id: 6F1.612.225849|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_O2_POST_V: 0.09766
+  response: 612F1056258490014
+- expected_values:
+    4SERIES_O2_POST_V: 0.88379
+  response: 612F10562584900B5
+- expected_values:
+    4SERIES_O2_POST_V: 1.59668
+  response: 612F1056258490147

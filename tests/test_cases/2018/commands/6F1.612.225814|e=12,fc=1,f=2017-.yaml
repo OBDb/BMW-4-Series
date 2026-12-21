@@ -1,0 +1,26 @@
+command_id: 6F1.612.225814|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 0
+  response: 612F1056258140000
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 1.81885
+  response: 612F1056258140095
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 7.1167
+  response: 612F1056258140247
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 8.43506
+  response: 612F10562581402B3
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 14.89258
+  response: 612F10562581404C4
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 19.68994
+  response: 612F105625814064D
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 21.3501
+  response: 612F10562581406D5
+- expected_values:
+    4SERIES_PEDAL_DEMAND: 25.48828
+  response: 612F1056258140828

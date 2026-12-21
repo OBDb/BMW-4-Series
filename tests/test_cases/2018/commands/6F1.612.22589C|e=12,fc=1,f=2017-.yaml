@@ -1,0 +1,5 @@
+command_id: 6F1.612.22589C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_VVT_DRIVER_ENABLED: 1
+  response: 612F10462589C01

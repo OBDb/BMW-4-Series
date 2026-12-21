@@ -1,0 +1,17 @@
+command_id: 6F1.612.224204|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_TEMP_4204: -1.05
+  response: 612F1056242040AA1
+- expected_values:
+    4SERIES_TEMP_4204: -0.55
+  response: 612F1056242040AA6
+- expected_values:
+    4SERIES_TEMP_4204: -0.05
+  response: 612F1056242040AAB
+- expected_values:
+    4SERIES_TEMP_4204: 0.45
+  response: 612F1056242040AB0
+- expected_values:
+    4SERIES_TEMP_4204: 0.95
+  response: 612F1056242040AB5

@@ -1,0 +1,32 @@
+command_id: 6F1.612.22580C|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    4SERIES_RPM_COARSE: 0
+  response: 612F10462580C00
+- expected_values:
+    4SERIES_RPM_COARSE: 640
+  response: 612F10462580C10
+- expected_values:
+    4SERIES_RPM_COARSE: 1000
+  response: 612F10462580C19
+- expected_values:
+    4SERIES_RPM_COARSE: 1080
+  response: 612F10462580C1B
+- expected_values:
+    4SERIES_RPM_COARSE: 1160
+  response: 612F10462580C1D
+- expected_values:
+    4SERIES_RPM_COARSE: 1200
+  response: 612F10462580C1E
+- expected_values:
+    4SERIES_RPM_COARSE: 1320
+  response: 612F10462580C21
+- expected_values:
+    4SERIES_RPM_COARSE: 1400
+  response: 612F10462580C23
+- expected_values:
+    4SERIES_RPM_COARSE: 1440
+  response: 612F10462580C24
+- expected_values:
+    4SERIES_RPM_COARSE: 1560
+  response: 612F10462580C27
