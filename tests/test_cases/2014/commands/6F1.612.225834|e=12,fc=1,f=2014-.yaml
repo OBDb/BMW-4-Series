@@ -1,0 +1,5 @@
+command_id: 6F1.612.225834|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_AMBIENT_P_SENS: 99.9375
+  response: 612F10562583463F0

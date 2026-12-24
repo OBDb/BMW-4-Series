@@ -1,0 +1,5 @@
+command_id: 6F1.612.225811|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_ENG_OIL_LEVEL: 255
+  response: 612F104625811FF

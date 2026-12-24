@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587C|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_PERIOD_ZERO_SENS_SIG: 0
+  response: 612F10562587C0000
