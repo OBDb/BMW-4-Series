@@ -1,6 +1,9 @@
 command_id: 6F1.612.225841|e=12,fc=1,f=2014-2016
 test_cases:
 - expected_values:
+    4SERIES_T_CTRL_UNIT_V: 1.21094
+  response: 612F1046258413E
+- expected_values:
     4SERIES_T_CTRL_UNIT_V: 1.38672
   response: 612F10462584147
 - expected_values:

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     4SERIES_BARO: 100.66016
   response: 612F10562420164A9
+- expected_values:
+    4SERIES_BARO: 101.23438
+  response: 612F105624201653C

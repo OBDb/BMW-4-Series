@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     4SERIES_V_KNOCK_CYL_2: 0.56367
   response: 612F1056258941CDC
+- expected_values:
+    4SERIES_V_KNOCK_CYL_2: 0.7615
+  response: 612F10562589426FD

@@ -1,6 +1,9 @@
 command_id: 6F1.630.22DB99|e=30,fc=1
 test_cases:
 - expected_values:
+    4SERIES_STEER_TQ: 0.02344
+  response: 630F10662DB99000300
+- expected_values:
     4SERIES_STEER_TQ: 0.03906
   response: 630F10662DB99000500
 - expected_values:
@@ -12,6 +15,9 @@ test_cases:
 - expected_values:
     4SERIES_STEER_TQ: 0.14844
   response: 630F10662DB99001300
+- expected_values:
+    4SERIES_STEER_TQ: 0.32812
+  response: 630F10662DB99002A00
 - expected_values:
     4SERIES_STEER_TQ: 1.10938
   response: 630F10662DB99008E00

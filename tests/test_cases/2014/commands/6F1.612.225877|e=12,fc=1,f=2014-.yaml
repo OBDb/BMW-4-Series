@@ -4,5 +4,8 @@ test_cases:
     4SERIES_VARIABLE_VLV_TIM_MOTOR: 80
   response: 612F1056258770050
 - expected_values:
+    4SERIES_VARIABLE_VLV_TIM_MOTOR: 100
+  response: 612F1056258770064
+- expected_values:
     4SERIES_VARIABLE_VLV_TIM_MOTOR: 120
   response: 612F1056258770078

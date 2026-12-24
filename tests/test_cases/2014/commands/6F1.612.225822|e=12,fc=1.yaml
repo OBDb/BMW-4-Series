@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     4SERIES_OIL_TEMP_V2: 91
   response: 612F10462582297
+- expected_values:
+    4SERIES_OIL_TEMP_V2: 92
+  response: 612F10462582298
