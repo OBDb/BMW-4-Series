@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_T_CTRL_UNIT_V: 1.38672
   response: 612F10462584147
+- expected_values:
+    4SERIES_T_CTRL_UNIT_V: 1.44531
+  response: 612F1046258414A

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_OIL_T_AFTER_FLT: 89.25
   response: 612F10562440200B7
+- expected_values:
+    4SERIES_OIL_T_AFTER_FLT: 91.5
+  response: 612F10562440200BA

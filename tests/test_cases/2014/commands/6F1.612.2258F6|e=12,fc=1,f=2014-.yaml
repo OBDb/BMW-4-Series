@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258F6|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_TGT_V_VVT_POS: 0
+  response: 612F1056258F60000
+- expected_values:
     4SERIES_TGT_V_VVT_POS: 1.06953
   response: 612F1056258F60559

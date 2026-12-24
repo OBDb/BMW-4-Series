@@ -1,5 +1,8 @@
 command_id: 6F1.612.22586A|e=12,fc=1
 test_cases:
 - expected_values:
+    4SERIES_BATTERY_V: 30
+  response: 612F10562586A6B88
+- expected_values:
     4SERIES_BATTERY_V: 0
   response: 612F10562586A8B68

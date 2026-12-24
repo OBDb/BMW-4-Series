@@ -1,5 +1,8 @@
 command_id: 6F1.612.225813|e=12,fc=1
 test_cases:
 - expected_values:
+    4SERIES_LOAD: 13.5
+  response: 612F10462581312
+- expected_values:
     4SERIES_LOAD: 32.25
   response: 612F1046258132B
