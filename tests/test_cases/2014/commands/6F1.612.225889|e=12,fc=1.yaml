@@ -4,5 +4,8 @@ test_cases:
     4SERIES_LAMBDA: 1.00807
   response: 612F1056258891021
 - expected_values:
+    4SERIES_LAMBDA: 1.01076
+  response: 612F105625889102C
+- expected_values:
     4SERIES_LAMBDA: 1.01125
   response: 612F105625889102E

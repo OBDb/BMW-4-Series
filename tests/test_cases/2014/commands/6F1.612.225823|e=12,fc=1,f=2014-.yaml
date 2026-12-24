@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     4SERIES_SHUTDOWN_TIME: 19
   response: 612F1056258230013
+- expected_values:
+    4SERIES_SHUTDOWN_TIME: 30
+  response: 612F105625823001E
