@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_DUTY_LAMBDA_PROBE: 34.18884
   response: 612F1056258272BC3
+- expected_values:
+    4SERIES_DUTY_LAMBDA_PROBE: 100
+  response: 612F1056258278000

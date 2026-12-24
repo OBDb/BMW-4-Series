@@ -1,5 +1,8 @@
 command_id: 6F1.612.22583A|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_IAT_START: 43.5
+  response: 612F10462583A7A
+- expected_values:
     4SERIES_IAT_START: 44.25
   response: 612F10462583A7B

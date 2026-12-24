@@ -4,6 +4,12 @@ test_cases:
     4SERIES_ENG_TQ_6F1: 0
   response: 618F10562442F0000
 - expected_values:
+    4SERIES_ENG_TQ_6F1: 12
+  response: 618F10562442F000C
+- expected_values:
+    4SERIES_ENG_TQ_6F1: 15
+  response: 618F10562442F000F
+- expected_values:
     4SERIES_ENG_TQ_6F1: 20
   response: 618F10562442F0014
 - expected_values:

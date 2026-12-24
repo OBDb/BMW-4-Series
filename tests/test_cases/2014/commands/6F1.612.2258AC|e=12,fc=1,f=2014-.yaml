@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258AC|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_TERMINAL_V_ELEC: 13.09
+  response: 612F1056258AC051D
+- expected_values:
     4SERIES_TERMINAL_V_ELEC: 15
   response: 612F1056258AC05DC

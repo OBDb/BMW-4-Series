@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_GEN_1_CHIP_T: 82
   response: 612F1056258440334
+- expected_values:
+    4SERIES_GEN_1_CHIP_T: 90
+  response: 612F1056258440384

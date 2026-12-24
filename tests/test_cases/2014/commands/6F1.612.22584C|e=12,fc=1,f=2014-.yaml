@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_V_THROTTLE_VLV_2: 4.22729
   response: 612F10562584C0D87
+- expected_values:
+    4SERIES_V_THROTTLE_VLV_2: 4.26514
+  response: 612F10562584C0DA6

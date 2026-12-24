@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_REL_LEVEL_ENG_OIL: 120
   response: 612F10462586678
+- expected_values:
+    4SERIES_REL_LEVEL_ENG_OIL: 124
+  response: 612F1046258667C

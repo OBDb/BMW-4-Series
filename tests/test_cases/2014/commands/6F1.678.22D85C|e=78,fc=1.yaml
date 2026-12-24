@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     4SERIES_CABIN_T: 18
   response: 678F10462D85C12
+- expected_values:
+    4SERIES_CABIN_T: 20
+  response: 678F10462D85C14

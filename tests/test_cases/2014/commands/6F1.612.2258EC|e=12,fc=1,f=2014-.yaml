@@ -4,5 +4,8 @@ test_cases:
     4SERIES_ELECTRONICS_T_ELEC: 85
   response: 612F1046258EC87
 - expected_values:
+    4SERIES_ELECTRONICS_T_ELEC: 86
+  response: 612F1046258EC88
+- expected_values:
     4SERIES_ELECTRONICS_T_ELEC: 88
   response: 612F1046258EC8A

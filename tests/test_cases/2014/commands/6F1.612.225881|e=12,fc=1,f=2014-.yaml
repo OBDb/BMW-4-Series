@@ -1,5 +1,8 @@
 command_id: 6F1.612.225881|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    4SERIES_ACT_GEAR: 0
+  response: 612F10462588100
+- expected_values:
     4SERIES_ACT_GEAR: 1
   response: 612F10462588101

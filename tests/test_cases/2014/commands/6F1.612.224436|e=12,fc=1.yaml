@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_4436: 247.5
   response: 612F10562443609AB
+- expected_values:
+    4SERIES_4436: 292.4
+  response: 612F1056244360B6C

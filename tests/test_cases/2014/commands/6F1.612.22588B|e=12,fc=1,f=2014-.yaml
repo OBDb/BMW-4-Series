@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     4SERIES_TIME_AFTER_START: 384.03
   response: 612F10562588B9603
+- expected_values:
+    4SERIES_TIME_AFTER_START: 655
+  response: 612F10562588BFFFF

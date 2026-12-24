@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_BOOST_P_RAW: 100.89062
   response: 612F1056258DD3272
+- expected_values:
+    4SERIES_BOOST_P_RAW: 101.07031
+  response: 612F1056258DD3289

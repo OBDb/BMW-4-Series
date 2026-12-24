@@ -1,5 +1,8 @@
 command_id: 6F1.612.22587F|e=12,fc=1,f=2014-2016
 test_cases:
 - expected_values:
+    4SERIES_DUTY_ELEC_FAN: 0
+  response: 612F10462587F00
+- expected_values:
     4SERIES_DUTY_ELEC_FAN: 10.15625
   response: 612F10462587F1A

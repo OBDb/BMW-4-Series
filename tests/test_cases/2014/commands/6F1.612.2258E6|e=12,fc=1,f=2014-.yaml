@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4SERIES_FILTERED_SPARK_2: 1.682
   response: 612F1056258E60692
+- expected_values:
+    4SERIES_FILTERED_SPARK_2: 2.056
+  response: 612F1056258E60808
