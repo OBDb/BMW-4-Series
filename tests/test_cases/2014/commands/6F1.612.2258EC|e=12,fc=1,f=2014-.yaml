@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258EC|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_ELECTRONICS_T_ELEC: 85
+  response: 612F1046258EC87
+- expected_values:
+    4SERIES_ELECTRONICS_T_ELEC: 88
+  response: 612F1046258EC8A

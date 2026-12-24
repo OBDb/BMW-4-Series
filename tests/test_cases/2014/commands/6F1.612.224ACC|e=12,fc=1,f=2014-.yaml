@@ -1,0 +1,8 @@
+command_id: 6F1.612.224ACC|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_AIR_DAMPER_TGT_POS: 10084
+  response: 612F105624ACC2764
+- expected_values:
+    4SERIES_AIR_DAMPER_TGT_POS: 32767
+  response: 612F105624ACC7FFF

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22460A|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_CURRENT_BAT_V: 0
+  response: 612F10562460A0000

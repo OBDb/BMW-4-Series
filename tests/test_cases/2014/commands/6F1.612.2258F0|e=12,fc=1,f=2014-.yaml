@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258F0|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    4SERIES_UNFILTERED_RAIL_P_ACT: 108.785
+  response: 612F1056258F054FD
