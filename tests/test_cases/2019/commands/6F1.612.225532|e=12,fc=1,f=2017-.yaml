@@ -4,8 +4,8 @@ test_cases:
     4SERIES_LINEAR_ACCEL: 0
   response: 612F1056255320000
 - expected_values:
-    4SERIES_LINEAR_ACCEL: 0.202
-  response: 612F10562553200CA
+    4SERIES_LINEAR_ACCEL: 0.012
+  response: 612F105625532000C
 - expected_values:
     4SERIES_LINEAR_ACCEL: -0.204
   response: 612F105625532FF34
