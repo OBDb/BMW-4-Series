@@ -25,3 +25,8 @@ test_cases:
   response: |-
     612F1100762550E1ACF
     612F1210E04FFFFFFFF
+- expected_values:
+    4SERIES_INJ_CNT_CURRENT: 449958935
+  response: |-
+    612F1100762550E1AD1
+    612F121D417FFFFFFFF
