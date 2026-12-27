@@ -3,3 +3,8 @@ test_cases:
 - expected_values:
     4SERIES_COMP_STATE: 0
   response: 678F10562D8C50000
+- expected_values:
+    4SERIES_COMP_STATE: 0
+  response: |-
+    678F10562D8C50000
+    678F10462D85C1E

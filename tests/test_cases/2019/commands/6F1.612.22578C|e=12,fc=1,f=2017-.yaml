@@ -1,11 +1,11 @@
 command_id: 6F1.612.22578C|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    4SERIES_RAW_T_IAT_SENS_3: -0.74
+  response: 612F10562578C0AA4
+- expected_values:
     4SERIES_RAW_T_IAT_SENS_3: 8.26
   response: 612F10562578C0AFE
-- expected_values:
-    4SERIES_RAW_T_IAT_SENS_3: 13.06
-  response: 612F10562578C0B2E
 - expected_values:
     4SERIES_RAW_T_IAT_SENS_3: 34.06
   response: 612F10562578C0C00

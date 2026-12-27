@@ -9,23 +9,5 @@ test_cases:
     4SERIES_CABIN_T: 18
   response: 678F10462D85C12
 - expected_values:
-    4SERIES_CABIN_T: 19
-  response: 678F10462D85C13
-- expected_values:
-    4SERIES_CABIN_T: 20
-  response: 678F10462D85C14
-- expected_values:
-    4SERIES_CABIN_T: 21
-  response: 678F10462D85C15
-- expected_values:
-    4SERIES_CABIN_T: 24
-  response: 678F10462D85C18
-- expected_values:
-    4SERIES_CABIN_T: 25
-  response: 678F10462D85C19
-- expected_values:
-    4SERIES_CABIN_T: 26
-  response: 678F10462D85C1A
-- expected_values:
-    4SERIES_CABIN_T: 28
-  response: 678F10462D85C1C
+    4SERIES_CABIN_T: 30
+  response: 678F10462D85C1E
