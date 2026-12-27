@@ -7,5 +7,8 @@ test_cases:
     4SERIES_FUEL_PMP_CTRL_DUTY: 48.81
   response: 612F10562594B1311
 - expected_values:
+    4SERIES_FUEL_PMP_CTRL_DUTY: 51.02
+  response: 612F10562594B13EE
+- expected_values:
     4SERIES_FUEL_PMP_CTRL_DUTY: 62.09
   response: 612F10562594B1841
