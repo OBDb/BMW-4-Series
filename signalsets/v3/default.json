@@ -1391,11 +1391,11 @@
   "signals": [
     {"id": "4SERIES_RAW_ADC_V_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "millivolts" }, "name": "Raw ADC voltage, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "558B"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "558B"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2020 },
   "signals": [
     {"id": "4SERIES_ADAPTED_ASH_MASS", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Adapted ash mass in the particle filter"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "558C"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "558C"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2020 },
   "signals": [
     {"id": "4SERIES_ADAPTED_TOT_LOADING", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Adapted total loading of the particle filter"}
   ]},
@@ -1407,11 +1407,11 @@
   "signals": [
     {"id": "4SERIES_ENG_HOURS", "path": "Trips", "fmt": { "len": 32, "max": 2147483647, "div": 2, "unit": "hours" }, "name": "Engine operating hours"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5598"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5598"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2020 },
   "signals": [
     {"id": "4SERIES_ADAPTED_ASH_MASS_PF_2", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Adapted ash mass in the particulate filter, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5599"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5599"}, "freq": 3600, "filter": { "from": 2017 }, "dbgfilter": { "from": 2020 },
   "signals": [
     {"id": "4SERIES_ADAPTED_TOT_LOADING_PF_2", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Adapted total loading of the particulate filter, bank 2"}
   ]},
@@ -1803,7 +1803,7 @@
   "signals": [
     {"id": "4SERIES_ASH_INFLUENCE", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Ash influence"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5774"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5774"}, "freq": 1, "filter": { "from": 2017 }, "dbgfilter": { "from": 2020 },
   "signals": [
     {"id": "4SERIES_SOOT_MASS_PARTICLE", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Soot mass in the particle filter"}
   ]},
@@ -3342,7 +3342,7 @@
     {"id": "4SERIES_AC_COMP_STAT", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "scalar"  }, "name": "Air conditioning compressor status"},
     {"id": "4SERIES_AC_COMP_PWM",  "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "percent" }, "name": "Air conditioning compressor PWM"}
   ]},
-{ "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "cmd": {"22": "DAD6"}, "freq": 5, "dbgfilter": { "years": [2015, 2016], "from": 2019 },
+{ "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "cmd": {"22": "DAD6"}, "freq": 5, "dbgfilter": { "years": [2015, 2016], "from": 2020 },
   "signals": [
     {"id": "4SERIES_TERM_30L_V", "path": "Electrical", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "volts" }, "name": "Terminal 30L voltage", "description": "Power supply voltage at the front electronics module."}
   ]},
