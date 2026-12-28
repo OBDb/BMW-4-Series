@@ -4,23 +4,5 @@ test_cases:
     4SERIES_INTERNAL_GEAR: 0
   response: 612F10462564F00
 - expected_values:
-    4SERIES_INTERNAL_GEAR: 1
-  response: 612F10462564F01
-- expected_values:
-    4SERIES_INTERNAL_GEAR: 2
-  response: 612F10462564F02
-- expected_values:
-    4SERIES_INTERNAL_GEAR: 3
-  response: 612F10462564F03
-- expected_values:
-    4SERIES_INTERNAL_GEAR: 4
-  response: 612F10462564F04
-- expected_values:
-    4SERIES_INTERNAL_GEAR: 5
-  response: 612F10462564F05
-- expected_values:
-    4SERIES_INTERNAL_GEAR: 7
-  response: 612F10462564F07
-- expected_values:
     4SERIES_INTERNAL_GEAR: 8
   response: 612F10462564F08

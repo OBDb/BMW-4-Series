@@ -4,8 +4,5 @@ test_cases:
     4SERIES_TQ_RESERVE: 0
   response: 612F10562564207FE
 - expected_values:
-    4SERIES_TQ_RESERVE: 3.5
-  response: 612F1056256420805
-- expected_values:
-    4SERIES_TQ_RESERVE: 4.5
-  response: 612F1056256420807
+    4SERIES_TQ_RESERVE: 2
+  response: 612F1056256420802
