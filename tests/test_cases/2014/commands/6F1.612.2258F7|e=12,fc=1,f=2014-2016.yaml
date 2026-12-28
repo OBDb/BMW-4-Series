@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258F7|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_CURRENT: 0
+  response: 612F1046258F700
+- expected_values:
+    4SERIES_VARIABLE_VLV_TIM_CURRENT: 8
+  response: 612F1046258F708

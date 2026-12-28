@@ -1,0 +1,14 @@
+command_id: 6F1.612.224506|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_INLET_CAM_POS: 147.1
+  response: 612F10562450605BF
+- expected_values:
+    4SERIES_INLET_CAM_POS: 306.8
+  response: 612F1056245060BFC
+- expected_values:
+    4SERIES_INLET_CAM_POS: 326.5
+  response: 612F1056245060CC1
+- expected_values:
+    4SERIES_INLET_CAM_POS: 686
+  response: 612F1056245061ACC

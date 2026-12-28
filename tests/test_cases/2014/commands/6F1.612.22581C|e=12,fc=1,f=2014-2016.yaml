@@ -1,0 +1,8 @@
+command_id: 6F1.612.22581C|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_EXH_VLV_CLOSING_ANG: 0
+  response: 612F10562581C0000
+- expected_values:
+    4SERIES_EXH_VLV_CLOSING_ANG: 19.26562
+  response: 612F10562581C09A2

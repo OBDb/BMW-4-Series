@@ -1,0 +1,11 @@
+command_id: 6F1.612.225833|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_STAT_REL_ENG_OIL_MIN: 0
+  response: 612F10462583300
+- expected_values:
+    4SERIES_STAT_REL_ENG_OIL_MIN: 18
+  response: 612F10462583312
+- expected_values:
+    4SERIES_STAT_REL_ENG_OIL_MIN: 255
+  response: 612F104625833FF
