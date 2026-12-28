@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258D1|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_ENG_T_SWITCHED_OFF: 21
+  response: 612F1046258D15C
+- expected_values:
+    4SERIES_ENG_T_SWITCHED_OFF: 94.5
+  response: 612F1046258D1BE

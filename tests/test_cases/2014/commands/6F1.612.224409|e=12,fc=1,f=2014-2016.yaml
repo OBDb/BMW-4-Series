@@ -1,0 +1,14 @@
+command_id: 6F1.612.224409|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_UNFILTERED_OIL_LEVEL: 64.74609
+  response: 612F104624409DD
+- expected_values:
+    4SERIES_UNFILTERED_OIL_LEVEL: 66.79688
+  response: 612F104624409E4
+- expected_values:
+    4SERIES_UNFILTERED_OIL_LEVEL: 69.72656
+  response: 612F104624409EE
+- expected_values:
+    4SERIES_UNFILTERED_OIL_LEVEL: 74.7
+  response: 612F104624409FF

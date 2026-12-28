@@ -1,0 +1,8 @@
+command_id: 6F1.612.22580E|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_FIRING_ANG_CYL_1: 0
+  response: 612F10462580E00
+- expected_values:
+    4SERIES_FIRING_ANG_CYL_1: 11.25
+  response: 612F10462580E0F

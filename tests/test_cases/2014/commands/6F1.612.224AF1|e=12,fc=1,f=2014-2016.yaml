@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AF1|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_EOT_80_DEGREES_110: 70.7428
+  response: 612F105624AF1B51A
+- expected_values:
+    4SERIES_EOT_80_DEGREES_110: 70.74585
+  response: 612F105624AF1B51C

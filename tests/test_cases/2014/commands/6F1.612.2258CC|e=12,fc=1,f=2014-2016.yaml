@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258CC|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_TQ_LOSS_MONITORING: 0
+  response: 612F1056258CC0000
+- expected_values:
+    4SERIES_TQ_LOSS_MONITORING: 7.90405
+  response: 612F1056258CC0A1E
+- expected_values:
+    4SERIES_TQ_LOSS_MONITORING: 9.41467
+  response: 612F1056258CC0C0D

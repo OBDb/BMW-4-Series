@@ -1,0 +1,14 @@
+command_id: 6F1.612.225883|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_REFERENCE_LEVEL: 0.32341
+  response: 612F105625883108F
+- expected_values:
+    4SERIES_REFERENCE_LEVEL: 0.6997
+  response: 612F10562588323D3
+- expected_values:
+    4SERIES_REFERENCE_LEVEL: 1.00641
+  response: 612F1056258833387
+- expected_values:
+    4SERIES_REFERENCE_LEVEL: 1.04639
+  response: 612F1056258833593

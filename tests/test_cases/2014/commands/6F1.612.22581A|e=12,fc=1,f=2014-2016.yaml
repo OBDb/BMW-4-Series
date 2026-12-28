@@ -1,0 +1,8 @@
+command_id: 6F1.612.22581A|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_INLET_VLV_OPENING: 0
+  response: 612F10562581A0000
+- expected_values:
+    4SERIES_INLET_VLV_OPENING: -32.23438
+  response: 612F10562581AEFE2

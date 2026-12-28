@@ -1,0 +1,14 @@
+command_id: 6F1.612.224A30|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_1: 0.44852
+  response: 612F105624A300047
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_1: 11.57932
+  response: 612F105624A300729
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_1: -4.422
+  response: 612F105624A30FD44
+- expected_values:
+    4SERIES_UNEVEN_RUNNING_CYL_1: -0.20215
+  response: 612F105624A30FFE0

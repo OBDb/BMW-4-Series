@@ -1,0 +1,14 @@
+command_id: 6F1.612.224A13|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    4SERIES_LAMBDA_PROBE_V_AFTER: 0.50391
+  response: 612F105624A130134
+- expected_values:
+    4SERIES_LAMBDA_PROBE_V_AFTER: 0.67969
+  response: 612F105624A130158
+- expected_values:
+    4SERIES_LAMBDA_PROBE_V_AFTER: 0.72363
+  response: 612F105624A130161
+- expected_values:
+    4SERIES_LAMBDA_PROBE_V_AFTER: 0.77246
+  response: 612F105624A13016B
