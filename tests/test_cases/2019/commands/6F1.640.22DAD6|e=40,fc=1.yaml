@@ -13,5 +13,8 @@ test_cases:
     4SERIES_TERM_30L_V: 12.5
   response: 640F10562DAD6007D
 - expected_values:
+    4SERIES_TERM_30L_V: 14.7
+  response: 640F10562DAD60093
+- expected_values:
     4SERIES_TERM_30L_V: 14.8
   response: 640F10562DAD60094
