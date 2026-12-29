@@ -7,5 +7,5 @@ test_cases:
     4SERIES_TQ_TQ_ADPT: -2.7
   response: 612F105625643FFE5
 - expected_values:
-    4SERIES_TQ_TQ_ADPT: -0.2
-  response: 612F105625643FFFE
+    4SERIES_TQ_TQ_ADPT: -0.1
+  response: 612F105625643FFFF
