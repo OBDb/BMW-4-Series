@@ -4,6 +4,9 @@ test_cases:
     4SERIES_FILTERED_RAIL_P_ACT_P: 99.56
   response: 612F1056256581372
 - expected_values:
+    4SERIES_FILTERED_RAIL_P_ACT_P: 102.56
+  response: 612F1056256581408
+- expected_values:
     4SERIES_FILTERED_RAIL_P_ACT_P: 153.5
   response: 612F1056256581DFB
 - expected_values:
